@@ -1,0 +1,42 @@
+package drill.p16_long_prompts;
+
+import java.util.*;
+import drill.common.*;
+
+/*
+ * Catalog typeahead  (Amazon-style, Hard)
+ * Long prompt: more than one pattern hides in this paragraph.
+ *
+ * The catalog team wants typeahead on product titles. Titles are lowercase English, there
+ * are up to 100,000 of them, and each title has a monthly sales count. Operation
+ * insert(title, sales) adds a title. Operation suggest(prefix, k) returns up to k titles
+ * that start with that prefix, ordered by sales descending, then by title ascending. k is
+ * at most 10. A second engineer proposes: on every suggest, DFS the whole subtree and push
+ * every title into a heap. That passes the unit test of 20 titles and will not pass
+ * production, because a one-letter prefix can cover most of the catalog and suggest is
+ * called on every keystroke. Titles are inserted online; you cannot sort the full list once
+ * and lower-bound it unless you also explain how inserts stay correct. Design the structure
+ * you would actually ship, and give the cost of insert and of suggest.
+ *
+ * CONTRACT FOR THIS FILE
+ * insert(title, sales): add a new lowercase title (each title is inserted once).
+ * suggest(prefix, k): up to k (k <= 10) titles starting with prefix, by sales descending,
+ * then title ascending. suggest is called on every keystroke: it must not walk the whole
+ * subtree.
+ *
+ * BEFORE YOU TYPE
+ * Questions this paragraph asks (one line each, mapped to a subpattern):
+ *   1.
+ *   2.
+ *   3.
+ * Solve order:
+ * Complexity:
+ */
+public class CatalogTypeahead {
+    public void insert(String title, long sales) {
+        throw new UnsupportedOperationException("TODO");
+    }
+    public List<String> suggest(String prefix, int k) {
+        throw new UnsupportedOperationException("TODO");
+    }
+}

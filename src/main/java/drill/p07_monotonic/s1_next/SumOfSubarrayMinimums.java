@@ -1,0 +1,35 @@
+package drill.p07_monotonic.s1_next;
+
+import java.util.*;
+import drill.common.*;
+
+/*
+ * Sum of Subarray Minimums  (Medium)
+ * Pattern: Monotonic stack and deque  >  Next greater or smaller
+ *
+ * Sum, over every subarray, of its minimum. Mod 1e9+7. Each index contributes a[i] times
+ * the number of subarrays in which it is the chosen minimum. Settle the duplicate rule
+ * before coding.
+ *
+ * CONTRACT
+ * Return the sum of min(sub) over every contiguous subarray, modulo 1_000_000_007.
+ * Duplicates must be counted exactly once per subarray.
+ *
+ * Target: O(n) time
+ *
+ * BEFORE YOU TYPE (write these three lines first)
+ *   Pattern / subpattern:
+ *   Invariant:
+ *   Complexity the constraint forces:
+ *
+ * AFTER THE TESTS PASS: mutation
+ * You need the sum of subarray minimums. The nearest strictly-smaller indexes on both sides
+ * give the span where i is the minimum. Watch duplicates: one side strict, the other side
+ * lenient, or you double-count equal mins.
+ *   Which line of your code breaks?
+ */
+public class SumOfSubarrayMinimums {
+    public int sumSubarrayMins(int[] arr) {
+        throw new UnsupportedOperationException("TODO");
+    }
+}

@@ -1,0 +1,34 @@
+package drill.p07_monotonic.s3_deque;
+
+import java.util.*;
+import drill.common.*;
+
+/*
+ * Jump Game VI  (Medium)
+ * Pattern: Monotonic stack and deque  >  Monotonic deque
+ *
+ * From i you may jump to i + 1 .. i + k. Maximize score. The best place you can arrive from
+ * is the max dp in the last k indexes: a deque of candidates.
+ *
+ * CONTRACT
+ * Start at index 0. From i you may jump to any of i + 1 .. i + k. Score is the sum of nums
+ * at every index you land on, including 0 and n - 1. Return the maximum score to reach n -
+ * 1.
+ *
+ * Target: O(n) time
+ *
+ * BEFORE YOU TYPE (write these three lines first)
+ *   Pattern / subpattern:
+ *   Invariant:
+ *   Complexity the constraint forces:
+ *
+ * AFTER THE TESTS PASS: mutation
+ * Window sum at least k with positive values only. A deque is unnecessary; the shrink
+ * window is simpler and you should say that.
+ *   Which line of your code breaks?
+ */
+public class JumpGameVI {
+    public int maxResult(int[] nums, int k) {
+        throw new UnsupportedOperationException("TODO");
+    }
+}

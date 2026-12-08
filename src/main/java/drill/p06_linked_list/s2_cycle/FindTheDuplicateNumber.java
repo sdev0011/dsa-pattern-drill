@@ -1,0 +1,33 @@
+package drill.p06_linked_list.s2_cycle;
+
+import java.util.*;
+import drill.common.*;
+
+/*
+ * Find the Duplicate Number  (Medium)
+ * Pattern: Linked list  >  Fast and slow
+ *
+ * Array of n + 1 ints, each in 1..n, one duplicate. O(1) extra memory and do not modify the
+ * array. Treat the value as the next index. The duplicate is the cycle entrance.
+ *
+ * CONTRACT
+ * nums has n + 1 values, each in 1..n, and exactly one value repeats (possibly many times).
+ * Return it. O(1) extra memory and do not modify nums (the tests check).
+ *
+ * Target: O(n) time, O(1) extra
+ *
+ * BEFORE YOU TYPE (write these three lines first)
+ *   Pattern / subpattern:
+ *   Invariant:
+ *   Complexity the constraint forces:
+ *
+ * AFTER THE TESTS PASS: mutation
+ * The list can contain a cycle and you need the length of the cycle, not the entrance.
+ * After they meet, freeze one pointer and count the lap.
+ *   Which line of your code breaks?
+ */
+public class FindTheDuplicateNumber {
+    public int findDuplicate(int[] nums) {
+        throw new UnsupportedOperationException("TODO");
+    }
+}

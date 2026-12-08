@@ -1,0 +1,32 @@
+package drill.p14_strings.s3_freq;
+
+import java.util.*;
+import drill.common.*;
+
+/*
+ * Group Anagrams  (Medium)
+ * Pattern: Trie and string match  >  Whole-string frequency
+ *
+ * Cluster strings that are anagrams of each other. The map key is the signature. Do not
+ * sort the groups more than the signature requires.
+ *
+ * CONTRACT
+ * Lowercase strings. Group the strings that are anagrams of each other. Groups and members
+ * in any order.
+ *
+ * Target: O(total chars) with counts
+ *
+ * BEFORE YOU TYPE (write these three lines first)
+ *   Pattern / subpattern:
+ *   Invariant:
+ *   Complexity the constraint forces:
+ *
+ * AFTER THE TESTS PASS: mutation
+ * The alphabet is Unicode. A length-26 array is wrong. Use a map, and say the cost.
+ *   Which line of your code breaks?
+ */
+public class GroupAnagrams {
+    public List<List<String>> groupAnagrams(String[] strs) {
+        throw new UnsupportedOperationException("TODO");
+    }
+}
