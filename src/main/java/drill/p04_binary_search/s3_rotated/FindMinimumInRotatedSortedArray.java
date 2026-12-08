@@ -8,16 +8,21 @@ import drill.common.*;
  * Pattern: Binary search  >  Rotated, peak, one-sided
  *
  * PROBLEM
- * Distinct values, sorted ascending then rotated at an unknown pivot (possibly not at all).
- * Return the minimum.
+ * A sorted array of distinct integers was rotated: some prefix was moved to the end (for
+ * example [0,1,2,4,5,6,7] became [4,5,6,7,0,1,2]). It might also not be rotated at all.
  *
- * NOTE
+ * Return the minimum value in O(log n).
+ *
+ * HINT
  * Distinct values, rotated once. Return the minimum. Compare mid with hi.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {3, 4, 5, 1, 2}
  *     Output: 1
+ *     Explanation: The array is [1,2,3,4,5] rotated, so the minimum is 1.
  *
  *   Example 2
  *     Input:  nums = {4, 5, 6, 7, 0, 1, 2}

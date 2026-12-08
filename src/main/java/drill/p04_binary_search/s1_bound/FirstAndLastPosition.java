@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Binary search  >  Boundary on an index
  *
  * PROBLEM
- * nums is sorted ascending and may contain duplicates. Return {first, last} index of
- * target, or {-1, -1}.
+ * Given an array nums sorted in non-decreasing order (it may contain duplicates) and a
+ * target, return {first, last}: the first and last index where target appears. If target is
+ * absent, return {-1, -1}.
  *
- * NOTE
+ * Use binary search for both ends; do not find one copy and then scan outward.
+ *
+ * HINT
  * Sorted array with duplicates. Return the first and last index of target, or [-1, -1]. Two
  * bounds, not one scan outward from a random match.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {5, 7, 7, 8, 8, 10}, target = 8
  *     Output: {3, 4}
+ *     Explanation: The 8s occupy indexes 3 and 4.
  *
  *   Example 2
  *     Input:  nums = {5, 7, 7, 8, 8, 10}, target = 6

@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Whole-string frequency
  *
  * PROBLEM
- * Lowercase s. Return the index of the first character that occurs exactly once, or -1.
+ * Given a lowercase string s, return the index of the first character that appears exactly
+ * once in the whole string. If there is no such character, return -1.
  *
- * NOTE
+ * HINT
  * Index of the first character that occurs once, or -1. Two passes. A single left-to-right
  * scan cannot know uniqueness yet.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "leetcode"
  *     Output: 0
+ *     Explanation: 'l' at index 0 appears only once.
  *
  *   Example 2
  *     Input:  s = "loveleetcode"

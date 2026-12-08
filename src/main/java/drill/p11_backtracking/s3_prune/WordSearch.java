@@ -8,12 +8,16 @@ import drill.common.*;
  * Pattern: Backtracking  >  Pruned search
  *
  * PROBLEM
- * Return true if word can be traced through adjacent cells (4 directions) without reusing a
- * cell. The board must look the same afterwards (the tests check).
+ * Given a grid of letters and a word, return true if the word can be traced through
+ * adjacent cells (up, down, left, right), with each cell used at most once in that word.
  *
- * NOTE
+ * When the method returns, the board must look exactly as it did before (the tests check).
+ *
+ * HINT
  * Board of letters, one word. Adjacent cells, no reuse. Mark and unmark. Existential:
  * return on the first success.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -21,6 +25,8 @@ import drill.common.*;
  *     word = "ABCCED" -> true
  *     word = "SEE"    -> true
  *     word = "ABCB"   -> false (would reuse a cell)
+ *     Explanation: A-B-C runs along the top row, then C-E-D bends down and left.
+ *     "ABCB" would have to reuse the B.
  *
  * CONSTRAINTS
  *   - 1 <= rows, cols <= 6

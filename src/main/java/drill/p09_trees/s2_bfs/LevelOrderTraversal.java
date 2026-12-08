@@ -8,15 +8,20 @@ import drill.common.*;
  * Pattern: Binary trees  >  Level BFS
  *
  * PROBLEM
- * Return the node values level by level, left to right.
+ * Given the root of a binary tree, return its node values level by level: first the root,
+ * then all nodes at depth 1 from left to right, then depth 2, and so on. Each level is its
+ * own list.
  *
- * NOTE
+ * HINT
  * Return a list per level, left to right. Snapshot the queue size.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [3, 9, 20, null, null, 15, 7]
  *     Output: [[3], [9, 20], [15, 7]]
+ *     Explanation: Level 0 is [3], level 1 is [9, 20], and level 2 is [15, 7].
  *
  *   Example 2
  *     Input:  root = [1]

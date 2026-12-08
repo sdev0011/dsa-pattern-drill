@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Intervals  >  Line sweep
  *
  * PROBLEM
- * Meetings are half-open [start, end): a room frees at end, so [1,5] and [5,10] can share a
- * room. Return the minimum number of rooms.
+ * Each meeting is a half-open interval [start, end): a room becomes free at the end time,
+ * so [1, 5] and [5, 10] can use the same room.
  *
- * NOTE
+ * Return the minimum number of meeting rooms needed to host every meeting.
+ *
+ * HINT
  * Minimum rooms so every meeting is hosted. Touching endpoints share a room only if the
  * statement says the room frees at end. Match the tie-break to that sentence.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  intervals = {{0, 30}, {5, 10}, {15, 20}}
  *     Output: 2
+ *     Explanation: [0, 30] overlaps both other meetings, but [5, 10] and [15, 20] do
+ *     not overlap each other. Two rooms are enough.
  *
  *   Example 2
  *     Input:  intervals = {{7, 10}, {2, 4}}

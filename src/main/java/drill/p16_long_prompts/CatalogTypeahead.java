@@ -18,11 +18,14 @@ import drill.common.*;
  * and lower-bound it unless you also explain how inserts stay correct. Design the structure
  * you would actually ship, and give the cost of insert and of suggest.
  *
- * CONTRACT FOR THIS FILE
- * insert(title, sales): add a new lowercase title (each title is inserted once).
- * suggest(prefix, k): up to k (k <= 10) titles starting with prefix, by sales descending,
- * then title ascending. suggest is called on every keystroke: it must not walk the whole
- * subtree.
+ * WHAT TO IMPLEMENT
+ * Build a typeahead for product titles.
+ *
+ * insert(title, sales) adds a lowercase title (each title is inserted once).
+ * suggest(prefix, k) returns up to k titles that start with prefix, ordered by sales from
+ * highest to lowest, with ties broken by title in alphabetical order. k is at most 10.
+ * suggest runs on every keystroke, so it must not walk the whole set of matching titles
+ * each time.
  *
  * EXAMPLES
  *   Example 1
@@ -30,6 +33,8 @@ import drill.common.*;
  *     insert("pen", 10), insert("laptop", 70)
  *     suggest("ph", 10) -> [phone charger, photo frame, phone case]
  *     suggest("", 3)    -> [phone charger, photo frame, laptop]
+ *     Explanation: "phone charger" and "photo frame" both have 90 sales, so they are
+ *     ordered alphabetically, followed by "phone case" with 50.
  *
  * CONSTRAINTS
  *   - at most 10^5 inserts

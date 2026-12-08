@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Whole-string frequency
  *
  * PROBLEM
- * Reorder s so characters appear in non-increasing order of frequency, each character's
- * copies together. Ties in any order. Upper and lower case are different characters.
+ * Given a string s, rearrange it so that characters that appear more often come first. All
+ * copies of a character must be next to each other. Ties may be in any order. Uppercase and
+ * lowercase letters are different characters.
  *
- * NOTE
+ * HINT
  * Reorder the string so higher frequency comes first. Ties can go either way unless the
  * prompt says otherwise. A bucket of characters indexed by frequency is linear; a heap is
  * fine and slower.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "tree"
  *     Output: "eert" or "eetr"
+ *     Explanation: 'e' appears twice, so it comes first. 'r' and 't' appear once each
+ *     and can go in either order.
  *
  *   Example 2
  *     Input:  s = "cccaaa"

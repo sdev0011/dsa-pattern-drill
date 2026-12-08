@@ -8,16 +8,22 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Next greater or smaller
  *
  * PROBLEM
- * answer[i] = number of days after day i until a strictly warmer temperature, or 0 if none.
+ * Given daily temperatures t, return an array answer where answer[i] is the number of days
+ * you must wait after day i to get a strictly warmer temperature. If no warmer day ever
+ * comes, answer[i] is 0.
  *
- * NOTE
+ * HINT
  * For each day, how many days until a strictly warmer temperature. The distance is index -
  * popped index.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  t = {73, 74, 75, 71, 69, 72, 76, 73}
  *     Output: {1, 1, 4, 2, 1, 1, 0, 0}
+ *     Explanation: Day 0 (73) waits 1 day for 74. Day 2 (75) waits 4 days for 76. Day
+ *     6 (76) never sees a warmer day.
  *
  *   Example 2
  *     Input:  t = {30, 40, 50, 60}

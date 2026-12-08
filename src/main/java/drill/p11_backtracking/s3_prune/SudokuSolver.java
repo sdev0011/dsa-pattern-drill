@@ -8,19 +8,25 @@ import drill.common.*;
  * Pattern: Backtracking  >  Pruned search
  *
  * PROBLEM
- * Fill the '.' cells of a 9x9 board in place so every row, column and 3x3 box holds 1-9
- * once, without changing any given digit. The puzzle can be solved; any valid completion is
- * accepted.
+ * Solve a 9 x 9 Sudoku in place. Fill every '.' with a digit from '1' to '9' so that each
+ * row, each column and each of the nine 3 x 3 boxes contains every digit exactly once. Do
+ * not change the digits that are already given.
  *
- * NOTE
+ * The puzzle can be solved, and any valid completion is accepted.
+ *
+ * HINT
  * Fill the board. The choice is a digit in the next empty cell that does not occur in that
  * row, column, or box. Write the digit, recurse, erase on failure. Return the first
  * completion.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input (rows):  53..7.... / 6..195... / .98....6. / 8...6...3 / 4..8.3..1 / 7...2...6 / .6....28. / ...419..5 / ....8..79
  *     After (rows):  534678912 / 672195348 / 198342567 / 859761423 / 426853791 / 713924856 / 961537284 / 287419635 / 345286179
+ *     Explanation: This is the only way to fill the board that satisfies every row,
+ *     column and box.
  *
  * CONSTRAINTS
  *   - board is 9 x 9

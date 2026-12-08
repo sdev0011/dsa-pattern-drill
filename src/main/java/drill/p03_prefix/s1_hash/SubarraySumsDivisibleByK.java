@@ -8,16 +8,21 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Prefix plus hashmap
  *
  * PROBLEM
- * Values may be negative, k >= 2. Count contiguous subarrays whose sum is divisible by k.
+ * Given an integer array nums (values may be negative) and an integer k, return the number
+ * of non-empty contiguous subarrays whose sum is divisible by k.
  *
- * NOTE
+ * HINT
  * Count subarrays whose sum is divisible by k. Normalize a negative remainder before using
  * it as a key.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {4, 5, 0, -2, -3, 1}, k = 5
  *     Output: 7
+ *     Explanation: The 7 subarrays are [4,5,0,-2,-3,1], [5], [5,0], [5,0,-2,-3], [0],
+ *     [0,-2,-3] and [-2,-3].
  *
  *   Example 2
  *     Input:  nums = {5}, k = 9

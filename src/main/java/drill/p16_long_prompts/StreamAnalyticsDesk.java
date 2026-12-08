@@ -18,22 +18,23 @@ import drill.common.*;
  * breaks C if each window is sorted from scratch. Then give the three structures. You may
  * assume W is at least 1 and no larger than the array.
  *
- * CONTRACT FOR THIS FILE
- * Three endpoints, three different arrays, each length up to 100000.
- * countSumK: values may be negative; count subarrays whose sum is exactly k.
- * longestTwoDistinct: length of the longest subarray with at most two distinct values (a
- * non-empty).
- * windowMedians: w is odd, 1 <= w <= n; the median (middle element) of every window of
+ * WHAT TO IMPLEMENT
+ * Three independent methods, each on its own array.
+ *
+ * countSumK(a, k): values may be negative. Count the contiguous subarrays whose sum is
+ * exactly k.
+ * longestTwoDistinct(a): return the length of the longest contiguous subarray with at most
+ * two different values.
+ * windowMedians(a, w): w is odd. Return the median (the middle element) of every window of
  * length w.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  a = {1, -1, 1, -1}, k = 0
- *     Output: 4
- *
- *   Example 2
- *     Input:  a = {3, 4, 7, 2, -3, 1, 4, 2}, k = 7
- *     Output: 4
+ *     countSumK({1, -1, 1, -1}, 0)                  -> 4
+ *     longestTwoDistinct({1, 2, 1, 2, 3})            -> 4
+ *     windowMedians({1, 3, -1, -3, 5, 3, 6, 7}, 3)   -> {1, -1, -1, 3, 5, 6}
+ *     Explanation: In 1, -1, 1, -1 there are 4 subarrays that sum to 0. A single
+ *     sliding window would miss some of them because of the negative values.
  *
  * CONSTRAINTS
  *   - 1 <= a.length <= 10^5 for each endpoint

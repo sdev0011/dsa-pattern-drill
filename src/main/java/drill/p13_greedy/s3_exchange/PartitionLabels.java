@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Greedy  >  Exchange argument
  *
  * PROBLEM
- * Cut s into as many parts as possible so each letter appears in at most one part. Return
- * the part sizes in order.
+ * Split the string s into as many parts as possible so that each letter appears in at most
+ * one part. Return the length of each part, in order.
  *
- * NOTE
+ * HINT
  * Cut the string into as many parts as possible so each letter lives in at most one part.
  * The last-index extension is the whole algorithm.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "ababcbacadefegdehijhklij"
  *     Output: [9, 7, 8]
+ *     Explanation: The parts are "ababcbaca", "defegde" and "hijhklij". No letter
+ *     appears in two parts.
  *
  *   Example 2
  *     Input:  s = "eccbbbbdec"

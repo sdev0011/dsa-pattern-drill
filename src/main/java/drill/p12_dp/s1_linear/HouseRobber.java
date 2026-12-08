@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Take or skip
  *
  * PROBLEM
- * nums[i] is the money in house i (in a line). You cannot rob two adjacent houses. Return
- * the maximum.
+ * Houses stand along a street, and nums[i] is the money in house i. Robbing two adjacent
+ * houses sets off an alarm.
  *
- * NOTE
+ * Return the largest amount you can rob without robbing two neighbours.
+ *
+ * HINT
  * Cannot rob adjacent houses. Max money. Two rolling variables, not an n-array, once the
  * recurrence is clear.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 3, 1}
  *     Output: 4
+ *     Explanation: Rob house 0 (1) and house 2 (3): 4 in total.
  *
  *   Example 2
  *     Input:  nums = {2, 7, 9, 3, 1}

@@ -8,19 +8,25 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Rolling hash and KMP
  *
  * PROBLEM
- * Lowercase s. Return a longest substring that occurs at least twice (occurrences may
- * overlap); if several have that length, any one. Return "" if none. n can be 30000: no
- * O(n^2) table.
+ * Given a lowercase string s, return any longest substring that appears at least twice in s
+ * (the two copies may overlap). If several have the same length, any one is accepted. If no
+ * substring repeats, return "".
  *
- * NOTE
+ * s can have 30,000 characters, so an O(n^2) table will not fit.
+ *
+ * HINT
  * Longest substring that appears at least twice. Binary search the length. For a fixed
  * length, rolling-hash every window and look for a repeated hash, then confirm the
  * characters. n can be 1e5, so the O(n^2) DP is out.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "banana"
  *     Output: "ana"
+ *     Explanation: "ana" appears starting at index 1 and at index 3. The copies
+ *     overlap, which is allowed.
  *
  *   Example 2
  *     Input:  s = "abcd"

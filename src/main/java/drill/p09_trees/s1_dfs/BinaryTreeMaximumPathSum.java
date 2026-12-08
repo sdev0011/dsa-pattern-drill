@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Binary trees  >  DFS return plus global
  *
  * PROBLEM
- * A path is any sequence of nodes connected by edges, each node used once, at least one
- * node. It may start and end anywhere. Return the maximum path sum. Values may be negative.
+ * A path in a binary tree is a sequence of nodes where each pair of neighbours is joined by
+ * an edge. No node appears twice, and the path does not have to pass through the root. The
+ * path sum is the sum of the node values on it.
  *
- * NOTE
+ * Given the root (values may be negative), return the maximum path sum of any non-empty
+ * path.
+ *
+ * HINT
  * A path may start and end anywhere. Negative children are refused. The bend is global; the
  * return is one chain. An all-negative tree must still return the largest node.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [1, 2, 3]
  *     Output: 6
+ *     Explanation: The path 2 -> 1 -> 3 has sum 6.
  *
  *   Example 2
  *     Input:  root = [-10, 9, 20, null, null, 15, 7]

@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Bits  >  Bitmasks
  *
  * PROBLEM
- * Values are distinct (n <= 20). Return every subset by iterating masks 0 .. 2^n - 1, not
- * by recursion.
+ * Given an array of distinct integers (at most 20 of them), return all subsets. Build them
+ * by counting a bitmask from 0 to 2^n - 1, where bit i says whether nums[i] is in the
+ * subset. Do not use recursion.
  *
- * NOTE
+ * HINT
  * Build all subsets by iterating masks, as a second implementation next to the recursive
  * one. The order will differ. The set of answers will not.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 3}
  *     Output: [{}, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}]  (any order)
+ *     Explanation: Mask 0b101 means nums[0] and nums[2], which is {1, 3}. The 8 masks
+ *     give the 8 subsets.
  *
  *   Example 2
  *     Input:  nums = {}

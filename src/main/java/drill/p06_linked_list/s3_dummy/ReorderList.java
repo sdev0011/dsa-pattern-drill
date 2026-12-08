@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Linked list  >  Dummy, merge, split
  *
  * PROBLEM
- * Reorder L0, L1, ..., Ln into L0, Ln, L1, Ln-1, L2, ... in place, O(1) extra. Return
- * nothing.
+ * Given a list L0 -> L1 -> ... -> Ln-1 -> Ln, reorder it in place to L0 -> Ln -> L1 -> Ln-1
+ * -> L2 -> Ln-2 -> ...
  *
- * NOTE
+ * Change links, not values, and use O(1) extra memory. The method returns nothing.
+ *
+ * HINT
  * L0, Ln, L1, Ln-1, ... in place. Middle, reverse the right half, then alternate. Do not
  * use an array unless you are explaining the slow way.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  1 -> 2 -> 3 -> 4
  *     After:  1 -> 4 -> 2 -> 3
+ *     Explanation: Take from the front, then from the back, alternately: 1, 4, 2, 3.
  *
  *   Example 2
  *     Input:  1 -> 2 -> 3 -> 4 -> 5

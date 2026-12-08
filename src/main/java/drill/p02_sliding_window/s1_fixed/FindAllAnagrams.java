@@ -8,16 +8,23 @@ import drill.common.*;
  * Pattern: Sliding window  >  Fixed length
  *
  * PROBLEM
- * Lowercase strings. Return every start index i (ascending) where s[i, i + p.length()) is
- * an anagram of p.
+ * Given two lowercase strings s and p, find every index i in s where the substring of
+ * length p.length() starting at i is an anagram of p (the same letters with the same
+ * counts).
  *
- * NOTE
+ * Return the starting indexes in increasing order.
+ *
+ * HINT
  * Return every start index in s where the window of length p.length() is an anagram of p.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "cbaebabacd", p = "abc"
  *     Output: [0, 6]
+ *     Explanation: The substring at index 0 is "cba" and the one at index 6 is "bac".
+ *     Both are anagrams of "abc".
  *
  *   Example 2
  *     Input:  s = "abab", p = "ab"

@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Two pointers  >  k-sum after sorting
  *
  * PROBLEM
- * Return every unique triplet [a, b, c] of values (from distinct indexes) with a + b + c ==
- * 0. Triplets and the values inside each triplet may be in any order. No duplicate
- * triplets.
+ * Given an integer array nums, return every triplet [nums[i], nums[j], nums[k]] such that
+ * i, j and k are three different indexes and the three values add up to 0.
  *
- * NOTE
+ * The answer must not contain the same triplet twice (two triplets are the same if they
+ * have the same three values). Triplets may be returned in any order, and the values inside
+ * a triplet may be in any order.
+ *
+ * HINT
  * Ints may be negative. Return unique triplets that sum to 0.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {-1, 0, 1, 2, -1, -4}
  *     Output: [{-1, -1, 2}, {-1, 0, 1}]  (any order)
+ *     Explanation: -1 + -1 + 2 = 0 and -1 + 0 + 1 = 0. The input has two -1s, but [-1,
+ *     0, 1] is listed once.
  *
  *   Example 2
  *     Input:  nums = {0, 0, 0, 0}

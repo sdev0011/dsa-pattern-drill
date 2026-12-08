@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Sequences and two strings
  *
  * PROBLEM
- * Return the length of the longest palindromic subsequence (not substring) of s.
+ * Given a string s, return the length of the longest subsequence of s that is a palindrome.
+ * A subsequence may skip characters; it does not have to be contiguous.
  *
- * NOTE
+ * HINT
  * Not substring. LPS length is the LCS of the string and its reverse. A direct interval DP
  * on dp[l][r] is the same cost and is the form to reuse for burst-style problems.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "bbbab"
  *     Output: 4
+ *     Explanation: "bbbb" is a palindromic subsequence of length 4.
  *
  *   Example 2
  *     Input:  s = "cbbd"

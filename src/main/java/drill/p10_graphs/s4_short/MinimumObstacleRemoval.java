@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Graphs  >  Weighted shortest path
  *
  * PROBLEM
- * grid of 0 (empty) and 1 (obstacle); the corners are 0. Move 4 ways; stepping onto an
- * obstacle removes it at cost 1, stepping onto an empty cell is free. Return the minimum
- * obstacles removed to reach the bottom-right from the top-left.
+ * grid has 0 for an empty cell and 1 for an obstacle. You move up, down, left or right.
+ * Stepping onto an obstacle removes it at a cost of 1; stepping onto an empty cell is free.
  *
- * NOTE
+ * Return the minimum number of obstacles you must remove to get from the top-left to the
+ * bottom-right cell. Both corners are always empty.
+ *
+ * HINT
  * Grid, removing an obstacle costs 1, an empty step costs 0. Shortest path. 0-1 BFS.
  * Dijkstra is correct and slower; plain BFS is wrong.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  grid = {{0, 1, 1}, {1, 1, 0}, {1, 1, 0}}
  *     Output: 2
+ *     Explanation: Every route has to break through at least two obstacles.
  *
  *   Example 2
  *     Input:  grid = {{0, 1, 0, 0, 0}, {0, 1, 0, 1, 0}, {0, 0, 0, 1, 0}}

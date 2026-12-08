@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Prefix plus hashmap
  *
  * PROBLEM
- * nums holds only 0 and 1. Return the length of the longest subarray with equal numbers of
- * 0 and 1.
+ * Given a binary array nums (only 0s and 1s), return the length of the longest contiguous
+ * subarray that contains the same number of 0s and 1s.
  *
- * NOTE
+ * HINT
  * 0/1 array. Longest subarray with an equal number of 0s and 1s. Map one of the values to
  * -1.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {0, 1}
  *     Output: 2
+ *     Explanation: [0, 1] has one 0 and one 1, so the answer is 2.
  *
  *   Example 2
  *     Input:  nums = {0, 1, 0}

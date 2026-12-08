@@ -8,16 +8,22 @@ import drill.common.*;
  * Pattern: Linked list  >  Dummy, merge, split
  *
  * PROBLEM
- * Both lists are sorted ascending. Splice their existing nodes into one sorted list (do not
- * allocate a node per value; the tests check node identity).
+ * You are given the heads of two linked lists, each sorted in non-decreasing order. Merge
+ * them into one sorted list and return its head.
  *
- * NOTE
+ * Reuse the existing nodes by relinking them; do not create a new node for each value (the
+ * tests check this).
+ *
+ * HINT
  * Splicing existing nodes, not allocating a new node per value. Dummy tail.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  a = 1 -> 2 -> 4, b = 1 -> 3 -> 4
  *     Output: 1 -> 1 -> 2 -> 3 -> 4 -> 4
+ *     Explanation: Take the smaller head each time: 1, 1, 2, 3, 4, 4.
  *
  *   Example 2
  *     Input:  a = (empty), b = 0

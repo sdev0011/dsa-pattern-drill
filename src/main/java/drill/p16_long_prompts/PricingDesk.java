@@ -18,20 +18,24 @@ import drill.common.*;
  * Greedy, summing every upward day, is the right answer only when cool is 0 and K is
  * unlimited. Say the sentence that kills the greedy as soon as cool is positive.
  *
- * CONTRACT FOR THIS FILE
- * prices[i] is the price on day i. Hold at most one unit.
- * maxProfitWithCooldown: after selling on day i you may buy again only on day i + cool + 1
- * or later (cool <= 10).
- * maxProfitAtMostKSells: no cooldown, at most k completed sells (k <= 100). n up to 100000.
+ * WHAT TO IMPLEMENT
+ * prices[i] is the price on day i, and you may hold at most one unit at a time.
+ *
+ * maxProfitWithCooldown(prices, cool): after selling on day i, you may buy again only on
+ * day i + cool + 1 or later. Return the maximum profit.
+ * maxProfitAtMostKSells(prices, k): no cooldown, but at most k completed sales. Return the
+ * maximum profit.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  prices = {1, 2, 3, 0, 2}, cool = 1
- *     Output: 3
+ *     maxProfitWithCooldown({1, 2, 3, 0, 2}, 1) -> 3
+ *     maxProfitWithCooldown({1, 2, 3, 0, 2}, 0) -> 4
+ *     Explanation: With cool = 1: buy at 1, sell at 2, skip the cooldown day, buy at
+ *     0, sell at 2. Profit 1 + 2 = 3.
  *
  *   Example 2
- *     Input:  prices = {1, 2, 3, 0, 2}, cool = 0
- *     Output: 4
+ *     maxProfitAtMostKSells({3, 2, 6, 5, 0, 3}, 2) -> 7
+ *     maxProfitAtMostKSells({7, 1, 5, 3, 6, 4}, 1) -> 5
  *
  * CONSTRAINTS
  *   - 1 <= prices.length <= 10^5

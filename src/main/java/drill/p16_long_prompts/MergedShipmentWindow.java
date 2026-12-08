@@ -18,23 +18,24 @@ import drill.common.*;
  * acceptable only if you also give the faster merge, because the interviewer will ask why
  * you sorted sorted data.
  *
- * CONTRACT FOR THIS FILE
- * streams[w] is warehouse w's shipments {eta, weight}, sorted by eta; weights are positive.
- * merge: one list of rows {eta, weight, w}, sorted by eta; equal etas ordered by warehouse
- * index, and within one warehouse in original order. Use a heap of stream heads (O(n log
- * k)), not a full sort.
- * longestExactSegment: over the merged list, the longest contiguous run whose weights sum
- * to exactly truck (64-bit). Return {startIndex, endIndex} inclusive; on a length tie the
- * smaller start; {} if none.
+ * WHAT TO IMPLEMENT
+ * merge(streams): each warehouse w has a list of shipments {eta, weight} sorted by eta.
+ * Merge them into one list of rows {eta, weight, w} sorted by eta. Rows with equal etas are
+ * ordered by warehouse index, and rows from the same warehouse keep their original order.
+ * Use a heap of stream heads, not a full sort.
+ *
+ * longestExactSegment(merged, truck): weights are positive. Find the longest contiguous run
+ * of rows whose weights add up to exactly truck (use long). Return {startIndex, endIndex}
+ * inclusive; on a tie, return the run that starts first; return {} if none exists.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  merged = {{1, 2, 0}, {2, 2, 0}, {3, 2, 0}}, truck = 2
- *     Output: {0, 0}
- *
- *   Example 2
- *     Input:  merged = {{1, 3, 0}, {2, 1, 0}, {3, 1, 0}, {4, 1, 0}}, truck = 3
- *     Output: {1, 3}
+ *     merge({ {{1, 5}, {4, 2}}, {{1, 3}, {2, 4}}, {} })
+ *       -> {{1, 5, 0}, {1, 3, 1}, {2, 4, 1}, {4, 2, 0}}
+ *     longestExactSegment(that, 7) -> {1, 2}
+ *     longestExactSegment(that, 9) -> {1, 3}
+ *     Explanation: The merged list has weights 5, 3, 4, 2. The run 3 + 4 = 7 covers
+ *     indexes 1 to 2.
  *
  * CONSTRAINTS
  *   - 1 <= streams.length <= 1000

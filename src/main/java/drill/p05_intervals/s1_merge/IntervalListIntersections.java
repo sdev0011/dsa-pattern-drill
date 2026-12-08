@@ -8,17 +8,25 @@ import drill.common.*;
  * Pattern: Intervals  >  Sort by start and merge
  *
  * PROBLEM
- * Two lists of closed intervals, each sorted and internally disjoint. Return their
- * intersections, sorted. A single shared point counts ([5,5]).
+ * You are given two lists of closed intervals. Each list is sorted by start and has no
+ * overlaps inside it.
  *
- * NOTE
+ * Return the intersection of the two lists: every interval where some interval of the first
+ * list and some interval of the second list overlap. A single shared point counts (for
+ * example [5, 5]). Return the result sorted.
+ *
+ * HINT
  * Two lists, each internally disjoint and sorted. Return their intersections. Advance the
  * list whose current interval ends first.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  firstList = {{1, 3}, {5, 9}}, secondList = {}
  *     Output: {}
+ *     Explanation: The second list is empty, so nothing can overlap and the answer is
+ *     empty.
  *
  *   Example 2
  *     Input:  firstList = {{1, 10}}, secondList = {{2, 3}, {5, 6}}

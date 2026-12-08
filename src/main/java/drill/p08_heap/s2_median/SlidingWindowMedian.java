@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Heaps  >  Two heaps
  *
  * PROBLEM
- * Return the median of every window of length k, left to right (mean of two middles when k
- * is even). Values span the whole int range.
+ * Given an array nums and a window size k, return the median of every window of k
+ * consecutive elements, from left to right. For an even k, the median is the average of the
+ * two middle values. Values span the whole int range.
  *
- * NOTE
+ * HINT
  * Median of every window of size k. You must delete the element that falls out. Lazy
  * deletion on both heaps, and keep the size counters honest after skips.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 3, -1, -3, 5, 3, 6, 7}, k = 3
  *     Output: {1, -1, -1, 3, 5, 6}
+ *     Explanation: The windows are [1,3,-1], [3,-1,-3], [-1,-3,5], [-3,5,3], [5,3,6]
+ *     and [3,6,7]. Their medians are 1, -1, -1, 3, 5, 6.
  *
  *   Example 2
  *     Input:  nums = {1, 2, 3, 4, 2, 3, 1, 4, 2}, k = 3

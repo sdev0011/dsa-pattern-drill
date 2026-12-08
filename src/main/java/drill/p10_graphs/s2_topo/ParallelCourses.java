@@ -8,19 +8,25 @@ import drill.common.*;
  * Pattern: Graphs  >  Topological order
  *
  * PROBLEM
- * Courses 1..n. relations[i] = {prev, next}: prev must be finished in an earlier semester
- * than next (note: LeetCode uses this order here). Any number of courses fit in one
- * semester. Return the minimum number of semesters, or -1 if a cycle makes it impossible.
+ * There are n courses labelled 1 to n. Each relations[i] = {prev, next} means prev must be
+ * finished in an earlier semester than next. In one semester you may take any number of
+ * courses whose prerequisites are already done.
  *
- * NOTE
+ * Return the minimum number of semesters needed to take every course, or -1 if that is
+ * impossible because of a cycle.
+ *
+ * HINT
  * Minimum semesters if every ready course can run in the same semester. That is the longest
  * chain of prerequisites, which equals the number of Kahn rounds when you pop the whole
  * queue each round. It is not n minus something.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 3, relations = {{1, 3}, {2, 3}}
  *     Output: 2
+ *     Explanation: Take courses 1 and 2 in semester 1, then course 3 in semester 2.
  *
  *   Example 2
  *     Input:  n = 3, relations = {{1, 2}, {2, 3}, {3, 1}}

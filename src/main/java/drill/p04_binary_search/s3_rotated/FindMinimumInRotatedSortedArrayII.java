@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Binary search  >  Rotated, peak, one-sided
  *
  * PROBLEM
- * Like the distinct version, but duplicates are allowed. Return the minimum. Worst case
- * O(n) is honest.
+ * Same as Find Minimum in Rotated Sorted Array, but the array may contain duplicate values.
+ * Return the minimum value.
  *
- * NOTE
+ * With duplicates, the worst case (for example all values equal) cannot do better than
+ * O(n). Say that out loud in an interview.
+ *
+ * HINT
  * Duplicates allowed. When a[mid] == a[hi], you cannot pick a side. Shrink hi. State the
  * worst-case complexity out loud.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 3, 5}
  *     Output: 1
+ *     Explanation: The array is not rotated, so the minimum is the first element, 1.
  *
  *   Example 2
  *     Input:  nums = {2, 2, 2, 0, 1}

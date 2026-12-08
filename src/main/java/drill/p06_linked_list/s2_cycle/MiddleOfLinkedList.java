@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Linked list  >  Fast and slow
  *
  * PROBLEM
- * Return the middle node. For an even length, return the second of the two middles. One
- * pass.
+ * Given the head of a non-empty linked list, return its middle node. If the list has an
+ * even number of nodes, return the second of the two middle nodes. Do it in one pass.
  *
- * NOTE
+ * HINT
  * Return the middle. On an even length, return the second middle. One fast/slow walk, no
  * length count.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  1 -> 2 -> 3 -> 4 -> 5
  *     Output: the node with val 3
+ *     Explanation: The list has 5 nodes, so the middle is the 3rd one.
  *
  *   Example 2
  *     Input:  1 -> 2 -> 3 -> 4 -> 5 -> 6

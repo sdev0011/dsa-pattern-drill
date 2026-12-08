@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  Lowest bit and ranges
  *
  * PROBLEM
- * 0 <= left <= right <= Integer.MAX_VALUE. Return the AND of every integer in [left,
- * right]. Do not loop over the range.
+ * Given 0 <= left <= right, return the bitwise AND of every integer from left to right
+ * inclusive. Do not loop over the range.
  *
- * NOTE
+ * HINT
  * AND of every integer in [left, right]. The bits that differ inside the range die. Shift
  * until left == right, then shift back.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  left = 5, right = 7
  *     Output: 4
+ *     Explanation: 5 & 6 & 7 = 101 & 110 & 111 = 100 = 4.
  *
  *   Example 2
  *     Input:  left = 0, right = 0

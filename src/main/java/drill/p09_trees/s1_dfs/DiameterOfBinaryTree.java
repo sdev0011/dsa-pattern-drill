@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Binary trees  >  DFS return plus global
  *
  * PROBLEM
- * Return the number of edges on the longest path between any two nodes. The path need not
- * pass the root.
+ * Given the root of a binary tree, return the length of its diameter: the number of edges
+ * on the longest path between any two nodes. That path may or may not pass through the
+ * root.
  *
- * NOTE
+ * HINT
  * Longest path in edges between any two nodes. The bend is recorded at each node as
  * leftHeight + rightHeight. Return the height upward, not the diameter.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [1, 2, 3, 4, 5]
  *     Output: 3
+ *     Explanation: The longest path is 4 -> 2 -> 1 -> 3 (or 5 -> 2 -> 1 -> 3), which
+ *     has 3 edges.
  *
  *   Example 2
  *     Input:  root = [1, 2]

@@ -8,11 +8,17 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Built prefix for queries
  *
  * PROBLEM
- * Constructor gets the array once. sumRange(left, right) returns the sum of
- * nums[left..right] inclusive, and is called many times.
+ * Design a class that is built once from an integer array nums and then answers many
+ * queries.
  *
- * NOTE
+ * RangeSumQueryImmutable(int[] nums) stores the data. sumRange(left, right) returns
+ * nums[left] + nums[left + 1] + ... + nums[right], with both ends included. Each query
+ * should run in O(1) after an O(n) setup.
+ *
+ * HINT
  * Many calls for the sum of [l, r] on a fixed array. Build once.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -20,6 +26,8 @@ import drill.common.*;
  *     sumRange(0, 2) -> 1
  *     sumRange(2, 5) -> -1
  *     sumRange(0, 5) -> -3
+ *     Explanation: sumRange(0, 2) = -2 + 0 + 3 = 1, sumRange(2, 5) = 3 - 5 + 2 - 1 =
+ *     -1, and sumRange(0, 5) adds everything to get -3.
  *
  * CONSTRAINTS
  *   - 1 <= nums.length <= 10^4

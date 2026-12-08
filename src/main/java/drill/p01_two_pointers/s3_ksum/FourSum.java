@@ -8,17 +8,25 @@ import drill.common.*;
  * Pattern: Two pointers  >  k-sum after sorting
  *
  * PROBLEM
- * Return every unique quadruplet of values (distinct indexes) summing to target. Any order.
- * Values go up to 1e9: the sum of four of them overflows int.
+ * Given an integer array nums and an integer target, return every unique quadruplet
+ * [nums[a], nums[b], nums[c], nums[d]] with a, b, c, d all different and the four values
+ * summing to target.
  *
- * NOTE
+ * No quadruplet may appear twice. Return them in any order. Values can be as large as 10^9,
+ * so the sum of four of them does not fit in an int: add them as long.
+ *
+ * HINT
  * Unique quadruplets that sum to target. One extra outer loop around 3Sum. Skip duplicates
  * on every index.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 0, -1, 0, -2, 2}, target = 0
  *     Output: [{-2, -1, 1, 2}, {-2, 0, 0, 2}, {-1, 0, 0, 1}]  (any order)
+ *     Explanation: The three distinct groups of four values that sum to 0 are {-2, -1,
+ *     1, 2}, {-2, 0, 0, 2} and {-1, 0, 0, 1}.
  *
  *   Example 2
  *     Input:  nums = {2, 2, 2, 2, 2}, target = 8

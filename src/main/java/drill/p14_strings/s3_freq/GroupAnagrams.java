@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Whole-string frequency
  *
  * PROBLEM
- * Lowercase strings. Group the strings that are anagrams of each other. Groups and members
- * in any order.
+ * Given an array of lowercase strings, group together the strings that are anagrams of each
+ * other. Return the groups in any order, with the strings inside each group in any order.
  *
- * NOTE
+ * HINT
  * Cluster strings that are anagrams of each other. The map key is the signature. Do not
  * sort the groups more than the signature requires.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  strs = {"eat", "tea", "tan", "ate", "nat", "bat"}
  *     Output: [[bat], [nat, tan], [ate, eat, tea]]  (any order)
+ *     Explanation: eat, tea and ate share the same letters, as do tan and nat. bat is
+ *     on its own.
  *
  *   Example 2
  *     Input:  strs = {""}

@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  XOR cancellation
  *
  * PROBLEM
- * Exactly two values appear once; every other value appears twice. Return the two, in any
- * order. O(1) extra memory.
+ * In the array nums exactly two values appear once, and every other value appears exactly
+ * twice. Return the two single values in any order, using O(1) extra memory.
  *
- * NOTE
+ * HINT
  * Two elements appear once, every other element twice. Return the two uniques. Split by a
  * bit that is set in the xor of everything.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 1, 3, 2, 5}
  *     Output: {3, 5}  (any order)
+ *     Explanation: 1 and 2 are paired, while 3 and 5 appear once.
  *
  *   Example 2
  *     Input:  nums = {-1, 0}

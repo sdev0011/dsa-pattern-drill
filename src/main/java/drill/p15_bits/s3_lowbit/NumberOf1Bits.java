@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  Lowest bit and ranges
  *
  * PROBLEM
- * Treat n as an unsigned 32-bit value. Return how many bits are set.
+ * Treat the 32-bit integer n as unsigned and return how many of its bits are 1 (its Hamming
+ * weight). Negative inputs mean the top bit is set.
  *
- * NOTE
+ * HINT
  * Count the set bits of an unsigned 32-bit value. The Kernighan loop. In Java, use >>> or
  * treat the input as unsigned so a leading 1 does not sign-extend a loop.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 11
  *     Output: 3
+ *     Explanation: 11 in binary is 1011, which has three 1 bits.
  *
  *   Example 2
  *     Input:  n = 128

@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Backtracking  >  Subsets and combinations
  *
  * PROBLEM
- * Return every k-element subset of 1..n, in any order.
+ * Given n and k, return every combination of k different numbers chosen from 1 to n. Order
+ * inside a combination does not matter, and combinations can be returned in any order.
  *
- * NOTE
+ * HINT
  * All k-subsets of 1..n. Record only when the path length is k. Prune when the remaining
  * numbers cannot fill the path.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 4, k = 2
  *     Output: [{1, 2}, {1, 3}, {1, 4}, {2, 3}, {2, 4}, {3, 4}]  (any order)
+ *     Explanation: All 6 ways to choose 2 numbers from 1, 2, 3, 4.
  *
  *   Example 2
  *     Input:  n = 1, k = 1

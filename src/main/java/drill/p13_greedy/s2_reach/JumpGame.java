@@ -8,16 +8,19 @@ import drill.common.*;
  * Pattern: Greedy  >  Reach, jumps, and gas
  *
  * PROBLEM
- * Start at index 0; nums[i] is the maximum jump from i. Return true if the last index is
- * reachable.
+ * You start at index 0, and nums[i] is the furthest you can jump forward from index i (you
+ * may also jump fewer steps). Return true if you can reach the last index.
  *
- * NOTE
+ * HINT
  * a[i] is the maximum jump length. Can you reach the last index? One reach integer.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {2, 3, 1, 1, 4}
  *     Output: true
+ *     Explanation: Jump 1 step to index 1, then 3 steps to the last index.
  *
  *   Example 2
  *     Input:  nums = {3, 2, 1, 0, 4}

@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Graphs  >  BFS and flood fill
  *
  * PROBLEM
- * 0 is open, 1 is blocked. Move in 8 directions. Return the number of cells on the shortest
- * clear path from top-left to bottom-right (both ends count), or -1.
+ * In an n x n grid, 0 is an open cell and 1 is blocked. You may move to any of the 8
+ * neighbouring cells, including diagonals.
  *
- * NOTE
+ * Return the number of cells on the shortest path from the top-left to the bottom-right
+ * corner, counting both ends. If either corner is blocked or no path exists, return -1.
+ *
+ * HINT
  * 8-directional, cells with 0 are open. Shortest path from the top-left to the bottom-
  * right. Length counts both ends. Blocked start returns -1.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  grid = {{0, 1}, {1, 0}}
  *     Output: 2
+ *     Explanation: Move diagonally from (0, 0) to (1, 1): the path has 2 cells.
  *
  *   Example 2
  *     Input:  grid = {{0, 0, 0}, {1, 1, 0}, {1, 1, 0}}

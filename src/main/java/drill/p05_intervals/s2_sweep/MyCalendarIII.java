@@ -8,14 +8,16 @@ import drill.common.*;
  * Pattern: Intervals  >  Line sweep
  *
  * PROBLEM
- * book(start, end) adds the half-open interval [start, end) and returns the largest k such
- * that some point is now covered by k booked intervals. At most a few hundred calls: re-
- * sweeping is acceptable.
+ * Implement a calendar. Each call book(start, end) adds the half-open interval [start, end)
+ * and returns k: the largest number of booked intervals that all cover one common point,
+ * considering everything booked so far.
  *
- * NOTE
+ * HINT
  * After each added interval, return the maximum k such that some point is covered k times.
  * n is a few hundred: resweeping is acceptable. A segment tree is the follow-up, not the
  * first answer.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -25,6 +27,8 @@ import drill.common.*;
  *     book(5, 15)  -> 3
  *     book(5, 10)  -> 3
  *     book(25, 55) -> 3
+ *     Explanation: After the fourth booking, the point 10 is covered by [10, 20], [10,
+ *     40] and [5, 15], so k becomes 3. Later bookings never push any point above 3.
  *
  * CONSTRAINTS
  *   - 0 <= start < end <= 10^9

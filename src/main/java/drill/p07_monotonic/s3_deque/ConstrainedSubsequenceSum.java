@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Monotonic deque
  *
  * PROBLEM
- * Pick a non-empty subsequence such that every two consecutive picked indexes i < j satisfy
- * j - i <= k. Return the maximum sum.
+ * Given an integer array nums and an integer k, pick a non-empty subsequence (keep the
+ * original order and skip any elements) such that every two neighbouring picks are at most
+ * k indexes apart.
  *
- * NOTE
+ * Return the maximum possible sum.
+ *
+ * HINT
  * Like Jump Game VI with a stated k. If your solution sorts each window, stop and use the
  * deque.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {10, 2, -10, 5, 20}, k = 2
  *     Output: 37
+ *     Explanation: Pick 10, 2, 5, 20 at indexes 0, 1, 3, 4. Neighbouring picks are at
+ *     most 2 apart, and the sum is 37.
  *
  *   Example 2
  *     Input:  nums = {-1, -2, -3}, k = 1

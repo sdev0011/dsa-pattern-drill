@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Linked list  >  Fast and slow
  *
  * PROBLEM
- * nums has n + 1 values, each in 1..n, and exactly one value repeats (possibly many times).
- * Return it. O(1) extra memory and do not modify nums (the tests check).
+ * You are given an array nums of n + 1 integers, each between 1 and n inclusive. Exactly
+ * one value repeats (it may appear more than twice). Return that value.
  *
- * NOTE
+ * You must not modify nums (the tests check) and you must use O(1) extra memory. Hint:
+ * treat each value as a pointer to the next index.
+ *
+ * HINT
  * Array of n + 1 ints, each in 1..n, one duplicate. O(1) extra memory and do not modify the
  * array. Treat the value as the next index. The duplicate is the cycle entrance.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 3, 4, 2, 2}
  *     Output: 2
+ *     Explanation: 2 appears twice.
  *
  *   Example 2
  *     Input:  nums = {3, 1, 3, 4, 2}

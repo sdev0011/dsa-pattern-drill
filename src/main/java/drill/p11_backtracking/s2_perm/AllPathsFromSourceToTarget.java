@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Backtracking  >  Permutations
  *
  * PROBLEM
- * graph[i] lists the nodes i has an edge to. The graph is a DAG on 0..n-1. Return every
- * path from 0 to n - 1, in any order.
+ * graph[i] lists the nodes you can go to from node i. The graph is a directed acyclic graph
+ * (no cycles) on nodes 0 to n - 1.
  *
- * NOTE
+ * Return every path from node 0 to node n - 1, in any order.
+ *
+ * HINT
  * DAG, edges point forward. Enumerate every path from 0 to n - 1. This is a permutation of
  * choices along edges, not of all nodes. No used-array if the graph is a DAG; the node
  * index only moves forward.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  graph = {{1, 2}, {3}, {3}, {}}
  *     Output: [[0, 1, 3], [0, 2, 3]]  (any order)
+ *     Explanation: 0 -> 1 -> 3 and 0 -> 2 -> 3.
  *
  *   Example 2
  *     Input:  graph = {{4, 3, 1}, {3, 2, 4}, {3}, {4}, {}}

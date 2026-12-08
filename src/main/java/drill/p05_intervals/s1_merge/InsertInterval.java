@@ -8,17 +8,25 @@ import drill.common.*;
  * Pattern: Intervals  >  Sort by start and merge
  *
  * PROBLEM
- * intervals is sorted by start and disjoint. Insert newInterval, merging anything it
- * overlaps or touches. Return the sorted disjoint result. Aim for one linear pass, no sort.
+ * You are given a list of intervals that is already sorted by start and has no overlaps,
+ * plus one new interval.
  *
- * NOTE
+ * Insert the new interval so the list stays sorted and non-overlapping, merging it with
+ * every interval it overlaps or touches. Return the resulting list. Aim for a single linear
+ * pass, without sorting.
+ *
+ * HINT
  * The list is already sorted and disjoint. Insert one interval and merge only what it
  * touches. Do not sort if you can write the linear scan.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  intervals = {{1, 3}, {6, 9}}, newInterval = {2, 5}
  *     Output: {{1, 5}, {6, 9}}
+ *     Explanation: {2, 5} overlaps {1, 3}, so they merge into {1, 5}. {6, 9} is
+ *     untouched.
  *
  *   Example 2
  *     Input:  intervals = {{1, 2}, {3, 5}, {6, 7}, {8, 10}, {12, 16}}, newInterval = {4, 8}

@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Two pointers  >  k-sum after sorting
  *
  * PROBLEM
- * Count index triplets i < j < k whose values can be triangle sides: every pair sums to
- * more than the third. Values are non-negative.
+ * Given an array nums of non-negative integers, count how many triplets of indexes i < j <
+ * k could be the side lengths of a triangle.
  *
- * NOTE
+ * Three lengths form a triangle only if every pair of them adds up to more than the third.
+ * Once the three are sorted as a <= b <= c, it is enough to check a + b > c.
+ *
+ * HINT
  * Count triplets that can be the sides of a triangle. Fix the largest side, then count
  * pairs in one inner scan.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {2, 2, 3, 4}
  *     Output: 3
+ *     Explanation: The valid triplets are (2, 3, 4) using the first 2, (2, 3, 4) using
+ *     the second 2, and (2, 2, 3). (2, 2, 4) fails because 2 + 2 is not more than 4.
  *
  *   Example 2
  *     Input:  nums = {4, 2, 3, 4}

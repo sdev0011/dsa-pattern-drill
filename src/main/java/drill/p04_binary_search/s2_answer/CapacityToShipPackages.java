@@ -8,18 +8,24 @@ import drill.common.*;
  * Pattern: Binary search  >  Search on the answer
  *
  * PROBLEM
- * Packages ship in the given order. Each day the ship carries a contiguous run whose total
- * weight is at most its capacity. Return the minimum capacity that ships everything within
- * `days` days.
+ * Packages must be shipped in the given order. weights[i] is the weight of package i. Each
+ * day the ship takes the next contiguous run of packages, and the total weight loaded that
+ * day may not exceed the ship's capacity.
  *
- * NOTE
+ * Return the smallest capacity that ships every package within days days.
+ *
+ * HINT
  * Packages stay in order. Minimize capacity so they ship within D days. The check is a
  * greedy day counter.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  weights = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, days = 5
  *     Output: 15
+ *     Explanation: With capacity 15 the days are [1..5], [6,7], [8], [9], [10]: 5
+ *     days. Capacity 14 would need 6 days.
  *
  *   Example 2
  *     Input:  weights = {3, 2, 2, 4, 1, 4}, days = 3

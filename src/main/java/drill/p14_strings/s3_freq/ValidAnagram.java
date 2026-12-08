@@ -8,15 +8,19 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Whole-string frequency
  *
  * PROBLEM
- * Lowercase strings. Return true if t is an anagram of s.
+ * Given two lowercase strings s and t, return true if t is an anagram of s: it uses exactly
+ * the same letters the same number of times.
  *
- * NOTE
+ * HINT
  * Are s and t anagrams? Counts, not a sort, unless you are explaining the baseline.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "anagram", t = "nagaram"
  *     Output: true
+ *     Explanation: Both strings use a x3, n x1, g x1, r x1, m x1.
  *
  *   Example 2
  *     Input:  s = "rat", t = "car"

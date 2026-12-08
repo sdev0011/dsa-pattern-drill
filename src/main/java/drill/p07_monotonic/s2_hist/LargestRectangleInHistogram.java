@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
  * PROBLEM
- * heights are bar heights, width 1 each. Return the area of the largest rectangle under
- * them. Do not modify the input array (the tests check).
+ * heights[i] is the height of bar i in a histogram, and every bar has width 1. Return the
+ * area of the largest rectangle that fits entirely under the bars.
  *
- * NOTE
+ * Do not modify the input array (the tests check).
+ *
+ * HINT
  * Heights of adjacent bars. Largest rectangle that fits under them. Use the sentinel form.
  * Do not mutate the caller's array if a later part still needs it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  heights = {2, 1, 5, 6, 2, 3}
  *     Output: 10   (bars 5 and 6, width 2, height 5)
+ *     Explanation: The bars of height 5 and 6 side by side make a rectangle 2 wide and
+ *     5 tall: area 10.
  *
  *   Example 2
  *     Input:  heights = {2, 4}

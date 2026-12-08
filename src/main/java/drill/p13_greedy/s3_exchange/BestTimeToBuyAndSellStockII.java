@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Greedy  >  Exchange argument
  *
  * PROBLEM
- * Hold at most one share; buy and sell as often as you like (selling and buying again on
- * the same day is allowed). Return the maximum profit.
+ * prices[i] is a stock's price on day i. You may buy and sell as many times as you like,
+ * but you can hold at most one share at a time. Selling and buying again on the same day is
+ * allowed.
  *
- * NOTE
+ * Return the maximum total profit.
+ *
+ * HINT
  * As many transactions as you want, hold at most one share. Sum every upward step. If a
  * cooldown or a fee appears, this greedy is over; that is DP.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  prices = {7, 1, 5, 3, 6, 4}
  *     Output: 7
+ *     Explanation: Buy at 1, sell at 5 (+4). Buy at 3, sell at 6 (+3). Total 7.
  *
  *   Example 2
  *     Input:  prices = {1, 2, 3, 4, 5}

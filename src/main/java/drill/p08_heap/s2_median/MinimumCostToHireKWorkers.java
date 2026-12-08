@@ -8,19 +8,25 @@ import drill.common.*;
  * Pattern: Heaps  >  Two heaps
  *
  * PROBLEM
- * Hire exactly k workers. Each hired worker is paid in proportion to their quality (same
- * rate per unit of quality for the whole group), and at least wage[i]. Return the minimum
- * total pay (within 1e-5).
+ * There are n workers; worker i has quality[i] and expects at least wage[i]. Hire exactly k
+ * of them. In the hired group, everyone must be paid at the same rate per unit of quality,
+ * and each person must get at least their expected wage.
  *
- * NOTE
+ * Return the least total amount of money needed. Answers within 1e-5 are accepted.
+ *
+ * HINT
  * Pay is proportional to quality, and you pay at least wage[i]. Hire exactly k. Sort by
  * wage/quality ratio. A heap keeps the k smallest qualities in the window of workers you
  * are allowed to underpay at the current ratio.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  quality = {10, 20, 5}, wage = {70, 50, 30}, k = 2
  *     Output: 105.0
+ *     Explanation: Hire workers 0 and 2. Worker 0 needs 7 per unit of quality, so pay
+ *     70 to worker 0 and 35 to worker 2: 105 in total.
  *
  *   Example 2
  *     Input:  quality = {3, 1, 10, 10, 1}, wage = {4, 8, 2, 2, 7}, k = 3

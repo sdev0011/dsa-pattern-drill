@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Intervals  >  Schedule by earliest end
  *
  * PROBLEM
- * Intervals that only touch ([1,2] and [2,3]) do not overlap. Return the minimum number to
- * remove so the rest do not overlap.
+ * Given an array of intervals, return the minimum number of intervals you must remove so
+ * that the rest do not overlap. Intervals that only touch ([1, 2] and [2, 3]) do not count
+ * as overlapping.
  *
- * NOTE
+ * HINT
  * Minimum number of intervals to remove so the rest do not overlap. Compute how many you
  * can keep, then subtract from n.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  intervals = {{1, 2}, {2, 3}, {3, 4}, {1, 3}}
  *     Output: 1
+ *     Explanation: Remove [1, 3]. The remaining [1,2], [2,3], [3,4] only touch each
+ *     other.
  *
  *   Example 2
  *     Input:  intervals = {{1, 2}, {1, 2}, {1, 2}}

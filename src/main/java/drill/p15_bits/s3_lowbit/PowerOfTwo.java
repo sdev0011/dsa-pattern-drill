@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  Lowest bit and ranges
  *
  * PROBLEM
- * Return true iff n == 2^k for some k >= 0.
+ * Return true if n is a power of two, meaning n == 2^k for some integer k >= 0. Zero and
+ * negative numbers are not powers of two.
  *
- * NOTE
+ * HINT
  * True iff n is 2^k for k >= 0. Reject n <= 0. The single-bit test is the answer; a loop
  * that divides by 2 is the baseline.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 1
  *     Output: true
+ *     Explanation: 1 = 2^0.
  *
  *   Example 2
  *     Input:  n = 16

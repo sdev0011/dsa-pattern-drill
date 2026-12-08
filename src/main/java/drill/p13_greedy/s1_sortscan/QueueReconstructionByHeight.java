@@ -8,18 +8,26 @@ import drill.common.*;
  * Pattern: Greedy  >  Sort, then one scan
  *
  * PROBLEM
- * people[i] = {h, k}: k people in front of this person have height >= h. Return the queue
- * (front first) that satisfies every k. The answer is unique.
+ * People stand in a queue, but the list you are given is shuffled. Each person is {h, k}: h
+ * is their height, and k is how many people in front of them have a height greater than or
+ * equal to h.
  *
- * NOTE
+ * Rebuild the queue and return it from front to back. The input always describes exactly
+ * one valid queue.
+ *
+ * HINT
  * People are (h, k), k means how many people in front are taller or equal. Sort by height
  * descending, insert at index k. Say why shorter people already in the list do not affect
  * k.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  people = {{7, 0}, {4, 4}, {7, 1}, {5, 0}, {6, 1}, {5, 2}}
  *     Output: {{5, 0}, {7, 0}, {5, 2}, {6, 1}, {4, 4}, {7, 1}}
+ *     Explanation: In the answer, [5,2] has 5 and 7 in front of it (two people of
+ *     height at least 5), and [4,4] has four people taller in front of it.
  *
  *   Example 2
  *     Input:  people = {{6, 0}, {5, 0}, {4, 0}, {3, 2}, {2, 2}, {1, 4}}

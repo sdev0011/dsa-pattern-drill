@@ -8,15 +8,20 @@ import drill.common.*;
  * Pattern: Backtracking  >  Subsets and combinations
  *
  * PROBLEM
- * Values are distinct. Return every subset (the power set), in any order.
+ * Given an array of distinct integers, return all of its subsets (the power set), including
+ * the empty set and the full set. The result must not contain duplicate subsets, and it can
+ * be in any order.
  *
- * NOTE
+ * HINT
  * All subsets of distinct ints. 2^n of them. Copy the path when you record it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 3}
  *     Output: [{}, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}]  (any order)
+ *     Explanation: 3 elements give 2^3 = 8 subsets.
  *
  *   Example 2
  *     Input:  nums = {0}

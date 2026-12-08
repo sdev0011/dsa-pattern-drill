@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Graphs  >  Union-find
  *
  * PROBLEM
- * isConnected[i][j] == 1 means cities i and j are directly connected (symmetric, diagonal
- * is 1). Return the number of connected groups.
+ * There are n cities. isConnected[i][j] is 1 if city i and city j are directly connected,
+ * and 0 otherwise. A province is a group of cities connected directly or through other
+ * cities.
  *
- * NOTE
+ * Return the number of provinces.
+ *
+ * HINT
  * n cities, an adjacency matrix of friendships. Count connected components. Union each
  * edge, or BFS. If the matrix is dense, say the O(n^2) cost of reading it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  isConnected = {{1, 1, 0}, {1, 1, 0}, {0, 0, 1}}
  *     Output: 2
+ *     Explanation: Cities 0 and 1 form one province. City 2 is on its own.
  *
  *   Example 2
  *     Input:  isConnected = {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}

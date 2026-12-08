@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Linked list  >  Dummy, merge, split
  *
  * PROBLEM
- * Each list stores a non-negative number, least-significant digit first. Return their sum
- * the same way.
+ * Two non-negative integers are stored as linked lists, one digit per node, with the least
+ * significant digit first. Add the two numbers and return the sum as a list in the same
+ * format.
  *
- * NOTE
+ * Neither number has leading zeros, except the number 0 itself.
+ *
+ * HINT
  * Digits are stored least-significant first. Add with a carry. The loop must continue while
  * either list remains or the carry is 1. A dummy absorbs a new head.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  l1 = 2 -> 4 -> 3, l2 = 5 -> 6 -> 4   (342 + 465)
  *     Output: 7 -> 0 -> 8   (807)
+ *     Explanation: 342 + 465 = 807, which is stored as 7 -> 0 -> 8.
  *
  *   Example 2
  *     Input:  l1 = 9 -> 9 -> 9 -> 9 -> 9 -> 9 -> 9, l2 = 9 -> 9 -> 9 -> 9

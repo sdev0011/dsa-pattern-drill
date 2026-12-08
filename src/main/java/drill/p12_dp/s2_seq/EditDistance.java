@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Sequences and two strings
  *
  * PROBLEM
- * Return the minimum number of single-character inserts, deletes and replacements turning a
- * into b.
+ * Given two strings a and b, return the minimum number of operations to turn a into b. The
+ * allowed operations are: insert one character, delete one character, or replace one
+ * character.
  *
- * NOTE
+ * HINT
  * Minimum inserts, deletes, and replacements. Base row and column are the distances to the
  * empty string. A match costs 0, not 1.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  a = "horse", b = "ros"
  *     Output: 3
+ *     Explanation: horse -> rorse (replace h with r) -> rose (delete r) -> ros (delete
+ *     e): 3 operations.
  *
  *   Example 2
  *     Input:  a = "intention", b = "execution"

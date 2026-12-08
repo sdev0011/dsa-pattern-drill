@@ -8,15 +8,19 @@ import drill.common.*;
  * Pattern: Backtracking  >  Permutations
  *
  * PROBLEM
- * Values are distinct. Return every ordering, in any order.
+ * Given an array of distinct integers, return every possible ordering (permutation) of its
+ * elements, in any order.
  *
- * NOTE
+ * HINT
  * All orderings of distinct ints. used[i], depth n.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 3}
  *     Output: [{1, 2, 3}, {1, 3, 2}, {2, 1, 3}, {2, 3, 1}, {3, 1, 2}, {3, 2, 1}]  (any order)
+ *     Explanation: 3 distinct numbers have 3! = 6 orderings.
  *
  *   Example 2
  *     Input:  nums = {0, 1}

@@ -8,18 +8,24 @@ import drill.common.*;
  * Pattern: Graphs  >  Topological order
  *
  * PROBLEM
- * Same input as Course Schedule. Return any order that takes every course after its
- * prerequisites, or an empty array if impossible. The tests accept any valid order.
+ * Same input as Course Schedule: prerequisites[i] = {course, prereq} means prereq comes
+ * first.
  *
- * NOTE
+ * Return any order in which you could take all the courses, or an empty array if no order
+ * exists. The tests accept any valid order.
+ *
+ * HINT
  * Return any valid order, or an empty array if it is impossible. The Kahn output is the
  * order. A priority queue instead of a plain queue gives the lexicographically smallest
  * order.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  numCourses = 2, prerequisites = {{1, 0}}
  *     Output: {0, 1}
+ *     Explanation: Course 0 must come before course 1.
  *
  *   Example 2
  *     Input:  numCourses = 4, prerequisites = {{1, 0}, {2, 0}, {3, 1}, {3, 2}}

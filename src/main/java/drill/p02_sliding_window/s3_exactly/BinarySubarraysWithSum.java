@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Sliding window  >  Exactly k via atMost
  *
  * PROBLEM
- * nums holds only 0 and 1. Count contiguous subarrays whose sum is exactly goal (goal >=
- * 0).
+ * You are given an array nums that contains only 0s and 1s, and an integer goal. Count the
+ * non-empty contiguous subarrays whose sum is exactly goal.
  *
- * NOTE
+ * HINT
  * 0/1 array. Count subarrays whose sum is exactly goal.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 0, 1, 0, 1}, goal = 2
  *     Output: 4
+ *     Explanation: The four subarrays with sum 2 are [1,0,1] (starting at index 0),
+ *     [1,0,1,0], [0,1,0,1] and [1,0,1] (starting at index 2).
  *
  *   Example 2
  *     Input:  nums = {0, 0, 0, 0, 0}, goal = 0

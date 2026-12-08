@@ -8,16 +8,23 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Take or skip
  *
  * PROBLEM
- * Same as House Robber, but the houses form a circle: the first and last are adjacent.
+ * Same as House Robber, but the houses stand in a circle: the first and the last house are
+ * neighbours too.
  *
- * NOTE
+ * Return the largest amount you can rob without robbing two neighbours.
+ *
+ * HINT
  * Houses form a circle. The first and last cannot both be taken. Two linear runs. Do not
  * write a new circular recurrence.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {2, 3, 2}
  *     Output: 3
+ *     Explanation: The two 2s are neighbours through the circle, so the best you can
+ *     do is the 3 in the middle.
  *
  *   Example 2
  *     Input:  nums = {1, 2, 3, 1}

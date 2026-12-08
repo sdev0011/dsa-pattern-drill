@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Sliding window  >  Shrink until valid
  *
  * PROBLEM
- * Return the length of the longest substring of s with no repeated character. s may contain
- * any char.
+ * Given a string s, return the length of the longest substring (a contiguous run of
+ * characters) that contains no repeated character.
  *
- * NOTE
+ * HINT
  * At most one of each character. Shrink while the newest char is duplicated.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "abcabcbb"
  *     Output: 3
+ *     Explanation: "abc" is the longest substring without a repeat, so the answer is
+ *     3. "abca" would repeat the 'a'.
  *
  *   Example 2
  *     Input:  s = "bbbbb"

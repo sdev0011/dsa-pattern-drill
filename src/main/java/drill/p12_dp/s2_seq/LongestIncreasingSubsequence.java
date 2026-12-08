@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Sequences and two strings
  *
  * PROBLEM
- * Return the length of the longest strictly increasing subsequence. n can be 100000 (one
- * test checks): the O(n^2) DP will time out.
+ * Given an integer array, return the length of its longest strictly increasing subsequence.
+ * A subsequence keeps the original order but may skip elements.
  *
- * NOTE
+ * nums can have 100,000 elements, and one test checks that size, so the O(n^2) approach
+ * will time out.
+ *
+ * HINT
  * Strict LIS length. If you only write the O(n^2) DP, also write the tails plus lower-bound
  * form and say which constraint forces it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {10, 9, 2, 5, 3, 7, 101, 18}
  *     Output: 4
+ *     Explanation: 2, 3, 7, 101 is strictly increasing and has length 4. Nothing
+ *     longer exists.
  *
  *   Example 2
  *     Input:  nums = {0, 1, 0, 3, 2, 3}

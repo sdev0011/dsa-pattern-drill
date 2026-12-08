@@ -8,19 +8,25 @@ import drill.common.*;
  * Pattern: Graphs  >  BFS and flood fill
  *
  * PROBLEM
- * Each step changes one letter and every intermediate word must be in wordList (beginWord
- * need not be). Return the number of words in the shortest sequence from beginWord to
- * endWord, or 0 if impossible.
+ * A transformation sequence goes from beginWord to endWord by changing exactly one letter
+ * at each step. Every word after beginWord must appear in wordList (beginWord itself does
+ * not have to).
  *
- * NOTE
+ * Return the number of words in the shortest such sequence, counting both beginWord and
+ * endWord. If no sequence exists, return 0.
+ *
+ * HINT
  * One letter change per step, each step must be in the word list. Unweighted shortest path.
  * Mark a word when you enqueue it. Building the graph naively is O(N^2 L); bucket words by
  * a blanked pattern.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  beginWord = "hit", endWord = "cog", wordList = ["hot", "dot", "dog", "lot", "log", "cog"]
  *     Output: 5
+ *     Explanation: hit -> hot -> dot -> dog -> cog has 5 words.
  *
  *   Example 2
  *     Input:  beginWord = "hit", endWord = "cog", wordList = ["hot", "dot", "dog", "lot", "log"]

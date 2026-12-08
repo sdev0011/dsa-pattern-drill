@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Backtracking  >  Permutations
  *
  * PROBLEM
- * tiles is uppercase letters. Count the distinct non-empty sequences you can build using
- * each tile at most once.
+ * You have a set of letter tiles (uppercase letters). Return how many different non-empty
+ * sequences you can spell, using each tile at most once. Sequences of any length count.
  *
- * NOTE
+ * HINT
  * Count distinct sequences you can build from the tiles, of every length, not only full
  * permutations. Record at every depth, and still use the duplicate skip.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  tiles = "AAB"
  *     Output: 8
+ *     Explanation: "A", "B", "AA", "AB", "BA", "AAB", "ABA", "BAA": 8 sequences.
  *
  *   Example 2
  *     Input:  tiles = "AAABBC"

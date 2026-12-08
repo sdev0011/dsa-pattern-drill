@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Heaps  >  Size-k heap
  *
  * PROBLEM
- * Return the k most frequent values, in any order. The answer is unique.
+ * Given an integer array nums and an integer k, return the k values that appear most often,
+ * in any order. The answer is guaranteed to be unique.
  *
- * NOTE
+ * HINT
  * Return the k most frequent values. Count, then a size-k heap. A bucket of lists indexed
  * by frequency is O(n) and worth saying out loud.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 1, 1, 2, 2, 3}, k = 2
  *     Output: {1, 2}  (any order)
+ *     Explanation: 1 appears 3 times and 2 appears twice, more than any other value.
  *
  *   Example 2
  *     Input:  nums = {1}, k = 1

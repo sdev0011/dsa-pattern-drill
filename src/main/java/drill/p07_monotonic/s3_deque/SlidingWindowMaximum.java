@@ -8,16 +8,22 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Monotonic deque
  *
  * PROBLEM
- * Return the maximum of every window of length k, left to right. O(n).
+ * You are given an array nums and a window of size k that slides from the left end to the
+ * right end one step at a time. Return the maximum value inside the window at each
+ * position, from left to right. Aim for O(n).
  *
- * NOTE
+ * HINT
  * Max of every window of size k. A heap is O(n log k) and acceptable only as a baseline you
  * then replace.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 3, -1, -3, 5, 3, 6, 7}, k = 3
  *     Output: {3, 3, 5, 5, 6, 7}
+ *     Explanation: The windows are [1,3,-1], [3,-1,-3], [-1,-3,5], [-3,5,3], [5,3,6]
+ *     and [3,6,7]. Their maximums are 3, 3, 5, 5, 6, 7.
  *
  *   Example 2
  *     Input:  nums = {1}, k = 1

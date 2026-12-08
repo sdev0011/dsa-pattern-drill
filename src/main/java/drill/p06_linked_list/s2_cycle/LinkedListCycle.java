@@ -8,15 +8,22 @@ import drill.common.*;
  * Pattern: Linked list  >  Fast and slow
  *
  * PROBLEM
- * Return true if the list has a cycle. O(1) extra memory: no set of visited nodes.
+ * Given the head of a linked list, return true if the list contains a cycle: following next
+ * pointers eventually brings you back to a node you already visited.
  *
- * NOTE
+ * Use O(1) extra memory (no set of visited nodes).
+ *
+ * HINT
  * Return whether a cycle exists. Do not use a set. Stop when fast reaches null.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  3 -> 2 -> 0 -> -4, and -4 points back to the node at index 1
  *     Output: true
+ *     Explanation: The last node points back into the list, so the walk never reaches
+ *     null.
  *
  *   Example 2
  *     Input:  1 -> 2 -> 3 (ends in null)

@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Binary trees  >  Root-to-node paths
  *
  * PROBLEM
- * Values are 1-9. A root-to-leaf path is pseudo-palindromic if its values can be rearranged
- * into a palindrome (at most one value has an odd count). Count such paths.
+ * Node values are digits 1 to 9. A root-to-leaf path is pseudo-palindromic if its values
+ * can be rearranged into a palindrome, which means at most one value appears an odd number
+ * of times.
  *
- * NOTE
+ * Return the number of pseudo-palindromic root-to-leaf paths.
+ *
+ * HINT
  * A root-to-leaf path is good when at most one node value has an odd count. A bitset of
  * parity (xor a mask 1 << val) is enough because values are 1..9. Check the leaf.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [2, 3, 1, 3, 1, null, 1]
  *     Output: 2
+ *     Explanation: The paths are 2-3-3, 2-3-1 and 2-1-1. 2-3-3 can become 3-2-3 and
+ *     2-1-1 can become 1-2-1, but 2-3-1 cannot.
  *
  *   Example 2
  *     Input:  root = [2, 1, 1, 1, 3, null, null, null, null, null, 1]

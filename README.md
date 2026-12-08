@@ -6,7 +6,9 @@ empty method that throws `TODO`. You write the code. Every question already has 
 
 ```
 src/main/java/drill/
-  p01_two_pointers/s1_opposite/TwoSumII.java      <- question + empty method, you fill it in
+  p01_two_pointers/README.md                      <- pattern overview: which subpattern when
+  p01_two_pointers/s1_opposite/README.md          <- START HERE: idea, loop rules, Java template, trace
+  p01_two_pointers/s1_opposite/TwoSumII.java      <- full problem, examples, constraints + empty method
   ...
   p16_long_prompts/PackerSchedule.java            <- 10 long prompts, several methods each
   common/ListNode.java, TreeNode.java              <- helpers for list and tree questions
@@ -34,7 +36,7 @@ JDK 17 or newer and Maven 3.8+. Open the folder in IntelliJ as a Maven project.
 
 1. Open `PLAN.md` and find today's day.
 2. Warm up: `docs/recognition.md`, 20 seconds per stem.
-3. Read today's two subpatterns in `docs/patterns/` (invariant, template, trace).
+3. Read the `README.md` inside today's two subpattern folders (idea, loop condition, template, trace).
 4. For each drill, before typing, fill the three lines in the question comment:
    pattern / subpattern, invariant, complexity the constraint forces.
 5. Write the code, then run its tests:

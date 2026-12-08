@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Linked list  >  Reverse a subchain
  *
  * PROBLEM
- * Reverse the list and return the new head. Write it iteratively; then write it recursively
- * and say which one uses O(n) stack.
+ * Given the head of a singly linked list, reverse the list and return the new head.
  *
- * NOTE
+ * Do it iteratively first. Then write a recursive version, and be ready to explain which
+ * one uses O(n) stack space.
+ *
+ * HINT
  * Reverse the whole list iteratively. Then write it recursively and say which one uses O(n)
  * stack.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  1 -> 2 -> 3 -> 4 -> 5
  *     Output: 5 -> 4 -> 3 -> 2 -> 1
+ *     Explanation: The links are turned around, so 5 becomes the new head.
  *
  *   Example 2
  *     Input:  (empty list)

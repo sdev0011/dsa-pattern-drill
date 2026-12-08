@@ -8,20 +8,26 @@ import drill.common.*;
  * Pattern: Bits  >  Bitmasks
  *
  * PROBLEM
- * Players alternately pick an unused integer from 1..maxChoosableInteger (<= 20) and add it
- * to a running total. Whoever first makes the total >= desiredTotal wins. Both play
- * optimally. Return true if the first player can force a win. desiredTotal <= 0 is an
- * immediate win for the first player.
+ * Two players take turns choosing an integer from 1 to maxChoosableInteger. Each number can
+ * be chosen only once in the whole game. Every chosen number is added to a running total,
+ * and the first player to bring the total to desiredTotal or more wins.
  *
- * NOTE
+ * Both players play perfectly. Return true if the first player can force a win. If
+ * desiredTotal is 0 or less, the first player wins immediately.
+ *
+ * HINT
  * Integers 1..maxChoosableInteger, used at most once. Two players add to a running total.
  * Can the first player force a total >= desired? Memo on the mask of used numbers. If the
  * sum of the pool is already < desired, return false immediately.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  maxChoosableInteger = 10, desiredTotal = 11
  *     Output: false
+ *     Explanation: Whatever the first player picks (at most 10), the second player can
+ *     add a number that reaches 11.
  *
  *   Example 2
  *     Input:  maxChoosableInteger = 10, desiredTotal = 0

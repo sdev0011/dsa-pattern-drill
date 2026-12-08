@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Bits  >  Lowest bit and ranges
  *
  * PROBLEM
- * Return ans of length n + 1 where ans[i] is the number of set bits in i. One pass, no per-
- * number loop.
+ * Given n, return an array ans of length n + 1 where ans[i] is the number of 1 bits in the
+ * binary form of i. Do it in one pass, without counting each number's bits separately.
  *
- * NOTE
+ * HINT
  * For every i from 0 to n, the number of set bits. dp[i] = dp[i & (i - 1)] + 1, or dp[i >>
  * 1] plus the low bit. One pass, no per-number loop required.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 2
  *     Output: {0, 1, 1}
+ *     Explanation: 0 has no 1 bits, while 1 (binary 1) and 2 (binary 10) have one
+ *     each.
  *
  *   Example 2
  *     Input:  n = 5

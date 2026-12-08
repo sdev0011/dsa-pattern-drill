@@ -8,16 +8,21 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Sequences and two strings
  *
  * PROBLEM
- * Return the length of the longest common subsequence of a and b.
+ * Given two strings a and b, return the length of their longest common subsequence: the
+ * longest string that appears in both, in order, though not necessarily in consecutive
+ * positions. Return 0 if they share nothing.
  *
- * NOTE
+ * HINT
  * Length of the LCS of two strings. If a follow-up asks for the string, store parents and
  * walk from (n, m) back to (0, 0).
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  a = "abcde", b = "ace"
  *     Output: 3
+ *     Explanation: "ace" appears in both strings in order.
  *
  *   Example 2
  *     Input:  a = "abc", b = "abc"

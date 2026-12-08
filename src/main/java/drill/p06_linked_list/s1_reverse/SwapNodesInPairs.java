@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Linked list  >  Reverse a subchain
  *
  * PROBLEM
- * Swap every two adjacent nodes by rewiring (do not change any val). A trailing odd node
- * stays put.
+ * Given a linked list, swap every two adjacent nodes and return the new head. If the length
+ * is odd, the last node stays where it is.
  *
- * NOTE
+ * Change the links between nodes; do not just swap the values stored in them.
+ *
+ * HINT
  * Swap every two adjacent nodes by rewiring, not by copying values. A dummy makes the head
  * swap ordinary.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  1 -> 2 -> 3 -> 4
  *     Output: 2 -> 1 -> 4 -> 3
+ *     Explanation: Pairs (1,2) and (3,4) each swap places.
  *
  *   Example 2
  *     Input:  1 -> 2 -> 3

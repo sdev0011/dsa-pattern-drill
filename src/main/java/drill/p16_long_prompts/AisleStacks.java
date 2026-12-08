@@ -18,21 +18,21 @@ import drill.common.*;
  * rectangle if the window pass still needs the original heights. Equal heights are allowed.
  * A window maximum that uses a heap will be asked to improve.
  *
- * CONTRACT FOR THIS FILE
- * heights[i] >= 0, n up to 100000, heights up to 1e9 (the area needs 64 bits). Do not
- * modify heights.
- * largestRectangle: largest width * min-height over contiguous columns.
- * windowMax: the maximum of every window of exactly w consecutive stacks, left to right.
- * O(n), no heap.
+ * WHAT TO IMPLEMENT
+ * heights[i] is the height of stack i (up to 10^9, so use long for areas). Do not modify
+ * heights.
+ *
+ * largestRectangle(heights) returns the largest area of width * minimum height over
+ * contiguous stacks.
+ * windowMax(heights, w) returns the maximum of every window of exactly w consecutive
+ * stacks, from left to right.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  heights = {3, 3, 3}
- *     Output: 9
- *
- *   Example 2
- *     Input:  heights = {1_000_000_000, 1_000_000_000, 1_000_000_000}
- *     Output: 3_000_000_000L
+ *     largestRectangle({2, 1, 5, 6, 2, 3}) -> 10
+ *     windowMax({2, 1, 5, 6, 2, 3}, 3)     -> {5, 6, 6, 6}
+ *     Explanation: For 2, 1, 5, 6, 2, 3 the largest rectangle is 5 * 2 = 10, and the
+ *     windows of 3 have maximums 5, 6, 6, 6.
  *
  * CONSTRAINTS
  *   - 1 <= w <= heights.length <= 10^5

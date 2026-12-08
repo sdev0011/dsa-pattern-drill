@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Binary trees  >  Level BFS
  *
  * PROBLEM
- * Return the number of nodes on the shortest path from the root down to a leaf (a node with
- * no children). An empty tree has depth 0.
+ * Given a binary tree, return its minimum depth: the number of nodes on the shortest path
+ * from the root down to the nearest leaf. A leaf is a node with no children. A node with
+ * only one child is not a leaf. An empty tree has depth 0.
  *
- * NOTE
+ * HINT
  * Shortest path in nodes from the root down to a leaf. BFS returns at the first leaf. A
  * one-child node is not a leaf.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [3, 9, 20, null, null, 15, 7]
  *     Output: 2
+ *     Explanation: The nearest leaf is 9, reached by the path 3 -> 9, which has 2
+ *     nodes.
  *
  *   Example 2
  *     Input:  root = [2, null, 3, null, 4, null, 5, null, 6]

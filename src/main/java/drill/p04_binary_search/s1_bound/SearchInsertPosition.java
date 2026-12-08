@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Binary search  >  Boundary on an index
  *
  * PROBLEM
- * nums is sorted ascending with distinct values. Return the index of target, or the index
- * where it would be inserted to keep the order.
+ * Given a sorted array of distinct integers nums and a target, return the index of target
+ * if it is present. Otherwise return the index where it would be inserted to keep the array
+ * sorted. The solution must run in O(log n).
  *
- * NOTE
+ * HINT
  * Sorted array. Return the index of target or the index where it should be inserted. That
  * is the lower bound.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 3, 5, 6}, target = 5
  *     Output: 2
+ *     Explanation: 5 is at index 2.
  *
  *   Example 2
  *     Input:  nums = {1, 3, 5, 6}, target = 2

@@ -8,16 +8,23 @@ import drill.common.*;
  * Pattern: Two pointers  >  Read / write pointer
  *
  * PROBLEM
- * nums is sorted ascending, length >= 1. Keep one copy of each value, in order, in
- * nums[0..k). Return k.
+ * You are given an integer array nums sorted in non-decreasing order. Remove the duplicates
+ * in place so that each distinct value appears only once, keeping the original order.
  *
- * NOTE
+ * Return k, the number of distinct values. The first k positions of nums must hold those
+ * values in order; anything after position k does not matter.
+ *
+ * HINT
  * Sorted array. Keep one copy of each value. Return the new length.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 1, 2}
  *     Output: 2, nums starts with {1, 2}
+ *     Explanation: The distinct values are 1 and 2, so the method returns 2 and nums
+ *     starts with {1, 2}.
  *
  *   Example 2
  *     Input:  nums = {0, 0, 1, 1, 1, 2, 2, 3, 3, 4}

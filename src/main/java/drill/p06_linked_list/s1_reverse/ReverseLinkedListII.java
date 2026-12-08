@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Linked list  >  Reverse a subchain
  *
  * PROBLEM
- * Positions are 1-based, 1 <= left <= right <= length. Reverse only the nodes from left to
- * right and return the head.
+ * Given the head of a linked list and two 1-based positions left <= right, reverse only the
+ * nodes from position left to position right, and return the head of the whole list.
  *
- * NOTE
+ * HINT
  * Reverse only the segment from position left to right. The node just before left is the
  * hinge.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  1 -> 2 -> 3 -> 4 -> 5, left = 2, right = 4
  *     Output: 1 -> 4 -> 3 -> 2 -> 5
+ *     Explanation: Positions 2 to 4 hold 2 -> 3 -> 4. Reversed they become 4 -> 3 ->
+ *     2, and the rest of the list stays in place.
  *
  *   Example 2
  *     Input:  5, left = 1, right = 1

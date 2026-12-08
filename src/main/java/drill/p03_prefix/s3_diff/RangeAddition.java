@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Difference array
  *
  * PROBLEM
- * Start from length zeros. Each update {l, r, v} adds v to every index in [l, r] inclusive.
- * Return the array.
+ * You start with an array of length zeros. Each update {l, r, v} adds v to every position
+ * from index l to index r, inclusive.
  *
- * NOTE
+ * Apply all updates and return the final array. Both the array and the number of updates
+ * can be large, so do not loop over each range one cell at a time.
+ *
+ * HINT
  * Start from a zero array of length n. Apply inclusive range adds. Return the array. n and
  * the update count can both be large, so do not loop each range.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  length = 5, updates = {{1, 3, 2}, {2, 4, 3}, {0, 2, -2}}
  *     Output: {-2, 0, 3, 5, 3}
+ *     Explanation: After {1,3,+2}: [0,2,2,2,0]. After {2,4,+3}: [0,2,5,5,3]. After
+ *     {0,2,-2}: [-2,0,3,5,3].
  *
  *   Example 2
  *     Input:  length = 3, updates = {{2, 2, 4}}

@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Graphs  >  Union-find
  *
  * PROBLEM
- * Nodes 1..n. edges form a tree plus one extra edge. Return the edge that can be removed to
- * leave a tree; if several could, return the one that appears last in the input.
+ * A tree with n nodes labelled 1 to n had one extra edge added, so the graph now has
+ * exactly one cycle. The edges are given in a list.
  *
- * NOTE
+ * Return an edge you can remove so the rest is a tree again. If several edges would work,
+ * return the one that appears last in the input.
+ *
+ * HINT
  * An undirected tree plus one extra edge. Return the edge that closes the cycle, preferring
  * the one that appears last in the input. union returns false on that edge.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  edges = {{1, 2}, {1, 3}, {2, 3}}
  *     Output: {2, 3}
+ *     Explanation: 1-2, 1-3 and 2-3 form a triangle. Any of them could go, and 2-3 is
+ *     the last one listed.
  *
  *   Example 2
  *     Input:  edges = {{1, 2}, {2, 3}, {3, 4}, {1, 4}, {1, 5}}

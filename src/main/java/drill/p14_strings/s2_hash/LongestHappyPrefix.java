@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Rolling hash and KMP
  *
  * PROBLEM
- * Return the longest proper prefix of s that is also a suffix (not the whole string), or
- * "".
+ * A happy prefix is a non-empty prefix of s that is also a suffix of s, without being the
+ * whole string. Return the longest happy prefix, or "" if there is none.
  *
- * NOTE
+ * HINT
  * Longest proper prefix that is also a suffix. That is exactly pi[n - 1] from the KMP
  * table, not a hash. Return the slice, not the length.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "level"
  *     Output: "l"
+ *     Explanation: "l" is both a prefix and a suffix of "level". "le" is not a suffix.
  *
  *   Example 2
  *     Input:  s = "ababab"

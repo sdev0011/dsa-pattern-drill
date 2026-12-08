@@ -8,18 +8,25 @@ import drill.common.*;
  * Pattern: Greedy  >  Reach, jumps, and gas
  *
  * PROBLEM
- * Every child gets at least 1 candy. A child with a higher rating than a neighbour gets
- * more candy than that neighbour. Return the minimum total.
+ * Children stand in a line, each with a rating. Give out candy so that every child gets at
+ * least one, and any child with a higher rating than a direct neighbour gets more candy
+ * than that neighbour.
  *
- * NOTE
+ * Return the minimum total number of candies.
+ *
+ * HINT
  * Each child gets at least 1. A higher rating than a neighbor gets more candies than that
  * neighbor. Two passes: left-to-right for the left neighbor, right-to-left for the right
  * neighbor, take the max. A single pass misses a descending run.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  ratings = {1, 0, 2}
  *     Output: 5
+ *     Explanation: Give 2, 1, 2 candies. The middle child has the lowest rating and
+ *     gets 1; both neighbours rate higher and get 2.
  *
  *   Example 2
  *     Input:  ratings = {1, 2, 2}

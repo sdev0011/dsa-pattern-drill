@@ -8,19 +8,26 @@ import drill.common.*;
  * Pattern: Intervals  >  Schedule by earliest end
  *
  * PROBLEM
- * points[i] = {xstart, xend}, closed. An arrow shot at x bursts every balloon with xstart
- * <= x <= xend. Return the minimum arrows. Coordinates span the whole int range: a
- * comparator written as a - b overflows.
+ * Balloons are taped to a wall. Balloon i stretches horizontally from xstart to xend, both
+ * included. An arrow shot straight up at position x bursts every balloon with xstart <= x
+ * <= xend, and keeps going.
  *
- * NOTE
+ * Return the minimum number of arrows needed to burst every balloon. Coordinates cover the
+ * whole int range, so compare with Integer.compare, not by subtracting.
+ *
+ * HINT
  * Balloons are closed intervals. An arrow at x bursts every balloon that contains x.
  * Sorting by end and shooting at the end is the same earliest-end scan. Touching balloons
  * share an arrow.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  points = {{10, 16}, {2, 8}, {1, 6}, {7, 12}}
  *     Output: 2
+ *     Explanation: One arrow at x = 6 bursts [2,8] and [1,6]. A second at x = 11
+ *     bursts [10,16] and [7,12].
  *
  *   Example 2
  *     Input:  points = {{1, 2}, {3, 4}, {5, 6}, {7, 8}}

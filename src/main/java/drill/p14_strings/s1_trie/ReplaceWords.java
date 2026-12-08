@@ -8,18 +8,26 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Trie
  *
  * PROBLEM
- * Replace each word of sentence with the shortest dictionary root that is a prefix of it
- * (if any). Words are separated by single spaces.
+ * A dictionary contains short roots, such as "cat". A word formed by adding letters to a
+ * root, such as "cattle", is a successor of that root.
  *
- * NOTE
+ * Replace every word in the sentence that has a root in the dictionary with that root. If
+ * several roots match, use the shortest. Words are separated by single spaces. Return the
+ * new sentence.
+ *
+ * HINT
  * A dictionary of roots. Replace each word in the sentence by the shortest root that is a
  * prefix of it. The trie walk stops at the first end flag if you inserted all roots and you
  * always prefer the shortest; check that your walk does that and not a longer root.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  dictionary = ["cat", "bat", "rat"], sentence = "the cattle was rattled by the battery"
  *     Output: "the cat was rat by the bat"
+ *     Explanation: cattle -> cat, rattled -> rat, battery -> bat. The other words have
+ *     no root.
  *
  *   Example 2
  *     Input:  dictionary = ["a", "b", "c"], sentence = "aadsfasf absbs bbab cadsfafs"

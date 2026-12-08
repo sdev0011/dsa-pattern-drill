@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Intervals  >  Line sweep
  *
  * PROBLEM
- * Closed intervals: [1,5] and [5,8] intersect (they share 5). Split them into the fewest
- * groups so that no two intervals in a group intersect. Return that number.
+ * You are given closed intervals {left, right}; both ends are included, so [1, 5] and [5,
+ * 8] intersect at 5.
  *
- * NOTE
+ * Divide the intervals into groups so that no two intervals in the same group intersect.
+ * Return the minimum number of groups.
+ *
+ * HINT
  * Same proof as Meeting Rooms II. If that is not obvious in half a minute, the pattern is
  * not automatic yet.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  intervals = {{5, 10}, {6, 8}, {1, 5}, {2, 3}, {1, 10}}
  *     Output: 3
+ *     Explanation: At time 5, the intervals [5,10], [1,5] and [1,10] all include 5, so
+ *     at least 3 groups are needed, and 3 is enough.
  *
  *   Example 2
  *     Input:  intervals = {{1, 3}, {5, 6}, {8, 10}, {11, 13}}

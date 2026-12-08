@@ -8,20 +8,27 @@ import drill.common.*;
  * Pattern: Graphs  >  Topological order
  *
  * PROBLEM
- * words are sorted in an unknown alphabet (lowercase letters). Return a string of every
- * letter that appears, in an order consistent with the dictionary (any valid order), or ""
- * if no order exists. A word followed by its own proper prefix ("abc" then "ab") is
- * invalid.
+ * An alien language uses lowercase English letters, but in an unknown order. You are given
+ * words already sorted in that alien order.
  *
- * NOTE
+ * Return a string with every letter that appears in the words, arranged in an order
+ * consistent with the sorting. If several orders are valid, return any one. If the input is
+ * contradictory, return "". A word followed by its own proper prefix (for example "abc" and
+ * then "ab") is contradictory.
+ *
+ * HINT
  * Sorted dictionary of words. Derive one letter order. Compare adjacent words for the first
  * difference and add that precedence edge. If a word is a proper prefix of the previous
  * word, the input is invalid.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  words = {"wrt", "wrf", "er", "ett", "rftt"}
  *     Output: "wertf"
+ *     Explanation: wrt before wrf gives t < f. wrf before er gives w < e. er before
+ *     ett gives r < t. ett before rftt gives e < r. Together: w, e, r, t, f.
  *
  *   Example 2
  *     Input:  words = {"z", "x"}

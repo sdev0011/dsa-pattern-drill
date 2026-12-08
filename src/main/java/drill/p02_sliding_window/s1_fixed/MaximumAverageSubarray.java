@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Sliding window  >  Fixed length
  *
  * PROBLEM
- * Return the maximum average over every contiguous subarray of length exactly k. 1 <= k <=
- * n.
+ * You are given an integer array nums and an integer k. Look at every contiguous subarray
+ * of exactly k elements.
  *
- * NOTE
+ * Return the largest average among them. Answers within 1e-9 of the expected value are
+ * accepted.
+ *
+ * HINT
  * Fixed window k. Maximum average is maximum sum; do not recompute the average from
  * scratch.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 12, -5, -6, 50, 3}, k = 4
  *     Output: 12.75
+ *     Explanation: The window {12, -5, -6, 50} has sum 51 and average 51 / 4 = 12.75.
+ *     No other window of length 4 does better.
  *
  *   Example 2
  *     Input:  nums = {5}, k = 1

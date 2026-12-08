@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Rolling hash and KMP
  *
  * PROBLEM
- * Return the index of the first occurrence of needle (non-empty) in haystack, or -1. Do not
- * call indexOf/contains: write KMP or a rolling hash.
+ * Given strings haystack and needle (needle is not empty), return the index of the first
+ * place needle appears in haystack, or -1 if it does not appear.
  *
- * NOTE
+ * Do not call indexOf or contains: implement KMP or a rolling hash yourself.
+ *
+ * HINT
  * Needle in a haystack. Write KMP, or a rolling hash with a direct compare on a hit. The
  * O(nm) scan is the baseline you should be able to beat.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  haystack = "sadbutsad", needle = "sad"
  *     Output: 0
+ *     Explanation: "sad" first appears at index 0 (and again at index 6).
  *
  *   Example 2
  *     Input:  haystack = "leetcode", needle = "leeto"

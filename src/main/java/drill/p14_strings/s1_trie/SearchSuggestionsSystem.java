@@ -8,22 +8,30 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Trie
  *
  * PROBLEM
- * After each character of searchWord is typed, return up to 3 products that start with the
- * typed prefix, in lexicographic order. One list per typed character.
+ * You are given a list of products and a search word typed one character at a time. After
+ * each character, suggest up to 3 products that start with the letters typed so far, in
+ * lexicographic order.
  *
- * NOTE
+ * Return one list of suggestions for each typed character.
+ *
+ * HINT
  * Products list, then a search word typed one character at a time. After each character,
  * return up to 3 products with that prefix, lexicographic. A trie with a bounded list, or
  * sort the products and lower-bound the prefix.
  *
+ * New to this pattern? Read the README.md in this folder first.
+ *
  * EXAMPLES
  *   Example 1
- *     Input:  products = {"havana"}, searchWord = "tat"
- *     Output: [[], [], []]
+ *     Input:  products = {"mobile", "mouse", "moneypot", "monitor", "mousepad"}, searchWord = "mouse"
+ *     Output: [[mobile, moneypot, monitor], [mobile, moneypot, monitor],
+ *              [mouse, mousepad], [mouse, mousepad], [mouse, mousepad]]
+ *     Explanation: After "m" and "mo" every product matches, so the first three
+ *     alphabetically are shown. From "mou" on, only mouse and mousepad match.
  *
  *   Example 2
- *     Input:  products = {"havana"}, searchWord = "hx"
- *     Output: [["havana"], []]
+ *     Input:  products = {"havana"}, searchWord = "tat"
+ *     Output: [[], [], []]
  *
  * CONSTRAINTS
  *   - 1 <= products.length <= 1000

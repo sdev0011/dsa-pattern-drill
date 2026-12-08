@@ -8,17 +8,27 @@ import drill.common.*;
  * Pattern: Two pointers  >  Opposite ends
  *
  * PROBLEM
- * numbers is sorted ascending. Return {i, j}, 1-based, i < j, with numbers[i-1] +
- * numbers[j-1] == target. Exactly one answer exists. Do not use extra memory beyond a few
- * variables.
+ * You are given an integer array numbers that is already sorted in non-decreasing order,
+ * and an integer target.
  *
- * NOTE
+ * Find two different positions i and j (i < j) such that numbers[i] + numbers[j] == target,
+ * and return them as {i + 1, j + 1}: the answer uses 1-based positions, so the first
+ * element is position 1.
+ *
+ * There is always exactly one valid pair. You may not use the same element twice, and you
+ * should use only a constant amount of extra memory (no HashMap).
+ *
+ * HINT
  * Sorted ints. Return the 1-based index pair that sums to target. Constant extra memory.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  numbers = {2, 7, 11, 15}, target = 9
  *     Output: {1, 2}
+ *     Explanation: 2 + 7 = 9. The values sit at 0-based indexes 0 and 1, so the
+ *     1-based answer is {1, 2}.
  *
  *   Example 2
  *     Input:  numbers = {2, 3, 4}, target = 6

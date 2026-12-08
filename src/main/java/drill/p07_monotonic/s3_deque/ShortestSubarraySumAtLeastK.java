@@ -8,16 +8,21 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Monotonic deque
  *
  * PROBLEM
- * Values may be negative, k >= 1. Return the length of the shortest non-empty subarray with
- * sum >= k, or -1.
+ * Given an integer array nums (values may be negative) and an integer k, return the length
+ * of the shortest non-empty contiguous subarray whose sum is at least k. If there is none,
+ * return -1.
  *
- * NOTE
+ * HINT
  * Values may be negative, so a shrink window is incorrect. Prefix plus an increasing deque.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  nums = {1}, k = 1
- *     Output: 1
+ *     Input:  nums = {2, -1, 2}, k = 3
+ *     Output: 3
+ *     Explanation: No shorter piece reaches 3: 2 - 1 + 2 = 3 needs all three elements.
+ *     Note that a negative value sits in the middle.
  *
  *   Example 2
  *     Input:  nums = {1, 2}, k = 4

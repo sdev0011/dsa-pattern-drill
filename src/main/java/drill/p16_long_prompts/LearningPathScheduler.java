@@ -19,14 +19,17 @@ import drill.common.*;
  * counterexample that breaks that, using two modules of duration 1 that both unlock a
  * module of duration 100.
  *
- * CONTRACT FOR THIS FILE
- * Modules 0..n-1. prereq[i] = {before, after}: before must finish before after starts (the
- * prompt's order).
- * hasCycle: true if the prerequisites contain a cycle.
- * minTime: unlimited parallelism, module i takes duration[i]; the time until every module
- * is done; -1 on a cycle.
- * minTerms: every module takes one term, at most w modules per term, only modules whose
- * prerequisites finished in earlier terms; the minimum number of terms; -1 on a cycle.
+ * WHAT TO IMPLEMENT
+ * Modules are numbered 0 to n - 1. Each pair {before, after} means before must finish
+ * before after can start.
+ *
+ * hasCycle(n, prereq) returns true if the pairs contain a cycle.
+ * minTime(n, prereq, duration): any number of modules may run at the same time. Return the
+ * time until every module is finished, or -1 on a cycle.
+ * minTerms(n, prereq, w): each module takes one term, and a term holds at most w modules
+ * whose prerequisites finished in earlier terms. Return the minimum number of terms, or -1
+ * on a cycle. (For this method n <= 15.)
+ *
  * FIX TO THE BRIEF: for minTerms, popping any w ready modules per Kahn round is NOT optimal
  * (which w you pick matters; the general problem is NP-hard). This file limits minTerms to
  * n <= 15, so use a bitmask DP over completed sets (LeetCode 1494 "Parallel Courses II").
@@ -34,12 +37,13 @@ import drill.common.*;
  *
  * EXAMPLES
  *   Example 1
- *     Input:  n = 3, prereq = PROMPT
- *     Output: false
- *
- *   Example 2
- *     Input:  n = 2, prereq = {{0, 1}, {1, 0}}
- *     Output: true
+ *     hasCycle(3, {{0, 2}, {1, 2}})                   -> false
+ *     minTime(3, {{0, 2}, {1, 2}}, {1, 1, 100})       -> 101
+ *     minTerms(3, {{0, 2}, {1, 2}}, 1)                -> 3
+ *     minTerms(5, {{2, 3}, {3, 4}}, 2)                -> 3   (greedy Kahn rounds can give 4)
+ *     Explanation: Modules 0 and 1 take 1 unit each and both unlock module 2, which
+ *     takes 100. Module 2 can start at time 1, so everything is done at 101, not after
+ *     "2 rounds".
  *
  * CONSTRAINTS
  *   - 1 <= n <= 10^5 for hasCycle and minTime

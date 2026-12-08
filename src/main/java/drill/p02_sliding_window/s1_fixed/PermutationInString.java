@@ -8,15 +8,20 @@ import drill.common.*;
  * Pattern: Sliding window  >  Fixed length
  *
  * PROBLEM
- * Lowercase strings. Return true if some substring of s2 is a permutation of s1.
+ * Given two lowercase strings s1 and s2, return true if s2 contains a permutation of s1,
+ * that is, some contiguous substring of s2 that uses exactly the same letters as s1, the
+ * same number of times each, in any order.
  *
- * NOTE
+ * HINT
  * Does any window of s2 of length s1.length() have the same character counts as s1?
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s1 = "ab", s2 = "eidbaooo"
  *     Output: true
+ *     Explanation: s2 contains "ba", which is a rearrangement of "ab".
  *
  *   Example 2
  *     Input:  s1 = "ab", s2 = "eidboaoo"

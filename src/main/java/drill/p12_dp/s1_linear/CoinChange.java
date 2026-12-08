@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Take or skip
  *
  * PROBLEM
- * Unlimited coins of each denomination. Return the fewest coins that make amount, or -1.
- * amount 0 needs 0 coins.
+ * Given coin denominations coins (you have an unlimited number of each) and an amount,
+ * return the fewest coins that add up to exactly amount. If it cannot be done, return -1.
+ * An amount of 0 needs 0 coins.
  *
- * NOTE
+ * HINT
  * Minimum number of coins to make amount. Unlimited supply. If amount is impossible return
  * -1. Upward loop.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  coins = {1, 2, 5}, amount = 11
  *     Output: 3
+ *     Explanation: 11 = 5 + 5 + 1 uses 3 coins.
  *
  *   Example 2
  *     Input:  coins = {2}, amount = 3

@@ -8,18 +8,25 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Next greater or smaller
  *
  * PROBLEM
- * Return the sum of min(sub) over every contiguous subarray, modulo 1_000_000_007.
- * Duplicates must be counted exactly once per subarray.
+ * Given an array of integers arr, find the minimum of every contiguous subarray and return
+ * the sum of all those minimums. Because the sum can be large, return it modulo
+ * 1,000,000,007.
  *
- * NOTE
+ * When equal values tie for the minimum, each subarray must still be counted exactly once.
+ *
+ * HINT
  * Sum, over every subarray, of its minimum. Mod 1e9+7. Each index contributes a[i] times
  * the number of subarrays in which it is the chosen minimum. Settle the duplicate rule
  * before coding.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  arr = {3, 1, 2, 4}
  *     Output: 17
+ *     Explanation: The subarray minimums are 3, 1, 2, 4, 1, 1, 2, 1, 1, 1, which add
+ *     up to 17.
  *
  *   Example 2
  *     Input:  arr = {11, 81, 94, 43, 3}

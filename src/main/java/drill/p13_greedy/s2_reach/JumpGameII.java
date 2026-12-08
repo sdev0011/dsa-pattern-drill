@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Greedy  >  Reach, jumps, and gas
  *
  * PROBLEM
- * Same jumps. The last index is always reachable. Return the minimum number of jumps. n can
- * be 100000: no O(n^2) DP.
+ * Same jumps as Jump Game, and the last index is always reachable. Return the minimum
+ * number of jumps needed to get there.
  *
- * NOTE
+ * nums can have 100,000 elements, so an O(n^2) DP is too slow.
+ *
+ * HINT
  * Minimum number of jumps. Ranges, not a BFS you allocate, though BFS is the same algorithm
  * in disguise. n can be large; do not DP it in O(n^2).
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {2, 3, 1, 1, 4}
  *     Output: 2
+ *     Explanation: Jump from index 0 to index 1, then from index 1 to index 4: 2
+ *     jumps.
  *
  *   Example 2
  *     Input:  nums = {2, 3, 0, 1, 4}

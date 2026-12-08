@@ -8,18 +8,25 @@ import drill.common.*;
  * Pattern: Graphs  >  Weighted shortest path
  *
  * PROBLEM
- * Move 4 ways from top-left to bottom-right. A path's effort is the maximum |height
- * difference| between consecutive cells on it. Return the minimum effort.
+ * heights is a grid of cell heights. You start at the top-left cell and want to reach the
+ * bottom-right cell, moving up, down, left or right.
  *
- * NOTE
+ * The effort of a route is the largest absolute height difference between two consecutive
+ * cells on it. Return the minimum effort of any route.
+ *
+ * HINT
  * Grid, move 4 ways. Effort of a path is the maximum absolute height difference along it.
  * Minimize that effort. Same heap, but the relaxation is max(soFar, |h[u]-h[v]|), not a
  * sum.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  heights = {{1, 2, 2}, {3, 8, 2}, {5, 3, 5}}
  *     Output: 2
+ *     Explanation: The route 1 -> 3 -> 5 -> 3 -> 5 never climbs or drops by more than
+ *     2.
  *
  *   Example 2
  *     Input:  heights = {{1, 2, 3}, {3, 8, 4}, {5, 3, 5}}

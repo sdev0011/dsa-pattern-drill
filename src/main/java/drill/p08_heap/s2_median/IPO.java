@@ -8,18 +8,25 @@ import drill.common.*;
  * Pattern: Heaps  >  Two heaps
  *
  * PROBLEM
- * You start with capital w and may finish at most k distinct projects, one after another.
- * Project i needs capital[i] to start and adds profits[i] to your capital when done. Return
- * the final capital.
+ * You start with capital w and may complete at most k distinct projects, one after another.
+ * Project i can only be started if your current capital is at least capital[i]. When it
+ * finishes, its profit profits[i] is added to your capital.
  *
- * NOTE
+ * Return your final capital after choosing projects as well as possible.
+ *
+ * HINT
  * k distinct projects. You gain profit as capital. At each step you may only start a
  * project whose capital requirement you already meet. Maximize final capital.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  k = 2, w = 0, profits = {1, 2, 3}, capital = {0, 1, 1}
  *     Output: 4
+ *     Explanation: With capital 0 only project 0 is affordable: you gain 1. With
+ *     capital 1, projects 1 and 2 are affordable; take project 2 for +3. Final capital
+ *     4.
  *
  *   Example 2
  *     Input:  k = 3, w = 0, profits = {1, 2, 3}, capital = {0, 1, 2}

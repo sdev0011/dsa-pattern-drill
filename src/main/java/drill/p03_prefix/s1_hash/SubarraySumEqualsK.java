@@ -8,15 +8,20 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Prefix plus hashmap
  *
  * PROBLEM
- * Values may be negative. Count contiguous subarrays whose sum equals k.
+ * Given an integer array nums (values may be negative) and an integer k, return the number
+ * of contiguous non-empty subarrays whose elements add up to exactly k.
  *
- * NOTE
+ * HINT
  * Values may be negative. Count subarrays that sum to k.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 1, 1}, k = 2
  *     Output: 2
+ *     Explanation: [1,1] starting at index 0 and [1,1] starting at index 1 both sum to
+ *     2.
  *
  *   Example 2
  *     Input:  nums = {1, 2, 3}, k = 3

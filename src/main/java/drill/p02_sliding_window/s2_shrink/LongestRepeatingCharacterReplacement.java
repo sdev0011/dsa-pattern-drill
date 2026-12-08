@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Sliding window  >  Shrink until valid
  *
  * PROBLEM
- * s is uppercase A-Z. You may change at most k characters. Return the longest substring
- * that can be made of one repeated letter.
+ * You are given a string s of uppercase letters and an integer k. You may pick any
+ * character of s and change it to any other uppercase letter, at most k times in total.
  *
- * NOTE
+ * Return the length of the longest substring that can consist of a single repeated letter
+ * after those changes.
+ *
+ * HINT
  * You may change at most k characters. Window is valid while (length - maxFreq) <= k.
  * maxFreq need not drop exactly; a stale max only makes the window conservative.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "ABAB", k = 2
  *     Output: 4
+ *     Explanation: Change both 'A's to 'B' (or both 'B's to 'A'), and the whole string
+ *     of length 4 becomes one repeated letter.
  *
  *   Example 2
  *     Input:  s = "AABABBA", k = 1

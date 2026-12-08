@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Backtracking  >  Pruned search
  *
  * PROBLEM
- * Return every well-formed string of n pairs of parentheses, in any order.
+ * Given n, return every string made of n pairs of parentheses that is well-formed (every
+ * opening bracket is closed in the right order), in any order.
  *
- * NOTE
+ * HINT
  * n pairs. A partial string is legal while closes never exceed opens and opens never exceed
  * n. Record only at length 2n.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 3
  *     Output: ["((()))", "(()())", "(())()", "()(())", "()()()"]  (any order)
+ *     Explanation: These are the 5 ways to arrange 3 pairs of brackets correctly.
  *
  *   Example 2
  *     Input:  n = 1

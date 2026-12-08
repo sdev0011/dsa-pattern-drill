@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Greedy  >  Sort, then one scan
  *
  * PROBLEM
- * Child i is content with a cookie of size >= g[i]. Each child gets at most one cookie,
- * each cookie goes to at most one child. Return the maximum number of content children.
+ * You are a parent handing out cookies. Child i is happy only with a cookie of size at
+ * least g[i], and cookie j has size s[j]. Each child gets at most one cookie, and each
+ * cookie goes to at most one child.
  *
- * NOTE
+ * Return the largest number of children you can make happy.
+ *
+ * HINT
  * Each child gets at most one cookie. Minimize nothing: maximize the number of content
  * children. Sort both arrays.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  g = {1, 2, 3}, s = {1, 1}
  *     Output: 1
+ *     Explanation: Both cookies have size 1, so only the child with greed 1 can be
+ *     satisfied.
  *
  *   Example 2
  *     Input:  g = {1, 2}, s = {1, 2, 3}

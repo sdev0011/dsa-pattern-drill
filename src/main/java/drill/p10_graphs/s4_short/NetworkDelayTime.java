@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Graphs  >  Weighted shortest path
  *
  * PROBLEM
- * Nodes 1..n. times[i] = {u, v, w}: a directed edge u -> v taking w >= 0. A signal starts
- * at k. Return the time until every node has it, or -1 if some node never does.
+ * There are n network nodes labelled 1 to n. Each times[i] = {u, v, w} is a directed edge:
+ * a signal sent from u reaches v after w time units.
  *
- * NOTE
+ * A signal starts at node k. Return the time it takes for every node to receive it, or -1
+ * if some node never does.
+ *
+ * HINT
  * Directed graph, non-negative travel times. Time for a signal from k to reach every node,
  * or -1 if some node is unreachable. That is the max finite Dijkstra distance.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  times = {{2, 1, 1}, {2, 3, 1}, {3, 4, 1}}, n = 4, k = 2
  *     Output: 2
+ *     Explanation: From node 2 the signal reaches 1 and 3 at time 1, then 4 at time 2.
  *
  *   Example 2
  *     Input:  times = {{1, 2, 1}}, n = 2, k = 1

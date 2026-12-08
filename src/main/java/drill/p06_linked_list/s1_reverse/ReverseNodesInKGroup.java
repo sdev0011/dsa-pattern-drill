@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Linked list  >  Reverse a subchain
  *
  * PROBLEM
- * Reverse each consecutive group of k nodes. A final group shorter than k keeps its order.
- * O(1) extra.
+ * Given the head of a linked list and an integer k, reverse the nodes k at a time and
+ * return the new head. If the number of nodes left at the end is less than k, those nodes
+ * keep their original order.
  *
- * NOTE
+ * Use O(1) extra memory and change links, not values.
+ *
+ * HINT
  * Reverse each group of k. A remainder shorter than k stays in original order. Count before
  * you rewire.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  1 -> 2 -> 3 -> 4 -> 5, k = 2
  *     Output: 2 -> 1 -> 4 -> 3 -> 5
+ *     Explanation: Groups (1,2) and (3,4) are reversed. Node 5 is a group shorter than
+ *     k, so it stays.
  *
  *   Example 2
  *     Input:  1 -> 2 -> 3 -> 4 -> 5, k = 3

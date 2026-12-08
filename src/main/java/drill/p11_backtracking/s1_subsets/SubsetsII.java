@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Backtracking  >  Subsets and combinations
  *
  * PROBLEM
- * Values may repeat. Return every distinct subset (as a multiset), in any order. No
- * duplicates.
+ * Given an integer array that may contain duplicates, return all distinct subsets. Two
+ * subsets are the same if they contain the same values the same number of times. Return
+ * them in any order.
  *
- * NOTE
+ * HINT
  * The input may contain duplicates. The output must not. Sort, then skip a duplicate that
  * is not the first of its run at this level.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 2}
  *     Output: [{}, {1}, {1, 2}, {1, 2, 2}, {2}, {2, 2}]  (any order)
+ *     Explanation: Choosing the first 2 or the second 2 gives the same subset [1, 2],
+ *     so it is listed once.
  *
  *   Example 2
  *     Input:  nums = {0}

@@ -8,18 +8,24 @@ import drill.common.*;
  * Pattern: Binary trees  >  Root-to-node paths
  *
  * PROBLEM
- * Count downward paths (parent to child, starting and ending anywhere) whose values sum to
- * targetSum. Values may be negative and as large as 1e9, so path sums need 64 bits.
+ * Given the root of a binary tree and an integer targetSum, count the paths whose values
+ * add up to targetSum.
  *
- * NOTE
+ * A path must go downward (from a parent to a child), but it can start and end at any node.
+ * Values can be negative and as large as 10^9, so keep sums in a long.
+ *
+ * HINT
  * Count downward paths (parent toward child, not necessarily from the root) that sum to
  * target. Prefix map on the current root-to-node chain, undone on the way up. Values may be
  * negative, so do not prune by comparing to the target.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [10, 5, -3, 3, 2, null, 11, 3, -2, null, 1], targetSum = 8
  *     Output: 3
+ *     Explanation: The three paths are 5 -> 3, 5 -> 2 -> 1 and -3 -> 11.
  *
  *   Example 2
  *     Input:  root = [5, 4, 8, 11, null, 13, 4, 7, 2, null, null, 5, 1], targetSum = 22

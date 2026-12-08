@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  XOR cancellation
  *
  * PROBLEM
- * Every value appears twice except one. Return it. O(n) time, O(1) extra memory.
+ * In the array nums every value appears exactly twice, except one value that appears once.
+ * Return that value using O(n) time and O(1) extra memory.
  *
- * NOTE
+ * HINT
  * Every element appears twice except one. Return it. Constant extra memory, so a set is the
  * baseline you then replace.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {2, 2, 1}
  *     Output: 1
+ *     Explanation: 2 appears twice and 1 appears once.
  *
  *   Example 2
  *     Input:  nums = {4, 1, 2, 1, 2}

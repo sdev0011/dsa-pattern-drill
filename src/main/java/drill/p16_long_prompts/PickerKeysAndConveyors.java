@@ -18,23 +18,31 @@ import drill.common.*;
  * do not need to mix keys and conveyors in a single search unless you have already finished
  * both.
  *
- * CONTRACT FOR THIS FILE
- * grid rows are strings. '#' blocked, '.' open, 'S' start, 'P' packing station (both open).
- * minTimeWithKeys: 'a'..'j' are keys (picked up by stepping on them, kept forever);
- * 'A'..'J' are doors, enterable only with the matching key. Each move to an adjacent cell
- * costs 1. Return the minimum moves from S to P, or -1.
- * minTimeWithConveyors: no keys or doors. '>', '<', '^', 'v' are open conveyor cells:
- * moving OUT of one in its arrow direction costs 0; every other move costs 1. Return the
- * minimum cost from S to P, or -1.
+ * WHAT TO IMPLEMENT
+ * The warehouse grid is given as strings: '#' is blocked, '.' is open, 'S' is the start and
+ * 'P' is the packing station.
+ *
+ * minTimeWithKeys(grid): cells 'a' to 'j' are keys, which you pick up by stepping on them
+ * and keep forever. Cells 'A' to 'J' are doors you can enter only if you hold the matching
+ * lowercase key. Each move to a neighbouring cell costs 1. Return the minimum number of
+ * moves from S to P, or -1.
+ *
+ * minTimeWithConveyors(grid): no keys or doors. The cells '>', '<', '^' and 'v' are
+ * conveyors: moving out of one in its arrow's direction costs 0, and every other move costs
+ * 1. Return the minimum cost from S to P, or -1.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  grid = {"S.A.P", "a####"}
- *     Output: 6
+ *     minTimeWithKeys({"S.A.P",
+ *                      "a####"})  -> 6
+ *     minTimeWithKeys({"SAP"})   -> -1   (no key for door A)
+ *     Explanation: To pass door A you first step down onto key a, then come back up
+ *     and walk across. That takes 6 moves. On the conveyor row only the first step
+ *     costs anything.
  *
  *   Example 2
- *     Input:  grid = {"SAP"}
- *     Output: -1
+ *     minTimeWithConveyors({"S>>>P"}) -> 1
+ *     minTimeWithConveyors({"S<<<P"}) -> 4   (walking against the belts costs 1 each)
  *
  * CONSTRAINTS
  *   - 1 <= rows, cols <= 100

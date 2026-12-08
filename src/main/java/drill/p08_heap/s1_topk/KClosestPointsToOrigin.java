@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Heaps  >  Size-k heap
  *
  * PROBLEM
- * Return the k points closest to (0, 0) by Euclidean distance, in any order. The answer is
- * unique. Compare squared distances; do not call sqrt.
+ * Given points on a plane as {x, y} and an integer k, return the k points closest to the
+ * origin (0, 0), in any order. Distance is the usual straight-line distance. The answer is
+ * unique.
  *
- * NOTE
+ * Compare squared distances (x*x + y*y) so you never need a square root.
+ *
+ * HINT
  * k points with smallest Euclidean distance. Compare squared distance so you do not sqrt.
  * Size-k heap, evict the farthest.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  points = {{1, 3}, {-2, 2}}, k = 1
  *     Output: {{-2, 2}}
+ *     Explanation: (1,3) has squared distance 10, and (-2,2) has 8, so (-2,2) is
+ *     closer.
  *
  *   Example 2
  *     Input:  points = {{3, 3}, {5, -1}, {-2, 4}}, k = 2

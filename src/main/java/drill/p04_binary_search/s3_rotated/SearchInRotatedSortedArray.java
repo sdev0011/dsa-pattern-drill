@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Binary search  >  Rotated, peak, one-sided
  *
  * PROBLEM
- * Distinct values, sorted then rotated. Return the index of target or -1, in O(log n).
+ * A sorted array of distinct integers has been rotated at an unknown point. Given a target,
+ * return its index, or -1 if it is not present. The solution must run in O(log n).
  *
- * NOTE
+ * HINT
  * Distinct values. Return the index of target or -1. Find the pivot, then search the side
  * whose range contains target. One loop that decides which half is sorted is the same idea.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {4, 5, 6, 7, 0, 1, 2}, target = 0
  *     Output: 4
+ *     Explanation: 0 is at index 4.
  *
  *   Example 2
  *     Input:  nums = {4, 5, 6, 7, 0, 1, 2}, target = 3

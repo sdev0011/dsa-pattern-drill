@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Graphs  >  Weighted shortest path
  *
  * PROBLEM
- * flights[i] = {from, to, price}. Return the cheapest price from src to dst using at most k
- * stops (k + 1 flights), or -1.
+ * There are n cities and a list of flights {from, to, price}. Return the cheapest price
+ * from src to dst using at most k stops (at most k + 1 flights). If no such route exists,
+ * return -1.
  *
- * NOTE
+ * HINT
  * At most k stops. Plain Dijkstra can return a cheaper path that uses too many flights.
  * Relax all edges k + 1 rounds from a cloned distance array, or put stops-used in the
  * state.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 4, flights = {{0, 1, 100}, {1, 2, 100}, {2, 0, 100}, {1, 3, 600}, {2, 3, 200}}, src = 0, dst = 3, k = 1
  *     Output: 700
+ *     Explanation: 0 -> 1 -> 3 costs 700 with one stop. 0 -> 1 -> 2 -> 3 costs 400 but
+ *     uses two stops, which is too many.
  *
  *   Example 2
  *     Input:  n = 3, flights = {{0, 1, 100}, {1, 2, 100}, {0, 2, 500}}, src = 0, dst = 2, k = 1

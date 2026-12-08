@@ -8,17 +8,25 @@ import drill.common.*;
  * Pattern: Binary search  >  Search on the answer
  *
  * PROBLEM
- * Each hour Koko eats up to `speed` bananas from one pile. Return the minimum integer speed
- * that finishes every pile within h hours. piles.length <= h. Piles go up to 1e9.
+ * Koko has piles of bananas, where piles[i] is the size of pile i, and h hours before the
+ * guards return.
  *
- * NOTE
+ * Every hour she chooses one pile and eats up to speed bananas from it. If the pile has
+ * fewer than speed bananas, she finishes it and waits for the rest of that hour. Return the
+ * smallest integer speed that lets her eat every banana within h hours.
+ *
+ * HINT
  * Minimize the integer eating speed so the piles are finished within h hours. Hours for a
  * pile are ceil(pile / speed). Speed is what you binary search.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  piles = {3, 6, 7, 11}, h = 8
  *     Output: 4
+ *     Explanation: At speed 4 the piles take 1 + 2 + 2 + 3 = 8 hours. At speed 3 they
+ *     would take 1 + 2 + 3 + 4 = 10 hours, which is too many.
  *
  *   Example 2
  *     Input:  piles = {30, 11, 23, 4, 20}, h = 5

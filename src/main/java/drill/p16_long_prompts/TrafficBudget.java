@@ -16,22 +16,22 @@ import drill.common.*;
  * do not need the answer after every prefix of the shift list; a follow-up will ask for
  * that, and you should say what changes. Deltas and bucket loads need 64-bit integers.
  *
- * CONTRACT FOR THIS FILE
- * Buckets 0..n-1 start at load 0. shifts[i] = {L, R, delta}: add delta (signed 64-bit) to
- * every bucket in [L, R] inclusive.
- * loads: the load of every bucket after all shifts (do not loop over each range).
- * overflow: sum over buckets of max(0, load[i] - c).
- * minCapacity: the smallest c >= 0 with overflow(load, c) <= budget. overflow only falls as
- * c grows.
+ * WHAT TO IMPLEMENT
+ * Buckets 0 to n - 1 all start at load 0. Each shift {L, R, delta} adds delta to every
+ * bucket from L to R inclusive. Use long arithmetic.
+ *
+ * loads(n, shifts) returns every bucket's final load, without looping over each range.
+ * overflow(load, c) returns the sum of max(0, load[i] - c) over all buckets.
+ * minCapacity(load, budget) returns the smallest c >= 0 with overflow(load, c) <= budget.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  n = 5, shifts = SHIFTS
- *     Output: {5, 8, 8, 2, 3}
- *
- *   Example 2
- *     Input:  n = 3, shifts = {{2, 2, 7}}
- *     Output: {0, 0, 7}
+ *     load = loads(5, {{0, 2, 5}, {1, 4, 3}, {3, 3, -1}}) -> {5, 8, 8, 2, 3}
+ *     overflow(load, 4)    -> 9
+ *     minCapacity(load, 2) -> 7
+ *     minCapacity(load, 0) -> 8
+ *     Explanation: The shifts produce loads 5, 8, 8, 2, 3. With c = 4 the overflow is
+ *     1 + 4 + 4 = 9. To keep the overflow at most 2, c must be at least 7.
  *
  * CONSTRAINTS
  *   - 1 <= n <= 10^5

@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Intervals  >  Schedule by earliest end
  *
  * PROBLEM
- * pairs[i] = {a, b} with a < b. Pair (c, d) can follow (a, b) only if b < c (strict). Pairs
- * may be used in any order. Return the longest chain length.
+ * You are given pairs {a, b} with a < b. Pair (c, d) can follow pair (a, b) in a chain only
+ * if b < c (strictly).
  *
- * NOTE
+ * You may use the pairs in any order and skip any of them. Return the length of the longest
+ * possible chain.
+ *
+ * HINT
  * Pairs (a, b) with a < b. A chain needs b < next a, a strict gap. Sort by b. This is
  * activity selection with a stricter join.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  pairs = {{1, 2}, {2, 3}, {3, 4}}
  *     Output: 2
+ *     Explanation: [1,2] -> [3,4] is a chain of 2. [2,3] cannot follow [1,2] because 2
+ *     is not strictly less than 2.
  *
  *   Example 2
  *     Input:  pairs = {{1, 2}, {7, 8}, {4, 5}}

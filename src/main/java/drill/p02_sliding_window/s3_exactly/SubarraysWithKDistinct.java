@@ -8,15 +8,21 @@ import drill.common.*;
  * Pattern: Sliding window  >  Exactly k via atMost
  *
  * PROBLEM
- * Count contiguous subarrays containing exactly k distinct integers. n up to 1e5.
+ * Given an integer array nums and an integer k, count the contiguous subarrays that contain
+ * exactly k different values. A "good" subarray here can be any length, as long as the
+ * number of distinct values in it is exactly k.
  *
- * NOTE
+ * HINT
  * Count subarrays with exactly k distinct integers. Use the subtraction. n can be 1e5.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 1, 2, 3}, k = 2
  *     Output: 7
+ *     Explanation: The 7 subarrays with exactly two distinct values are [1,2], [2,1],
+ *     [1,2], [2,3], [1,2,1], [2,1,2] and [1,2,1,2].
  *
  *   Example 2
  *     Input:  nums = {1, 2, 1, 3, 4}, k = 3

@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  XOR cancellation
  *
  * PROBLEM
- * Every value appears three times except one, which appears once. Return it. O(1) extra
- * memory.
+ * In the array nums every value appears exactly three times, except one value that appears
+ * once. Return it in O(n) time with O(1) extra memory.
  *
- * NOTE
+ * HINT
  * Every element appears three times except one. Constant memory. The ones/twos bit
  * automaton, or a count per bit mod 3.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {2, 2, 3, 2}
  *     Output: 3
+ *     Explanation: 2 appears three times and 3 appears once.
  *
  *   Example 2
  *     Input:  nums = {0, 1, 0, 1, 0, 1, 99}

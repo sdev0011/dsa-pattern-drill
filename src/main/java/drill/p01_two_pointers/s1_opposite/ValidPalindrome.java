@@ -8,16 +8,24 @@ import drill.common.*;
  * Pattern: Two pointers  >  Opposite ends
  *
  * PROBLEM
- * Ignore every character that is not a letter or digit, and ignore case. Return true if
- * what remains reads the same both ways. An empty remainder is a palindrome.
+ * A phrase is a palindrome if, after you convert all uppercase letters to lowercase and
+ * remove every character that is not a letter or a digit, it reads the same forward and
+ * backward.
  *
- * NOTE
+ * Given a string s, return true if it is a palindrome under that rule, and false otherwise.
+ * A string that has no letters or digits at all counts as a palindrome.
+ *
+ * HINT
  * Ignore non-alphanumeric characters and case. Advance the end that fails the predicate.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "A man, a plan, a canal: Panama"
  *     Output: true
+ *     Explanation: After cleaning, the string is "amanaplanacanalpanama", which reads
+ *     the same in both directions.
  *
  *   Example 2
  *     Input:  s = "race a car"

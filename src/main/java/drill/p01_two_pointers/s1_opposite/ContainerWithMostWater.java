@@ -8,17 +8,28 @@ import drill.common.*;
  * Pattern: Two pointers  >  Opposite ends
  *
  * PROBLEM
- * height[i] is a vertical line at x = i. Return the largest min(height[l], height[r]) * (r
- * - l).
+ * You are given an array height of n non-negative integers. Picture a vertical line at
+ * every index i, drawn from (i, 0) up to (i, height[i]).
  *
- * NOTE
+ * Choose two of these lines. Together with the x-axis they form a container. The water it
+ * holds is limited by the shorter line, so the amount is min(height[l], height[r]) * (r -
+ * l).
+ *
+ * Return the maximum amount of water any pair of lines can hold. You may not tilt the
+ * container.
+ *
+ * HINT
  * Heights on a line. Maximize min(h[l], h[r]) * (r - l). Advance the shorter side and say
  * why the other side cannot be discarded.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  height = {1, 8, 6, 2, 5, 4, 8, 3, 7}
  *     Output: 49
+ *     Explanation: Choose the lines at index 1 (height 8) and index 8 (height 7). The
+ *     shorter one is 7 and they are 7 apart, so 7 * 7 = 49.
  *
  *   Example 2
  *     Input:  height = {1, 1}

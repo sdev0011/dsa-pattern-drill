@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Intervals  >  Schedule by earliest end
  *
  * PROBLEM
- * orders[i] = {start, end}, half-open [start, end). One packer handles one order at a time,
- * no pausing; an order starting exactly when the previous one ends is fine. Return the
- * maximum number of orders.
+ * One packer handles orders one at a time. Each order is a half-open interval [start, end)
+ * and cannot be paused. An order may start exactly when the previous one ends.
  *
- * NOTE
+ * Return the maximum number of orders the single packer can complete.
+ *
+ * HINT
  * Orders occupy [start, end). One packer, no preemption. Maximum number of orders. Sort by
  * end. If the weight of an order mattered, this greedy would be wrong.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  orders = {{1, 4}, {3, 5}, {0, 6}, {5, 7}, {8, 9}}
  *     Output: 3
+ *     Explanation: Take [1,4], then [5,7], then [8,9]: 3 orders. Every other order
+ *     overlaps one of these.
  *
  *   Example 2
  *     Input:  orders = {{1, 10}, {2, 3}, {3, 4}, {4, 5}}

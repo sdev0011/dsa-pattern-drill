@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Sliding window  >  Shrink until valid
  *
  * PROBLEM
- * Return the shortest substring of s containing every character of t with multiplicity, or
- * "" if none. The answer is unique when it exists. Characters are ASCII letters.
+ * Given strings s and t, return the shortest substring of s that contains every character
+ * of t, including duplicates. If t has two 'a's, the window needs at least two 'a's.
  *
- * NOTE
+ * If no such substring exists, return the empty string "". When an answer exists it is
+ * unique.
+ *
+ * HINT
  * Shortest window of s covering all of t, with multiplicities. Update the answer inside the
  * shrink, then return the slice.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "ADOBECODEBANC", t = "ABC"
  *     Output: "BANC"
+ *     Explanation: "BANC" contains A, B and C, and no shorter window of s contains all
+ *     three.
  *
  *   Example 2
  *     Input:  s = "a", t = "a"

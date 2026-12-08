@@ -8,16 +8,21 @@ import drill.common.*;
  * Pattern: Binary trees  >  Level BFS
  *
  * PROBLEM
- * Level order, but the first level is left to right, the second right to left, and so on.
+ * Given the root of a binary tree, return its level order traversal in zigzag order: level
+ * 0 from left to right, level 1 from right to left, level 2 from left to right again, and
+ * so on.
  *
- * NOTE
+ * HINT
  * Alternate the direction each level. Collect the level normally and reverse odd levels, or
  * use a deque and push on opposite ends. Do not reverse the queue of nodes still to visit.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  root = [3, 9, 20, null, null, 15, 7]
  *     Output: [[3], [20, 9], [15, 7]]
+ *     Explanation: Level 1 is read right to left, so it becomes [20, 9].
  *
  *   Example 2
  *     Input:  root = [1, 2, 3, 4, null, null, 5]

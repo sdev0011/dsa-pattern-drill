@@ -18,23 +18,23 @@ import drill.common.*;
  * construction fail the time limit, and replace it. K is small, at most 50, but you should
  * not need that for the complexity you quote.
  *
- * CONTRACT FOR THIS FILE
- * events[i] = {user, device, time}. Users are linked (transitively) when they appear on the
- * same device. A ring is a connected component of users. For each ring, consider that
- * ring's events sorted by time and return the shortest span time[right] - time[left] of a
- * window (inclusive) containing events of at least k distinct users; -1 if the ring has
- * fewer than k users.
- * Output order: rings sorted by their smallest user id. Do not build an edge between every
- * pair of users on a device.
+ * WHAT TO IMPLEMENT
+ * Each event is {user, device, time}. Two users are linked if they ever used the same
+ * device, and links chain together: a ring is a group of users connected this way.
+ *
+ * For each ring, look at that ring's events sorted by time. Return the shortest span
+ * time[right] - time[left] of a window (both ends included) whose events come from at least
+ * k different users, or -1 if the ring has fewer than k users. Order the answers by each
+ * ring's smallest user id.
  *
  * EXAMPLES
  *   Example 1
- *     Input:  events = EVENTS, k = 2
- *     Output: {5, -1}
- *
- *   Example 2
- *     Input:  events = EVENTS, k = 3
- *     Output: {20, -1}
+ *     events = {{1, 100, 10}, {2, 100, 20}, {3, 200, 30}, {2, 200, 15}, {4, 300, 5}, {1, 100, 40}}
+ *     shortestWindows(events, 2) -> {5, -1}
+ *     shortestWindows(events, 3) -> {20, -1}
+ *     Explanation: Users 1, 2 and 3 form one ring through devices 100 and 200. Its
+ *     events at times 10 (user 1) and 15 (user 2) give a span of 5. User 4 is alone,
+ *     so that ring's answer is -1.
  *
  * CONSTRAINTS
  *   - 1 <= events.length <= 10^5

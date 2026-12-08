@@ -8,12 +8,16 @@ import drill.common.*;
  * Pattern: Trie and string match  >  Trie
  *
  * PROBLEM
- * Lowercase words. insert(word) adds a word. search(word) is true only for a word inserted
- * exactly. startsWith(prefix) is true if any inserted word starts with prefix.
+ * Implement a trie (prefix tree) for lowercase words.
  *
- * NOTE
+ * insert(word) adds a word. search(word) returns true only if exactly that word was
+ * inserted. startsWith(prefix) returns true if any inserted word begins with prefix.
+ *
+ * HINT
  * insert, search, startsWith. search requires the end flag. startsWith does not. Lowercase
  * English.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -23,6 +27,8 @@ import drill.common.*;
  *     startsWith("app") -> true
  *     insert("app")
  *     search("app")     -> true
+ *     Explanation: "app" is a prefix of "apple" but was not inserted as a word, until
+ *     the second insert.
  *
  * CONSTRAINTS
  *   - 1 <= word.length, prefix.length <= 2000

@@ -8,12 +8,17 @@ import drill.common.*;
  * Pattern: Heaps  >  Size-k heap
  *
  * PROBLEM
- * Constructor gets k and some starting values. add(val) inserts val and returns the kth
- * largest value seen so far. There are always at least k values when add returns.
+ * Design a class that tracks the kth largest value in a stream.
  *
- * NOTE
+ * KthLargestInStream(k, nums) starts with k and some initial values. add(val) adds val to
+ * the stream and returns the kth largest value seen so far (counting duplicates). Whenever
+ * add returns, at least k values have been seen.
+ *
+ * HINT
  * An object that starts with k elements worth of context and then add(val) returns the kth
  * largest so far. The heap lives on the object and never grows past k.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -23,6 +28,8 @@ import drill.common.*;
  *     add(10) -> 5
  *     add(9)  -> 8
  *     add(4)  -> 8
+ *     Explanation: After adding 3 the values are 2, 3, 4, 5, 8, and the 3rd largest is
+ *     4. After adding 10 the top three are 10, 8, 5, so the answer is 5.
  *
  * CONSTRAINTS
  *   - 1 <= k <= 10^4

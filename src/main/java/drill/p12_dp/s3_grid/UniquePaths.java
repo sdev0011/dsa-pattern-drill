@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Grid and interval DP
  *
  * PROBLEM
- * m rows by n columns. Moving only right or down, count paths from top-left to bottom-
- * right. Fits in int.
+ * A robot sits at the top-left corner of an m x n grid and can only move right or down.
+ * Count the different paths it can take to the bottom-right corner.
  *
- * NOTE
+ * HINT
  * Grid, only right and down. Count paths to the bottom-right. Obstacles, if present, zero
  * out that cell and do not arrive through it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  m = 3, n = 7
  *     Output: 28
+ *     Explanation: The robot makes 2 down moves and 6 right moves in some order: C(8,
+ *     2) = 28 ways.
  *
  *   Example 2
  *     Input:  m = 3, n = 2

@@ -8,11 +8,17 @@ import drill.common.*;
  * Pattern: Heaps  >  Two heaps
  *
  * PROBLEM
- * addNum(x) adds a value. findMedian() returns the median of everything added so far (the
- * mean of the two middle values for an even count). Values span the whole int range.
+ * Design a class that receives numbers one at a time. addNum(x) adds a number, and
+ * findMedian() returns the median of everything added so far.
  *
- * NOTE
+ * The median is the middle value of the sorted numbers. If there is an even count, it is
+ * the average of the two middle values. Numbers span the whole int range, so do not add two
+ * ints before converting to double.
+ *
+ * HINT
  * addNum and findMedian. The two-heap invariant above. Do not sort on each query.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -21,6 +27,8 @@ import drill.common.*;
  *     findMedian() -> 1.5
  *     addNum(3)
  *     findMedian() -> 2.0
+ *     Explanation: With 1 and 2 the median is (1 + 2) / 2 = 1.5. After adding 3 it is
+ *     the middle value, 2.
  *
  * CONSTRAINTS
  *   - -2^31 <= x <= 2^31 - 1

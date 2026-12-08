@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  XOR cancellation
  *
  * PROBLEM
- * nums holds n distinct values from 0..n, one missing. Return the missing value. O(1) extra
- * memory.
+ * nums holds n distinct numbers taken from the range 0 to n, so exactly one number in that
+ * range is missing. Return it, using O(1) extra memory.
  *
- * NOTE
+ * HINT
  * Array contains n distinct numbers from 0..n except one. xor the indexes and the values,
  * or use the closed sum. Watch overflow on the sum formula; xor does not overflow.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {3, 0, 1}
  *     Output: 2
+ *     Explanation: The range is 0 to 3, and 2 is missing.
  *
  *   Example 2
  *     Input:  nums = {0, 1}

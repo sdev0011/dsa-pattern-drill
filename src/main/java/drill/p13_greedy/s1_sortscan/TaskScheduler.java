@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Greedy  >  Sort, then one scan
  *
  * PROBLEM
- * tasks are 'A'..'Z'. Each time unit runs one task or idles. Two runs of the same task need
- * at least n units between them. Return the minimum total time, idle units included.
+ * A CPU runs tasks labelled 'A' to 'Z', one per time unit; it may also sit idle. Two runs
+ * of the same task must be separated by at least n time units.
  *
- * NOTE
+ * Return the minimum number of time units needed to finish every task, idle units included.
+ *
+ * HINT
  * Identical tasks need a cooldown n between them. Minimum time, idle slots count. The
  * formula from the max frequency is the answer; a simulation is how you check it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  tasks = "AAABBB", n = 2
  *     Output: 8
+ *     Explanation: A B idle A B idle A B takes 8 units.
  *
  *   Example 2
  *     Input:  tasks = "AAABBB", n = 0

@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Graphs  >  Topological order
  *
  * PROBLEM
- * Courses 0..n-1. prerequisites[i] = {course, prereq}: prereq must be taken BEFORE course
- * (LeetCode order; the template's {before, after} is the reverse, so build the edge prereq
- * -> course). Return true if every course can be finished.
+ * There are numCourses courses labelled 0 to numCourses - 1. Each prerequisites[i] =
+ * {course, prereq} means you must take prereq before course.
  *
- * NOTE
+ * Return true if it is possible to finish every course. That is impossible exactly when the
+ * prerequisites form a cycle.
+ *
+ * HINT
  * Can you finish every course? Return false when Kahn's order is shorter than n. DFS colors
  * (white/gray/black) are the other correct detector.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  numCourses = 2, prerequisites = {{1, 0}}
  *     Output: true
+ *     Explanation: Take course 0, then course 1.
  *
  *   Example 2
  *     Input:  numCourses = 2, prerequisites = {{1, 0}, {0, 1}}

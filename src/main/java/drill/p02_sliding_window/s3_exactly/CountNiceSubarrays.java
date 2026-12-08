@@ -8,15 +8,19 @@ import drill.common.*;
  * Pattern: Sliding window  >  Exactly k via atMost
  *
  * PROBLEM
- * Count contiguous subarrays with exactly k odd numbers.
+ * Given an integer array nums and an integer k, count the contiguous subarrays that contain
+ * exactly k odd numbers.
  *
- * NOTE
+ * HINT
  * Count subarrays with exactly k odd numbers. Map the array to 0/1 first.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 1, 2, 1, 1}, k = 3
  *     Output: 2
+ *     Explanation: Only [1,1,2,1] and [1,2,1,1] contain exactly three odd numbers.
  *
  *   Example 2
  *     Input:  nums = {2, 4, 6}, k = 1

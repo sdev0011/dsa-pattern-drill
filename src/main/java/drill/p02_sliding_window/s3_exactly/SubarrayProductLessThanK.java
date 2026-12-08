@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Sliding window  >  Exactly k via atMost
  *
  * PROBLEM
- * nums are positive. Count contiguous subarrays whose product is strictly less than k (k >=
- * 0).
+ * Given an array of positive integers nums and an integer k, count the contiguous subarrays
+ * whose product of all elements is strictly less than k.
  *
- * NOTE
+ * HINT
  * Positive ints. Count subarrays with product < k. A single shrink is enough because the
  * product is monotonic as you move l. This one is not the subtraction form.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {10, 5, 2, 6}, k = 100
  *     Output: 8
+ *     Explanation: The 8 subarrays are [10], [5], [2], [6], [10,5], [5,2], [2,6] and
+ *     [5,2,6]. [10,5,2] has product 100, which is not strictly less than 100.
  *
  *   Example 2
  *     Input:  nums = {1, 2, 3}, k = 0

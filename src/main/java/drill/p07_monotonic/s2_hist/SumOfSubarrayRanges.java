@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
  * PROBLEM
- * Return the sum of (max - min) over every contiguous subarray. Values may be negative.
+ * The range of a subarray is its largest element minus its smallest element. Given an
+ * integer array nums, return the sum of the ranges of all contiguous subarrays. Aim for
  * O(n).
  *
- * NOTE
+ * HINT
  * For every subarray add (max - min). That is sum of subarray maxes minus sum of subarray
  * mins. Two monotonic passes, opposite comparisons.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 3}
  *     Output: 4
+ *     Explanation: The ranges are [1]:0, [2]:0, [3]:0, [1,2]:1, [2,3]:1, [1,2,3]:2.
+ *     Total 4.
  *
  *   Example 2
  *     Input:  nums = {1, 3, 3}

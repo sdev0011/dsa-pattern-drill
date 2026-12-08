@@ -8,19 +8,27 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Grid and interval DP
  *
  * PROBLEM
- * Binary matrix of '0' and '1'. Return the area of the largest square containing only '1'.
+ * Given a matrix of '0' and '1' characters, return the area of the largest square that
+ * contains only '1's.
  *
- * NOTE
+ * HINT
  * Binary matrix. Largest square of 1s, return its area. The recurrence is the min of the
  * three already-finished neighbors, plus one.
  *
+ * New to this pattern? Read the README.md in this folder first.
+ *
  * EXAMPLES
  *   Example 1
- *     Input:  matrix = grid("10100", "10111", "11111", "10010")
+ *     Input:  matrix = ["10100",
+ *                        "10111",
+ *                        "11111",
+ *                        "10010"]
  *     Output: 4
+ *     Explanation: The largest all-'1' square is 2 x 2, so the area is 4.
  *
  *   Example 2
- *     Input:  matrix = grid("01", "10")
+ *     Input:  matrix = ["01",
+ *                        "10"]
  *     Output: 1
  *
  * CONSTRAINTS

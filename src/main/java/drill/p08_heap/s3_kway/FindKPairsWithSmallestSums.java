@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Heaps  >  K-way merge
  *
  * PROBLEM
- * a and b are sorted ascending. Return the k pairs [a[i], b[j]] with the smallest sums, in
- * any order (all pairs if there are fewer than k). Do not enumerate all n * m pairs.
+ * You are given two arrays a and b, both sorted in ascending order, and an integer k. A
+ * pair takes one value from a and one from b.
  *
- * NOTE
+ * Return the k pairs with the smallest sums, in any order. If there are fewer than k pairs,
+ * return them all. Do not build all a.length * b.length pairs.
+ *
+ * HINT
  * Two sorted arrays. The k pairs (one from each) with the smallest sums. Heap starts at
  * (0,0) and pushes the two neighbors. Do not enumerate n*m.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  a = {1, 7, 11}, b = {2, 4, 6}, k = 3
  *     Output: [{1, 2}, {1, 4}, {1, 6}]  (any order)
+ *     Explanation: The three smallest sums are 1+2 = 3, 1+4 = 5 and 1+6 = 7. The next
+ *     would be 7+2 = 9.
  *
  *   Example 2
  *     Input:  a = {1, 1, 2}, b = {1, 2, 3}, k = 2

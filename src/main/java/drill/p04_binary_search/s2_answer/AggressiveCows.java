@@ -8,18 +8,25 @@ import drill.common.*;
  * Pattern: Binary search  >  Search on the answer
  *
  * PROBLEM
- * positions are distinct, in any order (sort a copy first). Place k >= 2 lockers on k of
- * these positions so that the smallest gap between two placed lockers is as large as
- * possible. Return that gap.
+ * You are given distinct positions on a line (in any order) and a number k >= 2. Put k
+ * lockers on k of those positions so that the smallest distance between any two lockers is
+ * as large as possible.
  *
- * NOTE
+ * Return that largest possible minimum distance. (This is the classic "aggressive cows"
+ * problem.)
+ *
+ * HINT
  * Sorted positions. Place k lockers so the minimum gap is maximized. Search the gap. The
  * check places the next locker at the first position that is at least `gap` away.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  positions = {1, 2, 8, 4, 9}, k = 3
  *     Output: 3
+ *     Explanation: Sorted positions are 1, 2, 4, 8, 9. Place lockers at 1, 4 and 8:
+ *     the gaps are 3 and 4, so the minimum is 3. No placement gets a minimum of 4.
  *
  *   Example 2
  *     Input:  positions = {1, 2, 3, 4, 7}, k = 3

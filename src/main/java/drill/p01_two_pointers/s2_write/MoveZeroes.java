@@ -8,16 +8,23 @@ import drill.common.*;
  * Pattern: Two pointers  >  Read / write pointer
  *
  * PROBLEM
- * Move every 0 to the end in place. Non-zero values keep their relative order. Return
- * nothing.
+ * Given an integer array nums, move every 0 to the end of the array while keeping the
+ * relative order of the non-zero values.
  *
- * NOTE
+ * You must do this in place, without making a copy of the array. The method returns
+ * nothing; the tests look at nums afterwards.
+ *
+ * HINT
  * Push zeros to the end. Non-zeros stay in order. In place.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {0, 1, 0, 3, 12}
  *     After:  nums = {1, 3, 12, 0, 0}
+ *     Explanation: The non-zero values 1, 3, 12 keep their order at the front, and the
+ *     two zeros go to the end.
  *
  *   Example 2
  *     Input:  nums = {0}

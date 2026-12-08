@@ -8,18 +8,24 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
  * PROBLEM
- * Same question as Trapping Rain Water, but solve it with a monotonic stack of decreasing
- * bars this time.
+ * This is Trapping Rain Water again: height[i] is the height of bar i, each bar has width
+ * 1, and you return the total units of water trapped after rain.
  *
- * NOTE
+ * This time solve it with a monotonic stack of bars in decreasing order. Fill the water
+ * layer by layer, each time a taller bar closes a dip.
+ *
+ * HINT
  * You already did this with two pointers. Do it again with a monotonic stack of decreasing
  * bars, as a second technique, and confirm both answers match on a case with an interior
  * valley.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  height = {0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1}
  *     Output: 6
+ *     Explanation: Same answer as the two-pointer version: 6 units in total.
  *
  *   Example 2
  *     Input:  height = {4, 2, 0, 3, 2, 5}

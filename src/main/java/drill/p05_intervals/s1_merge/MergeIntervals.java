@@ -8,16 +8,23 @@ import drill.common.*;
  * Pattern: Intervals  >  Sort by start and merge
  *
  * PROBLEM
- * Closed intervals {start, end}, in any order. Merge every pair that overlaps or touches
- * ([1,4] and [4,5] become [1,5]). Return the merged list sorted by start.
+ * You are given an array of closed intervals, where intervals[i] = {start, end} and both
+ * ends are included. The intervals are in no particular order.
  *
- * NOTE
+ * Merge every group of intervals that overlap or touch ([1,4] and [4,5] touch at 4 and
+ * become [1,5]). Return the merged intervals sorted by start.
+ *
+ * HINT
  * Closed intervals. Merge every pair that overlaps or touches. Return the merged list.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  intervals = {{1, 3}, {2, 6}, {8, 10}, {15, 18}}
  *     Output: {{1, 6}, {8, 10}, {15, 18}}
+ *     Explanation: [1,3] and [2,6] overlap, so they become [1,6]. [8,10] and [15,18]
+ *     do not overlap anything.
  *
  *   Example 2
  *     Input:  intervals = {{1, 4}, {4, 5}}

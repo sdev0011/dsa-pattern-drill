@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Sliding window  >  Fixed length
  *
  * PROBLEM
- * s is lowercase. Return the maximum number of vowels (a, e, i, o, u) in any substring of
- * length k.
+ * Given a lowercase string s and an integer k, return the largest number of vowels ('a',
+ * 'e', 'i', 'o', 'u') found in any substring of s with length exactly k.
  *
- * NOTE
+ * HINT
  * Fixed window of length k. Maximum vowels inside any window. The left side falls off
  * exactly k steps later; there is no validity predicate.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  s = "abciiidef", k = 3
  *     Output: 3
+ *     Explanation: The substring "iii" contains 3 vowels.
  *
  *   Example 2
  *     Input:  s = "aeiou", k = 2

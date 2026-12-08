@@ -8,17 +8,20 @@ import drill.common.*;
  * Pattern: Bits  >  Bitmasks
  *
  * PROBLEM
- * Lowercase words. Return the max of length(a) * length(b) over pairs of words sharing no
- * letter, or 0.
+ * Given an array of lowercase words, find two words that share no letter at all and
+ * maximise the product of their lengths. Return that product, or 0 if no such pair exists.
  *
- * NOTE
+ * HINT
  * Two words share no letter. Maximize the product of their lengths. A 26-bit signature per
  * word, then a double loop of AND == 0.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  words = {"abcw", "baz", "foo", "bar", "xtfn", "abcdef"}
  *     Output: 16
+ *     Explanation: "abcw" and "xtfn" share no letter, and 4 * 4 = 16.
  *
  *   Example 2
  *     Input:  words = {"a", "ab", "abc", "d", "cd", "bcd", "abcd"}

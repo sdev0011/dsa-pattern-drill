@@ -8,18 +8,23 @@ import drill.common.*;
  * Pattern: Heaps  >  K-way merge
  *
  * PROBLEM
- * n x n matrix; every row and every column is sorted ascending. Return the kth smallest
- * value (1-based, counting duplicates).
+ * You are given an n x n matrix where every row and every column is sorted in ascending
+ * order. Return the kth smallest element of the matrix (counting duplicates). The matrix as
+ * a whole is not fully sorted.
  *
- * NOTE
+ * HINT
  * Rows and columns are each sorted. The matrix is not fully sorted. K-way merge of the
  * rows, stop at k. Binary search on the value is the other valid answer; know which
  * constraints favor which.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  matrix = {{1, 5, 9}, {10, 11, 13}, {12, 13, 15}}, k = 8
  *     Output: 13
+ *     Explanation: In sorted order the values are 1, 5, 9, 10, 11, 12, 13, 13, 15. The
+ *     8th is 13.
  *
  *   Example 2
  *     Input:  matrix = {{-5}}, k = 1

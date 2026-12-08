@@ -8,18 +8,24 @@ import drill.common.*;
  * Pattern: Backtracking  >  Pruned search
  *
  * PROBLEM
- * Return every placement of n queens on an n x n board so no two attack. Each board is n
- * strings using 'Q' and '.'. Boards in any order.
+ * Place n queens on an n x n chessboard so that no two queens attack each other (no shared
+ * row, column or diagonal). Return every such board, in any order.
  *
- * NOTE
+ * Each board is a list of n strings, where 'Q' is a queen and '.' is an empty square.
+ *
+ * HINT
  * Place n queens so no two share a column or diagonal. Return every board, or a count.
  * Columns plus two diagonal ids are the prune; checking the whole board each time is the
  * slow version.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  n = 4
  *     Output: [[.Q.., ...Q, Q..., ..Q.], [..Q., Q..., ...Q, .Q..]]
+ *     Explanation: A 4 x 4 board has exactly two solutions, and they are mirror images
+ *     of each other.
  *
  *   Example 2
  *     Input:  n = 1

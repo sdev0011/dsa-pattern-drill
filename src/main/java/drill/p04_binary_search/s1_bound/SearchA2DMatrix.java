@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Binary search  >  Boundary on an index
  *
  * PROBLEM
- * Each row is sorted, and each row's first value is greater than the previous row's last
- * value. Return true if target is present. Treat it as one sorted array of rows * cols.
+ * You are given an m x n matrix where every row is sorted ascending and the first value of
+ * each row is greater than the last value of the row above. Return true if target is in the
+ * matrix.
  *
- * NOTE
+ * Because of those two rules, reading the rows one after another gives a single sorted
+ * list. Search it in O(log(m * n)).
+ *
+ * HINT
  * Rows are sorted and the first cell of each row is greater than the last cell of the
  * previous row. Treat it as one sorted array of rows * cols.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  matrix = {{1, 3, 5, 7}, {10, 11, 16, 20}, {23, 30, 34, 60}}, target = 3
  *     Output: true
+ *     Explanation: 3 is in the first row.
  *
  *   Example 2
  *     Input:  matrix = {{1, 3, 5, 7}, {10, 11, 16, 20}, {23, 30, 34, 60}}, target = 13

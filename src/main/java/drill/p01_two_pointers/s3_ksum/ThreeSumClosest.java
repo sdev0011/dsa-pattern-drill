@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Two pointers  >  k-sum after sorting
  *
  * PROBLEM
- * nums.length >= 3. Return the sum of three values (distinct indexes) whose sum is closest
- * to target. Exactly one closest sum exists.
+ * Given an integer array nums of length at least 3 and an integer target, choose three
+ * values at different indexes so that their sum is as close as possible to target.
  *
- * NOTE
+ * Return that sum (not the three values). You may assume exactly one sum is the closest.
+ *
+ * HINT
  * Return the sum of three values closest to target, not the triplet. Same moves, track the
  * best absolute gap.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {-1, 2, 1, -4}, target = 1
  *     Output: 2
+ *     Explanation: The best choice is -1 + 2 + 1 = 2, which is 1 away from the target
+ *     1. No other triple gets closer.
  *
  *   Example 2
  *     Input:  nums = {0, 0, 0}, target = 1

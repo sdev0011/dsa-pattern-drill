@@ -8,17 +8,22 @@ import drill.common.*;
  * Pattern: Monotonic stack and deque  >  Next greater or smaller
  *
  * PROBLEM
- * nums is circular. For each index return the next strictly greater value walking forward
- * (wrapping), or -1.
+ * Given a circular array nums (after the last element you wrap around to the first),
+ * return, for every index, the first value strictly greater than nums[i] found by walking
+ * forward and wrapping around. If there is none, use -1.
  *
- * NOTE
+ * HINT
  * Circular array. Next strictly greater, or -1. Scan the array twice. Do not push indexes
  * from the second pass.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 2, 1}
  *     Output: {2, -1, 2}
+ *     Explanation: For the first 1 the next greater is 2. Nothing is greater than 2.
+ *     The last 1 wraps around and finds 2.
  *
  *   Example 2
  *     Input:  nums = {1, 2, 3, 4, 3}

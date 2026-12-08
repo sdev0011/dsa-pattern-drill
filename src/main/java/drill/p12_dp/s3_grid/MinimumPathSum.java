@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Dynamic programming  >  Grid and interval DP
  *
  * PROBLEM
- * Non-negative grid. Moving only right or down, return the minimum sum of a path from top-
- * left to bottom-right (both ends included).
+ * Given a grid of non-negative numbers, find a path from the top-left corner to the bottom-
+ * right corner, moving only right or down, that minimises the sum of the numbers on it
+ * (both corners included). Return that sum.
  *
- * NOTE
+ * HINT
  * Non-negative grid, right and down, minimize the sum. In-place overwrite of the grid is
  * allowed only if the caller does not need it.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  grid = {{1, 3, 1}, {1, 5, 1}, {4, 2, 1}}
  *     Output: 7
+ *     Explanation: The path 1 -> 3 -> 1 -> 1 -> 1 adds up to 7.
  *
  *   Example 2
  *     Input:  grid = {{1, 2, 3}, {4, 5, 6}}

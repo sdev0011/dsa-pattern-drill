@@ -8,17 +8,23 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Built prefix for queries
  *
  * PROBLEM
- * Return the leftmost index where the sum strictly left equals the sum strictly right, or
- * -1.
+ * Given an integer array nums, return the pivot index: the leftmost index where the sum of
+ * all numbers strictly to its left equals the sum of all numbers strictly to its right.
  *
- * NOTE
+ * At the edges, the missing side counts as 0. If no such index exists, return -1.
+ *
+ * HINT
  * Index where the sum strictly left equals the sum strictly right. One prefix, check left
  * == total - left - a[i].
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 7, 3, 6, 5, 6}
  *     Output: 3
+ *     Explanation: At index 3, the left side 1 + 7 + 3 = 11 and the right side 5 + 6 =
+ *     11 are equal.
  *
  *   Example 2
  *     Input:  nums = {1, 2, 3}

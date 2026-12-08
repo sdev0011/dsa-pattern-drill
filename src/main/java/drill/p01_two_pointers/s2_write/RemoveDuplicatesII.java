@@ -8,17 +8,24 @@ import drill.common.*;
  * Pattern: Two pointers  >  Read / write pointer
  *
  * PROBLEM
- * nums is sorted ascending. Keep at most two copies of each value, in order, in nums[0..k).
- * Return k.
+ * You are given an integer array nums sorted in non-decreasing order. Remove duplicates in
+ * place so that each value appears at most twice, keeping the original order.
  *
- * NOTE
+ * Return k, the length of the result. The first k positions of nums must hold the result;
+ * anything after position k does not matter. Use O(1) extra memory.
+ *
+ * HINT
  * Sorted array. Keep at most two copies of each value. The keep test compares against
  * a[write - 2].
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 1, 1, 2, 2, 3}
  *     Output: 5, nums starts with {1, 1, 2, 2, 3}
+ *     Explanation: The value 1 appears three times, so one copy is dropped. The result
+ *     {1, 1, 2, 2, 3} has length 5.
  *
  *   Example 2
  *     Input:  nums = {0, 0, 1, 1, 1, 1, 2, 3, 3}

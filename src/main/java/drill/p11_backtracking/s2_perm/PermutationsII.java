@@ -8,16 +8,20 @@ import drill.common.*;
  * Pattern: Backtracking  >  Permutations
  *
  * PROBLEM
- * Values may repeat. Return every distinct ordering, in any order. No duplicates.
+ * Given an array that may contain duplicates, return every distinct ordering of its
+ * elements, in any order. No ordering may appear twice.
  *
- * NOTE
+ * HINT
  * Input may contain duplicates. Sort, then apply the used[i - 1] skip. Compare your count
  * with n! / (f1! f2! ...) on one case.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {1, 1, 2}
  *     Output: [{1, 1, 2}, {1, 2, 1}, {2, 1, 1}]  (any order)
+ *     Explanation: With two 1s there are only 3! / 2! = 3 distinct orderings.
  *
  *   Example 2
  *     Input:  nums = {2, 2, 1, 1}

@@ -8,17 +8,21 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Prefix plus hashmap
  *
  * PROBLEM
- * Values are >= 0, k >= 1. Return true if some subarray of length at least 2 has a sum that
- * is a multiple of k (0 counts as a multiple).
+ * Given an array of non-negative integers nums and an integer k, return true if there is a
+ * contiguous subarray of length at least 2 whose sum is a multiple of k. A sum of 0 counts
+ * as a multiple of k.
  *
- * NOTE
+ * HINT
  * Is there a subarray of length at least 2 whose sum is a multiple of k? Store the first
  * index of each residue.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
  *     Input:  nums = {23, 2, 4, 6, 7}, k = 6
  *     Output: true
+ *     Explanation: [2, 4] has sum 6, which is a multiple of 6.
  *
  *   Example 2
  *     Input:  nums = {23, 2, 6, 4, 7}, k = 6

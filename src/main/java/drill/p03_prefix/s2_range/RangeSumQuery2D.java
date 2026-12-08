@@ -8,12 +8,18 @@ import drill.common.*;
  * Pattern: Prefix and difference  >  Built prefix for queries
  *
  * PROBLEM
- * Constructor gets the matrix once. sumRegion(r1, c1, r2, c2) returns the sum of the
- * rectangle with top-left (r1, c1) and bottom-right (r2, c2), inclusive. Many queries.
+ * Design a class that is built once from a 2D integer matrix and then answers many
+ * rectangle queries.
  *
- * NOTE
+ * sumRegion(r1, c1, r2, c2) returns the sum of every cell in the rectangle whose top-left
+ * corner is (r1, c1) and bottom-right corner is (r2, c2), both corners included. Each query
+ * should run in O(1).
+ *
+ * HINT
  * Same idea on a matrix. prefix[r + 1][c + 1] includes the rectangle from (0,0). Subtract
  * the two overhangs and add back the double-subtracted corner.
+ *
+ * New to this pattern? Read the README.md in this folder first.
  *
  * EXAMPLES
  *   Example 1
@@ -21,6 +27,8 @@ import drill.common.*;
  *     sumRegion(2, 1, 4, 3) -> 8
  *     sumRegion(1, 1, 2, 2) -> 11
  *     sumRegion(1, 2, 2, 4) -> 12
+ *     Explanation: The rectangle from (2, 1) to (4, 3) holds 2, 0, 1 / 1, 0, 1 / 0, 3,
+ *     0, which add up to 8.
  *
  * CONSTRAINTS
  *   - 1 <= rows, cols <= 200
