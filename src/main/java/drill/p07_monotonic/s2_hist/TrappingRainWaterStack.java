@@ -7,13 +7,27 @@ import drill.common.*;
  * Trapping Rain Water, stack pass  (Hard)
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
+ * PROBLEM
+ * Same question as Trapping Rain Water, but solve it with a monotonic stack of decreasing
+ * bars this time.
+ *
+ * NOTE
  * You already did this with two pointers. Do it again with a monotonic stack of decreasing
  * bars, as a second technique, and confirm both answers match on a case with an interior
  * valley.
  *
- * CONTRACT
- * Same question as Trapping Rain Water, but solve it with a monotonic stack of decreasing
- * bars this time.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  height = {0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1}
+ *     Output: 6
+ *
+ *   Example 2
+ *     Input:  height = {4, 2, 0, 3, 2, 5}
+ *     Output: 9
+ *
+ * CONSTRAINTS
+ *   - 1 <= height.length <= 2 * 10^4
+ *   - 0 <= height[i] <= 10^5
  *
  * Target: O(n) time
  *

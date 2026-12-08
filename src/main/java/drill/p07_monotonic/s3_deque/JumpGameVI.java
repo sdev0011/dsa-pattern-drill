@@ -7,13 +7,27 @@ import drill.common.*;
  * Jump Game VI  (Medium)
  * Pattern: Monotonic stack and deque  >  Monotonic deque
  *
- * From i you may jump to i + 1 .. i + k. Maximize score. The best place you can arrive from
- * is the max dp in the last k indexes: a deque of candidates.
- *
- * CONTRACT
+ * PROBLEM
  * Start at index 0. From i you may jump to any of i + 1 .. i + k. Score is the sum of nums
  * at every index you land on, including 0 and n - 1. Return the maximum score to reach n -
  * 1.
+ *
+ * NOTE
+ * From i you may jump to i + 1 .. i + k. Maximize score. The best place you can arrive from
+ * is the max dp in the last k indexes: a deque of candidates.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, -1, -2, 4, -7, 3}, k = 2
+ *     Output: 7
+ *
+ *   Example 2
+ *     Input:  nums = {10, -5, -2, 4, 0, 3}, k = 3
+ *     Output: 17
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length, k <= 10^5
+ *   - -10^4 <= nums[i] <= 10^4
  *
  * Target: O(n) time
  *

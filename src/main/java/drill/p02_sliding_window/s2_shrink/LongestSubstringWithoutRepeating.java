@@ -7,11 +7,25 @@ import drill.common.*;
  * Longest Substring Without Repeating  (Medium)
  * Pattern: Sliding window  >  Shrink until valid
  *
- * At most one of each character. Shrink while the newest char is duplicated.
- *
- * CONTRACT
+ * PROBLEM
  * Return the length of the longest substring of s with no repeated character. s may contain
  * any char.
+ *
+ * NOTE
+ * At most one of each character. Shrink while the newest char is duplicated.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "abcabcbb"
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  s = "bbbbb"
+ *     Output: 1
+ *
+ * CONSTRAINTS
+ *   - 0 <= s.length <= 5 * 10^4
+ *   - s holds letters, digits, symbols and spaces
  *
  * Target: O(n) time
  *

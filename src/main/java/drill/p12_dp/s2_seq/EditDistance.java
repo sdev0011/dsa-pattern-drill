@@ -7,12 +7,26 @@ import drill.common.*;
  * Edit Distance  (Hard)
  * Pattern: Dynamic programming  >  Sequences and two strings
  *
+ * PROBLEM
+ * Return the minimum number of single-character inserts, deletes and replacements turning a
+ * into b.
+ *
+ * NOTE
  * Minimum inserts, deletes, and replacements. Base row and column are the distances to the
  * empty string. A match costs 0, not 1.
  *
- * CONTRACT
- * Return the minimum number of single-character inserts, deletes and replacements turning a
- * into b.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  a = "horse", b = "ros"
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  a = "intention", b = "execution"
+ *     Output: 5
+ *
+ * CONSTRAINTS
+ *   - 0 <= a.length, b.length <= 500
+ *   - lowercase English letters
  *
  * Target: O(nm) time
  *

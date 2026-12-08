@@ -7,13 +7,29 @@ import drill.common.*;
  * Search Suggestions System  (Medium)
  * Pattern: Trie and string match  >  Trie
  *
+ * PROBLEM
+ * After each character of searchWord is typed, return up to 3 products that start with the
+ * typed prefix, in lexicographic order. One list per typed character.
+ *
+ * NOTE
  * Products list, then a search word typed one character at a time. After each character,
  * return up to 3 products with that prefix, lexicographic. A trie with a bounded list, or
  * sort the products and lower-bound the prefix.
  *
- * CONTRACT
- * After each character of searchWord is typed, return up to 3 products that start with the
- * typed prefix, in lexicographic order. One list per typed character.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  products = {"havana"}, searchWord = "tat"
+ *     Output: [[], [], []]
+ *
+ *   Example 2
+ *     Input:  products = {"havana"}, searchWord = "hx"
+ *     Output: [["havana"], []]
+ *
+ * CONSTRAINTS
+ *   - 1 <= products.length <= 1000
+ *   - 1 <= products[i].length <= 3000
+ *   - lowercase English letters; products are unique
+ *   - 1 <= searchWord.length <= 1000
  *
  * Target: O(total chars + n log n) time
  *

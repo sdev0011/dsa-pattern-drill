@@ -7,12 +7,26 @@ import drill.common.*;
  * Find Pivot Index  (Easy)
  * Pattern: Prefix and difference  >  Built prefix for queries
  *
+ * PROBLEM
+ * Return the leftmost index where the sum strictly left equals the sum strictly right, or
+ * -1.
+ *
+ * NOTE
  * Index where the sum strictly left equals the sum strictly right. One prefix, check left
  * == total - left - a[i].
  *
- * CONTRACT
- * Return the leftmost index where the sum strictly left equals the sum strictly right, or
- * -1.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 7, 3, 6, 5, 6}
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  nums = {1, 2, 3}
+ *     Output: -1
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 10^4
+ *   - -1000 <= nums[i] <= 1000
  *
  * Target: O(n) time
  *

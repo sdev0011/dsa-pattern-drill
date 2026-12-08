@@ -7,11 +7,25 @@ import drill.common.*;
  * Jump Game  (Medium)
  * Pattern: Greedy  >  Reach, jumps, and gas
  *
- * a[i] is the maximum jump length. Can you reach the last index? One reach integer.
- *
- * CONTRACT
+ * PROBLEM
  * Start at index 0; nums[i] is the maximum jump from i. Return true if the last index is
  * reachable.
+ *
+ * NOTE
+ * a[i] is the maximum jump length. Can you reach the last index? One reach integer.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {2, 3, 1, 1, 4}
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  nums = {3, 2, 1, 0, 4}
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 10^4
+ *   - 0 <= nums[i] <= 10^5
  *
  * Target: O(n) time
  *

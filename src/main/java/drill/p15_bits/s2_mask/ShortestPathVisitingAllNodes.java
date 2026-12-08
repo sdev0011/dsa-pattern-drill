@@ -7,13 +7,28 @@ import drill.common.*;
  * Shortest Path Visiting All Nodes  (Hard)
  * Pattern: Bits  >  Bitmasks
  *
+ * PROBLEM
+ * Undirected connected graph, n <= 12; graph[i] lists i's neighbours. Start anywhere,
+ * revisits allowed. Return the length (edges) of the shortest walk that visits every node.
+ *
+ * NOTE
  * Undirected connected graph, n <= 12. Shortest path that visits every node, revisits
  * allowed. BFS on (node, visited mask), not a permutation search. The mask is only the
  * visited set.
  *
- * CONTRACT
- * Undirected connected graph, n <= 12; graph[i] lists i's neighbours. Start anywhere,
- * revisits allowed. Return the length (edges) of the shortest walk that visits every node.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  graph = {{1, 2, 3}, {0}, {0}, {0}}
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  graph = {{1}, {0, 2, 4}, {1, 3, 4}, {2}, {1, 2}}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 12
+ *   - graph[i] does not contain i
+ *   - the graph is undirected and connected
  *
  * Target: O(n^2 * 2^n) time
  *

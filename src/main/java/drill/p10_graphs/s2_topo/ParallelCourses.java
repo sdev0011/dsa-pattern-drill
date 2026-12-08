@@ -7,14 +7,30 @@ import drill.common.*;
  * Parallel Courses  (Medium)
  * Pattern: Graphs  >  Topological order
  *
+ * PROBLEM
+ * Courses 1..n. relations[i] = {prev, next}: prev must be finished in an earlier semester
+ * than next (note: LeetCode uses this order here). Any number of courses fit in one
+ * semester. Return the minimum number of semesters, or -1 if a cycle makes it impossible.
+ *
+ * NOTE
  * Minimum semesters if every ready course can run in the same semester. That is the longest
  * chain of prerequisites, which equals the number of Kahn rounds when you pop the whole
  * queue each round. It is not n minus something.
  *
- * CONTRACT
- * Courses 1..n. relations[i] = {prev, next}: prev must be finished in an earlier semester
- * than next (note: LeetCode uses this order here). Any number of courses fit in one
- * semester. Return the minimum number of semesters, or -1 if a cycle makes it impossible.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  n = 3, relations = {{1, 3}, {2, 3}}
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  n = 3, relations = {{1, 2}, {2, 3}, {3, 1}}
+ *     Output: -1
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 5000
+ *   - 0 <= relations.length <= 5000
+ *   - 1 <= prev, next <= n, prev != next
+ *   - pairs are unique
  *
  * Target: O(n + e) time
  *

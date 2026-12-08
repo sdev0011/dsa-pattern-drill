@@ -7,11 +7,26 @@ import drill.common.*;
  * Search in Rotated Sorted Array  (Medium)
  * Pattern: Binary search  >  Rotated, peak, one-sided
  *
+ * PROBLEM
+ * Distinct values, sorted then rotated. Return the index of target or -1, in O(log n).
+ *
+ * NOTE
  * Distinct values. Return the index of target or -1. Find the pivot, then search the side
  * whose range contains target. One loop that decides which half is sorted is the same idea.
  *
- * CONTRACT
- * Distinct values, sorted then rotated. Return the index of target or -1, in O(log n).
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {4, 5, 6, 7, 0, 1, 2}, target = 0
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  nums = {4, 5, 6, 7, 0, 1, 2}, target = 3
+ *     Output: -1
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 5000
+ *   - -10^4 <= nums[i], target <= 10^4
+ *   - values are distinct
  *
  * Target: O(log n) time
  *

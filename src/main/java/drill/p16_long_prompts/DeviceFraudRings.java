@@ -27,6 +27,20 @@ import drill.common.*;
  * Output order: rings sorted by their smallest user id. Do not build an edge between every
  * pair of users on a device.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  events = EVENTS, k = 2
+ *     Output: {5, -1}
+ *
+ *   Example 2
+ *     Input:  events = EVENTS, k = 3
+ *     Output: {20, -1}
+ *
+ * CONSTRAINTS
+ *   - 1 <= events.length <= 10^5
+ *   - 0 <= user, device, time <= 10^9
+ *   - 1 <= k <= 50
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

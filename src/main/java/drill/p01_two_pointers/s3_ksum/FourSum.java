@@ -7,12 +7,27 @@ import drill.common.*;
  * 4Sum  (Medium)
  * Pattern: Two pointers  >  k-sum after sorting
  *
+ * PROBLEM
+ * Return every unique quadruplet of values (distinct indexes) summing to target. Any order.
+ * Values go up to 1e9: the sum of four of them overflows int.
+ *
+ * NOTE
  * Unique quadruplets that sum to target. One extra outer loop around 3Sum. Skip duplicates
  * on every index.
  *
- * CONTRACT
- * Return every unique quadruplet of values (distinct indexes) summing to target. Any order.
- * Values go up to 1e9: the sum of four of them overflows int.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 0, -1, 0, -2, 2}, target = 0
+ *     Output: [{-2, -1, 1, 2}, {-2, 0, 0, 2}, {-1, 0, 0, 1}]  (any order)
+ *
+ *   Example 2
+ *     Input:  nums = {2, 2, 2, 2, 2}, target = 8
+ *     Output: [{2, 2, 2, 2}]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 200
+ *   - -10^9 <= nums[i] <= 10^9
+ *   - -10^9 <= target <= 10^9
  *
  * Target: O(n^3) time
  *

@@ -7,12 +7,27 @@ import drill.common.*;
  * Maximum Product of Word Lengths  (Medium)
  * Pattern: Bits  >  Bitmasks
  *
+ * PROBLEM
+ * Lowercase words. Return the max of length(a) * length(b) over pairs of words sharing no
+ * letter, or 0.
+ *
+ * NOTE
  * Two words share no letter. Maximize the product of their lengths. A 26-bit signature per
  * word, then a double loop of AND == 0.
  *
- * CONTRACT
- * Lowercase words. Return the max of length(a) * length(b) over pairs of words sharing no
- * letter, or 0.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  words = {"abcw", "baz", "foo", "bar", "xtfn", "abcdef"}
+ *     Output: 16
+ *
+ *   Example 2
+ *     Input:  words = {"a", "ab", "abc", "d", "cd", "bcd", "abcd"}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 2 <= words.length <= 1000
+ *   - 1 <= words[i].length <= 1000
+ *   - lowercase English letters
  *
  * Target: O(n^2 + total chars) time
  *

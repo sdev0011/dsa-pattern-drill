@@ -27,6 +27,22 @@ import drill.common.*;
  * to exactly truck (64-bit). Return {startIndex, endIndex} inclusive; on a length tie the
  * smaller start; {} if none.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  merged = {{1, 2, 0}, {2, 2, 0}, {3, 2, 0}}, truck = 2
+ *     Output: {0, 0}
+ *
+ *   Example 2
+ *     Input:  merged = {{1, 3, 0}, {2, 1, 0}, {3, 1, 0}, {4, 1, 0}}, truck = 3
+ *     Output: {1, 3}
+ *
+ * CONSTRAINTS
+ *   - 1 <= streams.length <= 1000
+ *   - total shipments <= 10^5
+ *   - 0 <= eta <= 10^12
+ *   - 1 <= weight <= 2^31 - 1
+ *   - 1 <= truck <= 10^18
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

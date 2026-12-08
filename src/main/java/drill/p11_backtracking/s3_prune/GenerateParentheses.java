@@ -7,11 +7,24 @@ import drill.common.*;
  * Generate Parentheses  (Medium)
  * Pattern: Backtracking  >  Pruned search
  *
+ * PROBLEM
+ * Return every well-formed string of n pairs of parentheses, in any order.
+ *
+ * NOTE
  * n pairs. A partial string is legal while closes never exceed opens and opens never exceed
  * n. Record only at length 2n.
  *
- * CONTRACT
- * Return every well-formed string of n pairs of parentheses, in any order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  n = 3
+ *     Output: ["((()))", "(()())", "(())()", "()(())", "()()()"]  (any order)
+ *
+ *   Example 2
+ *     Input:  n = 1
+ *     Output: ["()"]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 8
  *
  * Target: Catalan number of leaves
  *

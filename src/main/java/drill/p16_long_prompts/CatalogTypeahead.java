@@ -24,6 +24,20 @@ import drill.common.*;
  * then title ascending. suggest is called on every keystroke: it must not walk the whole
  * subtree.
  *
+ * EXAMPLES
+ *   Example 1
+ *     insert("phone case", 50), insert("phone charger", 90), insert("photo frame", 90),
+ *     insert("pen", 10), insert("laptop", 70)
+ *     suggest("ph", 10) -> [phone charger, photo frame, phone case]
+ *     suggest("", 3)    -> [phone charger, photo frame, laptop]
+ *
+ * CONSTRAINTS
+ *   - at most 10^5 inserts
+ *   - titles are lowercase letters and spaces, 1 to 100 characters, unique
+ *   - 0 <= sales <= 10^12
+ *   - 1 <= k <= 10
+ *   - prefix may be empty
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

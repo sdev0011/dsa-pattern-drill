@@ -7,12 +7,26 @@ import drill.common.*;
  * Longest Happy Prefix  (Hard)
  * Pattern: Trie and string match  >  Rolling hash and KMP
  *
+ * PROBLEM
+ * Return the longest proper prefix of s that is also a suffix (not the whole string), or
+ * "".
+ *
+ * NOTE
  * Longest proper prefix that is also a suffix. That is exactly pi[n - 1] from the KMP
  * table, not a hash. Return the slice, not the length.
  *
- * CONTRACT
- * Return the longest proper prefix of s that is also a suffix (not the whole string), or
- * "".
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "level"
+ *     Output: "l"
+ *
+ *   Example 2
+ *     Input:  s = "ababab"
+ *     Output: "abab"
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length <= 10^5
+ *   - lowercase English letters
  *
  * Target: O(n) time
  *

@@ -7,10 +7,25 @@ import drill.common.*;
  * Permutations  (Medium)
  * Pattern: Backtracking  >  Permutations
  *
+ * PROBLEM
+ * Values are distinct. Return every ordering, in any order.
+ *
+ * NOTE
  * All orderings of distinct ints. used[i], depth n.
  *
- * CONTRACT
- * Values are distinct. Return every ordering, in any order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 2, 3}
+ *     Output: [{1, 2, 3}, {1, 3, 2}, {2, 1, 3}, {2, 3, 1}, {3, 1, 2}, {3, 2, 1}]  (any order)
+ *
+ *   Example 2
+ *     Input:  nums = {0, 1}
+ *     Output: [{0, 1}, {1, 0}]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 6
+ *   - -10 <= nums[i] <= 10
+ *   - values are distinct
  *
  * Target: O(n * n!) time
  *

@@ -7,13 +7,28 @@ import drill.common.*;
  * Path Sum III  (Medium)
  * Pattern: Binary trees  >  Root-to-node paths
  *
+ * PROBLEM
+ * Count downward paths (parent to child, starting and ending anywhere) whose values sum to
+ * targetSum. Values may be negative and as large as 1e9, so path sums need 64 bits.
+ *
+ * NOTE
  * Count downward paths (parent toward child, not necessarily from the root) that sum to
  * target. Prefix map on the current root-to-node chain, undone on the way up. Values may be
  * negative, so do not prune by comparing to the target.
  *
- * CONTRACT
- * Count downward paths (parent to child, starting and ending anywhere) whose values sum to
- * targetSum. Values may be negative and as large as 1e9, so path sums need 64 bits.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  root = [10, 5, -3, 3, 2, null, 11, 3, -2, null, 1], targetSum = 8
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  root = [5, 4, 8, 11, null, 13, 4, 7, 2, null, null, 5, 1], targetSum = 22
+ *     Output: 3
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 1000
+ *   - -10^9 <= node.val <= 10^9
+ *   - -1000 <= targetSum <= 1000
  *
  * Target: O(n) time
  *

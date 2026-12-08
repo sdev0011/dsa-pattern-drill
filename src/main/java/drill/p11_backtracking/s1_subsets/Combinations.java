@@ -7,11 +7,24 @@ import drill.common.*;
  * Combinations  (Medium)
  * Pattern: Backtracking  >  Subsets and combinations
  *
+ * PROBLEM
+ * Return every k-element subset of 1..n, in any order.
+ *
+ * NOTE
  * All k-subsets of 1..n. Record only when the path length is k. Prune when the remaining
  * numbers cannot fill the path.
  *
- * CONTRACT
- * Return every k-element subset of 1..n, in any order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  n = 4, k = 2
+ *     Output: [{1, 2}, {1, 3}, {1, 4}, {2, 3}, {2, 4}, {3, 4}]  (any order)
+ *
+ *   Example 2
+ *     Input:  n = 1, k = 1
+ *     Output: [{1}]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 1 <= k <= n <= 20
  *
  * Target: O(k * C(n, k)) time
  *

@@ -25,6 +25,19 @@ import drill.common.*;
  * windowMax: the maximum of every window of exactly w consecutive stacks, left to right.
  * O(n), no heap.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  heights = {3, 3, 3}
+ *     Output: 9
+ *
+ *   Example 2
+ *     Input:  heights = {1_000_000_000, 1_000_000_000, 1_000_000_000}
+ *     Output: 3_000_000_000L
+ *
+ * CONSTRAINTS
+ *   - 1 <= w <= heights.length <= 10^5
+ *   - 0 <= heights[i] <= 10^9
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

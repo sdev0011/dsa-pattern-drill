@@ -7,11 +7,25 @@ import drill.common.*;
  * Single Number  (Easy)
  * Pattern: Bits  >  XOR cancellation
  *
+ * PROBLEM
+ * Every value appears twice except one. Return it. O(n) time, O(1) extra memory.
+ *
+ * NOTE
  * Every element appears twice except one. Return it. Constant extra memory, so a set is the
  * baseline you then replace.
  *
- * CONTRACT
- * Every value appears twice except one. Return it. O(n) time, O(1) extra memory.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {2, 2, 1}
+ *     Output: 1
+ *
+ *   Example 2
+ *     Input:  nums = {4, 1, 2, 1, 2}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 3 * 10^4
+ *   - -3 * 10^4 <= nums[i] <= 3 * 10^4
  *
  * Target: O(n) time, O(1) extra
  *

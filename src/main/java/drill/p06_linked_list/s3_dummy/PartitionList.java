@@ -7,11 +7,26 @@ import drill.common.*;
  * Partition List  (Medium)
  * Pattern: Linked list  >  Dummy, merge, split
  *
- * Nodes less than x come before nodes greater or equal, stable. Two dummy lists, then join.
- *
- * CONTRACT
+ * PROBLEM
  * Rearrange so every node with val < x comes before every node with val >= x. Keep the
  * original relative order inside each group.
+ *
+ * NOTE
+ * Nodes less than x come before nodes greater or equal, stable. Two dummy lists, then join.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  1 -> 4 -> 3 -> 2 -> 5 -> 2, x = 3
+ *     Output: 1 -> 2 -> 2 -> 4 -> 3 -> 5
+ *
+ *   Example 2
+ *     Input:  2 -> 1, x = 2
+ *     Output: 1 -> 2
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 200
+ *   - -100 <= node.val <= 100
+ *   - -200 <= x <= 200
  *
  * Target: O(n) time, O(1) extra
  *

@@ -7,12 +7,26 @@ import drill.common.*;
  * Largest Rectangle in Histogram  (Hard)
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
+ * PROBLEM
+ * heights are bar heights, width 1 each. Return the area of the largest rectangle under
+ * them. Do not modify the input array (the tests check).
+ *
+ * NOTE
  * Heights of adjacent bars. Largest rectangle that fits under them. Use the sentinel form.
  * Do not mutate the caller's array if a later part still needs it.
  *
- * CONTRACT
- * heights are bar heights, width 1 each. Return the area of the largest rectangle under
- * them. Do not modify the input array (the tests check).
+ * EXAMPLES
+ *   Example 1
+ *     Input:  heights = {2, 1, 5, 6, 2, 3}
+ *     Output: 10   (bars 5 and 6, width 2, height 5)
+ *
+ *   Example 2
+ *     Input:  heights = {2, 4}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= heights.length <= 10^5
+ *   - 0 <= heights[i] <= 10^4
  *
  * Target: O(n) time
  *

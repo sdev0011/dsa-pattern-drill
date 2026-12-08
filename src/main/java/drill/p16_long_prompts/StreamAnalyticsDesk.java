@@ -26,6 +26,20 @@ import drill.common.*;
  * windowMedians: w is odd, 1 <= w <= n; the median (middle element) of every window of
  * length w.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  a = {1, -1, 1, -1}, k = 0
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  a = {3, 4, 7, 2, -3, 1, 4, 2}, k = 7
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= a.length <= 10^5 for each endpoint
+ *   - countSumK: -10^4 <= a[i] <= 10^4, -10^7 <= k <= 10^7
+ *   - windowMedians: -2^31 <= a[i] <= 2^31 - 1, w is odd, 1 <= w <= a.length
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

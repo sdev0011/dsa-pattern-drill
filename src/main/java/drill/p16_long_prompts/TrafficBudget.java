@@ -24,6 +24,22 @@ import drill.common.*;
  * minCapacity: the smallest c >= 0 with overflow(load, c) <= budget. overflow only falls as
  * c grows.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  n = 5, shifts = SHIFTS
+ *     Output: {5, 8, 8, 2, 3}
+ *
+ *   Example 2
+ *     Input:  n = 3, shifts = {{2, 2, 7}}
+ *     Output: {0, 0, 7}
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 10^5
+ *   - 0 <= shifts.length <= 10^5
+ *   - 0 <= L <= R < n
+ *   - |delta| <= 10^13; every load and overflow total fits in a long
+ *   - 0 <= budget
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

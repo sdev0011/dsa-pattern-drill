@@ -7,10 +7,25 @@ import drill.common.*;
  * Subsets  (Medium)
  * Pattern: Backtracking  >  Subsets and combinations
  *
+ * PROBLEM
+ * Values are distinct. Return every subset (the power set), in any order.
+ *
+ * NOTE
  * All subsets of distinct ints. 2^n of them. Copy the path when you record it.
  *
- * CONTRACT
- * Values are distinct. Return every subset (the power set), in any order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 2, 3}
+ *     Output: [{}, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}]  (any order)
+ *
+ *   Example 2
+ *     Input:  nums = {0}
+ *     Output: [{}, {0}]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 0 <= nums.length <= 10
+ *   - -10 <= nums[i] <= 10
+ *   - values are distinct
  *
  * Target: O(n * 2^n) time
  *

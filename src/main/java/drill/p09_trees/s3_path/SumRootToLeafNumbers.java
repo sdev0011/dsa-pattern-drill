@@ -7,12 +7,27 @@ import drill.common.*;
  * Sum Root to Leaf Numbers  (Medium)
  * Pattern: Binary trees  >  Root-to-node paths
  *
+ * PROBLEM
+ * Values are digits 0-9. Each root-to-leaf path spells a decimal number. Return the sum of
+ * those numbers.
+ *
+ * NOTE
  * Each root-to-leaf path is a decimal number. Sum those numbers. Pass the number built so
  * far; add it only when both children are null.
  *
- * CONTRACT
- * Values are digits 0-9. Each root-to-leaf path spells a decimal number. Return the sum of
- * those numbers.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  root = [1, 2, 3]
+ *     Output: 25
+ *
+ *   Example 2
+ *     Input:  root = [4, 9, 0, 5, 1]
+ *     Output: 1026
+ *
+ * CONSTRAINTS
+ *   - 1 <= number of nodes <= 1000
+ *   - 0 <= node.val <= 9
+ *   - depth <= 10, so the answer fits in an int
  *
  * Target: O(n) time
  *

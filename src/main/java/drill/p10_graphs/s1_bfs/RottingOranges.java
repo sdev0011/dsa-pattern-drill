@@ -7,13 +7,27 @@ import drill.common.*;
  * Rotting Oranges  (Medium)
  * Pattern: Graphs  >  BFS and flood fill
  *
- * Multi-source BFS from every rotten orange. Each minute is one level. If a fresh orange
- * remains at distance -1, return -1. An isolated fresh orange is not distance 0.
- *
- * CONTRACT
+ * PROBLEM
  * 0 empty, 1 fresh, 2 rotten. Each minute, every fresh orange next to a rotten one (4
  * directions) rots. Return the minutes until no fresh orange remains, or -1 if some never
  * rots.
+ *
+ * NOTE
+ * Multi-source BFS from every rotten orange. Each minute is one level. If a fresh orange
+ * remains at distance -1, return -1. An isolated fresh orange is not distance 0.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  grid = {{2, 1, 1}, {1, 1, 0}, {0, 1, 1}}
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  grid = {{2, 1, 1}, {0, 1, 1}, {1, 0, 1}}
+ *     Output: -1
+ *
+ * CONSTRAINTS
+ *   - 1 <= rows, cols <= 10
+ *   - grid[i][j] is 0, 1 or 2
  *
  * Target: O(rows * cols) time
  *

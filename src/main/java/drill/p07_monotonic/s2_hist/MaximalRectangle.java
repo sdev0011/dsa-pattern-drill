@@ -7,12 +7,26 @@ import drill.common.*;
  * Maximal Rectangle  (Hard)
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
+ * PROBLEM
+ * Binary matrix of '0' and '1'. Return the area of the largest rectangle containing only
+ * '1'.
+ *
+ * NOTE
  * Binary matrix. Largest rectangle of 1s. Build a histogram per row and reuse the previous
  * answer. If you restart heights from scratch each row you will still pass, slowly.
  *
- * CONTRACT
- * Binary matrix of '0' and '1'. Return the area of the largest rectangle containing only
- * '1'.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  matrix = grid("10100", "10111", "11111", "10010")
+ *     Output: 6
+ *
+ *   Example 2
+ *     Input:  matrix = grid("0")
+ *     Output: 0
+ *
+ * CONSTRAINTS
+ *   - 1 <= rows, cols <= 200
+ *   - matrix[i][j] is '0' or '1'
  *
  * Target: O(rows * cols) time
  *

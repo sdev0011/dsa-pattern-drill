@@ -7,11 +7,25 @@ import drill.common.*;
  * Longest Common Subsequence  (Medium)
  * Pattern: Dynamic programming  >  Sequences and two strings
  *
+ * PROBLEM
+ * Return the length of the longest common subsequence of a and b.
+ *
+ * NOTE
  * Length of the LCS of two strings. If a follow-up asks for the string, store parents and
  * walk from (n, m) back to (0, 0).
  *
- * CONTRACT
- * Return the length of the longest common subsequence of a and b.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  a = "abcde", b = "ace"
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  a = "abc", b = "abc"
+ *     Output: 3
+ *
+ * CONSTRAINTS
+ *   - 1 <= a.length, b.length <= 1000
+ *   - English letters
  *
  * Target: O(nm) time
  *

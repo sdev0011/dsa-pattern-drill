@@ -7,12 +7,25 @@ import drill.common.*;
  * Word Search  (Medium)
  * Pattern: Backtracking  >  Pruned search
  *
+ * PROBLEM
+ * Return true if word can be traced through adjacent cells (4 directions) without reusing a
+ * cell. The board must look the same afterwards (the tests check).
+ *
+ * NOTE
  * Board of letters, one word. Adjacent cells, no reuse. Mark and unmark. Existential:
  * return on the first success.
  *
- * CONTRACT
- * Return true if word can be traced through adjacent cells (4 directions) without reusing a
- * cell. The board must look the same afterwards (the tests check).
+ * EXAMPLES
+ *   Example 1
+ *     board = [ABCE, SFCS, ADEE]
+ *     word = "ABCCED" -> true
+ *     word = "SEE"    -> true
+ *     word = "ABCB"   -> false (would reuse a cell)
+ *
+ * CONSTRAINTS
+ *   - 1 <= rows, cols <= 6
+ *   - 1 <= word.length <= 15
+ *   - board and word hold English letters
  *
  * Target: O(board * 4^word) worst
  *

@@ -7,12 +7,26 @@ import drill.common.*;
  * Partition Labels  (Medium)
  * Pattern: Greedy  >  Exchange argument
  *
+ * PROBLEM
+ * Cut s into as many parts as possible so each letter appears in at most one part. Return
+ * the part sizes in order.
+ *
+ * NOTE
  * Cut the string into as many parts as possible so each letter lives in at most one part.
  * The last-index extension is the whole algorithm.
  *
- * CONTRACT
- * Cut s into as many parts as possible so each letter appears in at most one part. Return
- * the part sizes in order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "ababcbacadefegdehijhklij"
+ *     Output: [9, 7, 8]
+ *
+ *   Example 2
+ *     Input:  s = "eccbbbbdec"
+ *     Output: [10]
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length <= 500
+ *   - lowercase English letters
  *
  * Target: O(n) time
  *

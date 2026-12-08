@@ -7,11 +7,26 @@ import drill.common.*;
  * Product of Array Except Self  (Medium)
  * Pattern: Prefix and difference  >  Built prefix for queries
  *
- * No division. out[i] is the product of every element except a[i]. Zeros must work.
- *
- * CONTRACT
+ * PROBLEM
  * Return out where out[i] is the product of every element except nums[i]. No division.
  * Zeros must work. Products fit in int.
+ *
+ * NOTE
+ * No division. out[i] is the product of every element except a[i]. Zeros must work.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 2, 3, 4}
+ *     Output: {24, 12, 8, 6}
+ *
+ *   Example 2
+ *     Input:  nums = {-1, 1, 0, -3, 3}
+ *     Output: {0, 0, 9, 0, 0}
+ *
+ * CONSTRAINTS
+ *   - 2 <= nums.length <= 10^5
+ *   - -30 <= nums[i] <= 30
+ *   - every prefix and suffix product fits in an int
  *
  * Target: O(n) time, O(1) extra besides the output
  *

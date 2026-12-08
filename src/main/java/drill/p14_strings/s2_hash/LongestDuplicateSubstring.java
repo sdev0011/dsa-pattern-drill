@@ -7,14 +7,28 @@ import drill.common.*;
  * Longest Duplicate Substring  (Hard)
  * Pattern: Trie and string match  >  Rolling hash and KMP
  *
+ * PROBLEM
+ * Lowercase s. Return a longest substring that occurs at least twice (occurrences may
+ * overlap); if several have that length, any one. Return "" if none. n can be 30000: no
+ * O(n^2) table.
+ *
+ * NOTE
  * Longest substring that appears at least twice. Binary search the length. For a fixed
  * length, rolling-hash every window and look for a repeated hash, then confirm the
  * characters. n can be 1e5, so the O(n^2) DP is out.
  *
- * CONTRACT
- * Lowercase s. Return a longest substring that occurs at least twice (occurrences may
- * overlap); if several have that length, any one. Return "" if none. n can be 30000: no
- * O(n^2) table.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "banana"
+ *     Output: "ana"
+ *
+ *   Example 2
+ *     Input:  s = "abcd"
+ *     Output: ""
+ *
+ * CONSTRAINTS
+ *   - 2 <= s.length <= 3 * 10^4
+ *   - lowercase English letters
  *
  * Target: O(n log n) hashes
  *

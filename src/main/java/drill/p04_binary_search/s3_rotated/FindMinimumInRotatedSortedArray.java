@@ -7,11 +7,26 @@ import drill.common.*;
  * Find Minimum in Rotated Sorted Array  (Medium)
  * Pattern: Binary search  >  Rotated, peak, one-sided
  *
- * Distinct values, rotated once. Return the minimum. Compare mid with hi.
- *
- * CONTRACT
+ * PROBLEM
  * Distinct values, sorted ascending then rotated at an unknown pivot (possibly not at all).
  * Return the minimum.
+ *
+ * NOTE
+ * Distinct values, rotated once. Return the minimum. Compare mid with hi.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {3, 4, 5, 1, 2}
+ *     Output: 1
+ *
+ *   Example 2
+ *     Input:  nums = {4, 5, 6, 7, 0, 1, 2}
+ *     Output: 0
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 5000
+ *   - -5000 <= nums[i] <= 5000
+ *   - values are distinct
  *
  * Target: O(log n) time
  *

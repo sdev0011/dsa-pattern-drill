@@ -7,11 +7,25 @@ import drill.common.*;
  * House Robber II  (Medium)
  * Pattern: Dynamic programming  >  Take or skip
  *
+ * PROBLEM
+ * Same as House Robber, but the houses form a circle: the first and last are adjacent.
+ *
+ * NOTE
  * Houses form a circle. The first and last cannot both be taken. Two linear runs. Do not
  * write a new circular recurrence.
  *
- * CONTRACT
- * Same as House Robber, but the houses form a circle: the first and last are adjacent.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {2, 3, 2}
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  nums = {1, 2, 3, 1}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 100
+ *   - 0 <= nums[i] <= 1000
  *
  * Target: O(n) time
  *

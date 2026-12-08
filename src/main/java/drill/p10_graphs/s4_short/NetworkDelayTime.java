@@ -7,12 +7,29 @@ import drill.common.*;
  * Network Delay Time  (Medium)
  * Pattern: Graphs  >  Weighted shortest path
  *
+ * PROBLEM
+ * Nodes 1..n. times[i] = {u, v, w}: a directed edge u -> v taking w >= 0. A signal starts
+ * at k. Return the time until every node has it, or -1 if some node never does.
+ *
+ * NOTE
  * Directed graph, non-negative travel times. Time for a signal from k to reach every node,
  * or -1 if some node is unreachable. That is the max finite Dijkstra distance.
  *
- * CONTRACT
- * Nodes 1..n. times[i] = {u, v, w}: a directed edge u -> v taking w >= 0. A signal starts
- * at k. Return the time until every node has it, or -1 if some node never does.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  times = {{2, 1, 1}, {2, 3, 1}, {3, 4, 1}}, n = 4, k = 2
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  times = {{1, 2, 1}}, n = 2, k = 1
+ *     Output: 1
+ *
+ * CONSTRAINTS
+ *   - 1 <= k <= n <= 100
+ *   - 1 <= times.length <= 6000
+ *   - 1 <= u, v <= n, u != v
+ *   - 0 <= w <= 100
+ *   - no repeated (u, v) pair
  *
  * Target: O((n + e) log n) time
  *

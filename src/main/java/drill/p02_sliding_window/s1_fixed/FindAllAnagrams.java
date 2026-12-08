@@ -7,11 +7,25 @@ import drill.common.*;
  * Find All Anagrams  (Medium)
  * Pattern: Sliding window  >  Fixed length
  *
- * Return every start index in s where the window of length p.length() is an anagram of p.
- *
- * CONTRACT
+ * PROBLEM
  * Lowercase strings. Return every start index i (ascending) where s[i, i + p.length()) is
  * an anagram of p.
+ *
+ * NOTE
+ * Return every start index in s where the window of length p.length() is an anagram of p.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "cbaebabacd", p = "abc"
+ *     Output: [0, 6]
+ *
+ *   Example 2
+ *     Input:  s = "abab", p = "ab"
+ *     Output: [0, 1, 2]
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length, p.length <= 3 * 10^4
+ *   - lowercase English letters
  *
  * Target: O(n) time
  *

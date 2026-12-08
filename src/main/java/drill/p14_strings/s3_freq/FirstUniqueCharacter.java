@@ -7,11 +7,25 @@ import drill.common.*;
  * First Unique Character  (Easy)
  * Pattern: Trie and string match  >  Whole-string frequency
  *
+ * PROBLEM
+ * Lowercase s. Return the index of the first character that occurs exactly once, or -1.
+ *
+ * NOTE
  * Index of the first character that occurs once, or -1. Two passes. A single left-to-right
  * scan cannot know uniqueness yet.
  *
- * CONTRACT
- * Lowercase s. Return the index of the first character that occurs exactly once, or -1.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "leetcode"
+ *     Output: 0
+ *
+ *   Example 2
+ *     Input:  s = "loveleetcode"
+ *     Output: 2
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length <= 10^5
+ *   - lowercase English letters
  *
  * Target: O(n) time
  *

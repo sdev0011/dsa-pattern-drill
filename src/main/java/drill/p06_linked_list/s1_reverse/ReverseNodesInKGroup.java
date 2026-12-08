@@ -7,12 +7,26 @@ import drill.common.*;
  * Reverse Nodes in k-Group  (Hard)
  * Pattern: Linked list  >  Reverse a subchain
  *
+ * PROBLEM
+ * Reverse each consecutive group of k nodes. A final group shorter than k keeps its order.
+ * O(1) extra.
+ *
+ * NOTE
  * Reverse each group of k. A remainder shorter than k stays in original order. Count before
  * you rewire.
  *
- * CONTRACT
- * Reverse each consecutive group of k nodes. A final group shorter than k keeps its order.
- * O(1) extra.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  1 -> 2 -> 3 -> 4 -> 5, k = 2
+ *     Output: 2 -> 1 -> 4 -> 3 -> 5
+ *
+ *   Example 2
+ *     Input:  1 -> 2 -> 3 -> 4 -> 5, k = 3
+ *     Output: 3 -> 2 -> 1 -> 4 -> 5
+ *
+ * CONSTRAINTS
+ *   - 1 <= k <= number of nodes <= 5000
+ *   - 0 <= node.val <= 1000
  *
  * Target: O(n) time, O(1) extra
  *

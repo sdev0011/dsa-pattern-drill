@@ -7,10 +7,25 @@ import drill.common.*;
  * Count Number of Nice Subarrays  (Medium)
  * Pattern: Sliding window  >  Exactly k via atMost
  *
+ * PROBLEM
+ * Count contiguous subarrays with exactly k odd numbers.
+ *
+ * NOTE
  * Count subarrays with exactly k odd numbers. Map the array to 0/1 first.
  *
- * CONTRACT
- * Count contiguous subarrays with exactly k odd numbers.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 1, 2, 1, 1}, k = 3
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  nums = {2, 4, 6}, k = 1
+ *     Output: 0
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 5 * 10^4
+ *   - 1 <= nums[i] <= 10^5
+ *   - 1 <= k <= nums.length
  *
  * Target: O(n) time
  *

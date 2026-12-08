@@ -24,6 +24,21 @@ import drill.common.*;
  * or later (cool <= 10).
  * maxProfitAtMostKSells: no cooldown, at most k completed sells (k <= 100). n up to 100000.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  prices = {1, 2, 3, 0, 2}, cool = 1
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  prices = {1, 2, 3, 0, 2}, cool = 0
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= prices.length <= 10^5
+ *   - 0 <= prices[i] <= 10^4
+ *   - 0 <= cool <= 10
+ *   - 0 <= k <= 100
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

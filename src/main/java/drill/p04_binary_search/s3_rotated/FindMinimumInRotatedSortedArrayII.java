@@ -7,12 +7,26 @@ import drill.common.*;
  * Find Minimum in Rotated Sorted Array II  (Hard)
  * Pattern: Binary search  >  Rotated, peak, one-sided
  *
+ * PROBLEM
+ * Like the distinct version, but duplicates are allowed. Return the minimum. Worst case
+ * O(n) is honest.
+ *
+ * NOTE
  * Duplicates allowed. When a[mid] == a[hi], you cannot pick a side. Shrink hi. State the
  * worst-case complexity out loud.
  *
- * CONTRACT
- * Like the distinct version, but duplicates are allowed. Return the minimum. Worst case
- * O(n) is honest.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 3, 5}
+ *     Output: 1
+ *
+ *   Example 2
+ *     Input:  nums = {2, 2, 2, 0, 1}
+ *     Output: 0
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 5000
+ *   - -5000 <= nums[i] <= 5000
  *
  * Target: O(log n) typical, O(n) worst
  *

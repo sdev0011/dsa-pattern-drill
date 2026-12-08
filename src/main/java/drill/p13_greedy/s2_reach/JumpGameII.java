@@ -7,12 +7,27 @@ import drill.common.*;
  * Jump Game II  (Medium)
  * Pattern: Greedy  >  Reach, jumps, and gas
  *
+ * PROBLEM
+ * Same jumps. The last index is always reachable. Return the minimum number of jumps. n can
+ * be 100000: no O(n^2) DP.
+ *
+ * NOTE
  * Minimum number of jumps. Ranges, not a BFS you allocate, though BFS is the same algorithm
  * in disguise. n can be large; do not DP it in O(n^2).
  *
- * CONTRACT
- * Same jumps. The last index is always reachable. Return the minimum number of jumps. n can
- * be 100000: no O(n^2) DP.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {2, 3, 1, 1, 4}
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  nums = {2, 3, 0, 1, 4}
+ *     Output: 2
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 10^5
+ *   - 0 <= nums[i] <= 1000
+ *   - the last index is reachable
  *
  * Target: O(n) time
  *

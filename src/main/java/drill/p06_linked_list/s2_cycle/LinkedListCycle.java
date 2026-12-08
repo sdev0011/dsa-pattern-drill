@@ -7,10 +7,24 @@ import drill.common.*;
  * Linked List Cycle  (Easy)
  * Pattern: Linked list  >  Fast and slow
  *
+ * PROBLEM
+ * Return true if the list has a cycle. O(1) extra memory: no set of visited nodes.
+ *
+ * NOTE
  * Return whether a cycle exists. Do not use a set. Stop when fast reaches null.
  *
- * CONTRACT
- * Return true if the list has a cycle. O(1) extra memory: no set of visited nodes.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  3 -> 2 -> 0 -> -4, and -4 points back to the node at index 1
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  1 -> 2 -> 3 (ends in null)
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 10^4
+ *   - -10^5 <= node.val <= 10^5
  *
  * Target: O(n) time, O(1) extra
  *

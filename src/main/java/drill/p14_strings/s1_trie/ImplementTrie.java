@@ -7,12 +7,27 @@ import drill.common.*;
  * Implement Trie  (Medium)
  * Pattern: Trie and string match  >  Trie
  *
+ * PROBLEM
+ * Lowercase words. insert(word) adds a word. search(word) is true only for a word inserted
+ * exactly. startsWith(prefix) is true if any inserted word starts with prefix.
+ *
+ * NOTE
  * insert, search, startsWith. search requires the end flag. startsWith does not. Lowercase
  * English.
  *
- * CONTRACT
- * Lowercase words. insert(word) adds a word. search(word) is true only for a word inserted
- * exactly. startsWith(prefix) is true if any inserted word starts with prefix.
+ * EXAMPLES
+ *   Example 1
+ *     insert("apple")
+ *     search("apple")   -> true
+ *     search("app")     -> false
+ *     startsWith("app") -> true
+ *     insert("app")
+ *     search("app")     -> true
+ *
+ * CONSTRAINTS
+ *   - 1 <= word.length, prefix.length <= 2000
+ *   - lowercase English letters
+ *   - at most 3 * 10^4 calls in total
  *
  * Target: O(length) per call
  *

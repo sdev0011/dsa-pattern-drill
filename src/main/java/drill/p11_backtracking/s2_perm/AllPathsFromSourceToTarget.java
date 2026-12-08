@@ -7,13 +7,27 @@ import drill.common.*;
  * All Paths From Source to Target  (Medium)
  * Pattern: Backtracking  >  Permutations
  *
+ * PROBLEM
+ * graph[i] lists the nodes i has an edge to. The graph is a DAG on 0..n-1. Return every
+ * path from 0 to n - 1, in any order.
+ *
+ * NOTE
  * DAG, edges point forward. Enumerate every path from 0 to n - 1. This is a permutation of
  * choices along edges, not of all nodes. No used-array if the graph is a DAG; the node
  * index only moves forward.
  *
- * CONTRACT
- * graph[i] lists the nodes i has an edge to. The graph is a DAG on 0..n-1. Return every
- * path from 0 to n - 1, in any order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  graph = {{1, 2}, {3}, {3}, {}}
+ *     Output: [[0, 1, 3], [0, 2, 3]]  (any order)
+ *
+ *   Example 2
+ *     Input:  graph = {{4, 3, 1}, {3, 2, 4}, {3}, {4}, {}}
+ *     Output: [[0, 4], [0, 3, 4], [0, 1, 3, 4], [0, 1, 2, 3, 4], [0, 1, 4]]
+ *
+ * CONSTRAINTS
+ *   - 2 <= n <= 15
+ *   - the graph is a DAG with no self-loops
  *
  * Target: O(paths * length) time
  *

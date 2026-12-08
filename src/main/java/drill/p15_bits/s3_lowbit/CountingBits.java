@@ -7,12 +7,25 @@ import drill.common.*;
  * Counting Bits  (Easy)
  * Pattern: Bits  >  Lowest bit and ranges
  *
+ * PROBLEM
+ * Return ans of length n + 1 where ans[i] is the number of set bits in i. One pass, no per-
+ * number loop.
+ *
+ * NOTE
  * For every i from 0 to n, the number of set bits. dp[i] = dp[i & (i - 1)] + 1, or dp[i >>
  * 1] plus the low bit. One pass, no per-number loop required.
  *
- * CONTRACT
- * Return ans of length n + 1 where ans[i] is the number of set bits in i. One pass, no per-
- * number loop.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  n = 2
+ *     Output: {0, 1, 1}
+ *
+ *   Example 2
+ *     Input:  n = 5
+ *     Output: {0, 1, 1, 2, 1, 2}
+ *
+ * CONSTRAINTS
+ *   - 0 <= n <= 10^5
  *
  * Target: O(n) time
  *

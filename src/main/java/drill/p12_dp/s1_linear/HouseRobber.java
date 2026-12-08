@@ -7,12 +7,26 @@ import drill.common.*;
  * House Robber  (Medium)
  * Pattern: Dynamic programming  >  Take or skip
  *
+ * PROBLEM
+ * nums[i] is the money in house i (in a line). You cannot rob two adjacent houses. Return
+ * the maximum.
+ *
+ * NOTE
  * Cannot rob adjacent houses. Max money. Two rolling variables, not an n-array, once the
  * recurrence is clear.
  *
- * CONTRACT
- * nums[i] is the money in house i (in a line). You cannot rob two adjacent houses. Return
- * the maximum.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 2, 3, 1}
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  nums = {2, 7, 9, 3, 1}
+ *     Output: 12
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 100
+ *   - 0 <= nums[i] <= 400
  *
  * Target: O(n) time, O(1) extra
  *

@@ -7,13 +7,27 @@ import drill.common.*;
  * Activity selection, one packer  (Medium)
  * Pattern: Intervals  >  Schedule by earliest end
  *
- * Orders occupy [start, end). One packer, no preemption. Maximum number of orders. Sort by
- * end. If the weight of an order mattered, this greedy would be wrong.
- *
- * CONTRACT
+ * PROBLEM
  * orders[i] = {start, end}, half-open [start, end). One packer handles one order at a time,
  * no pausing; an order starting exactly when the previous one ends is fine. Return the
  * maximum number of orders.
+ *
+ * NOTE
+ * Orders occupy [start, end). One packer, no preemption. Maximum number of orders. Sort by
+ * end. If the weight of an order mattered, this greedy would be wrong.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  orders = {{1, 4}, {3, 5}, {0, 6}, {5, 7}, {8, 9}}
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  orders = {{1, 10}, {2, 3}, {3, 4}, {4, 5}}
+ *     Output: 3
+ *
+ * CONSTRAINTS
+ *   - 0 <= orders.length <= 10^5
+ *   - 0 <= start < end <= 10^9
  *
  * Target: O(n log n) time
  *

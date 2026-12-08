@@ -7,12 +7,26 @@ import drill.common.*;
  * Sum of Subarray Ranges  (Medium)
  * Pattern: Monotonic stack and deque  >  Histogram rectangle
  *
+ * PROBLEM
+ * Return the sum of (max - min) over every contiguous subarray. Values may be negative.
+ * O(n).
+ *
+ * NOTE
  * For every subarray add (max - min). That is sum of subarray maxes minus sum of subarray
  * mins. Two monotonic passes, opposite comparisons.
  *
- * CONTRACT
- * Return the sum of (max - min) over every contiguous subarray. Values may be negative.
- * O(n).
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 2, 3}
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  nums = {1, 3, 3}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 1000
+ *   - -10^9 <= nums[i] <= 10^9
  *
  * Target: O(n) time
  *

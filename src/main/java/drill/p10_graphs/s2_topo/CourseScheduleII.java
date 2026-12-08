@@ -7,13 +7,29 @@ import drill.common.*;
  * Course Schedule II  (Medium)
  * Pattern: Graphs  >  Topological order
  *
+ * PROBLEM
+ * Same input as Course Schedule. Return any order that takes every course after its
+ * prerequisites, or an empty array if impossible. The tests accept any valid order.
+ *
+ * NOTE
  * Return any valid order, or an empty array if it is impossible. The Kahn output is the
  * order. A priority queue instead of a plain queue gives the lexicographically smallest
  * order.
  *
- * CONTRACT
- * Same input as Course Schedule. Return any order that takes every course after its
- * prerequisites, or an empty array if impossible. The tests accept any valid order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  numCourses = 2, prerequisites = {{1, 0}}
+ *     Output: {0, 1}
+ *
+ *   Example 2
+ *     Input:  numCourses = 4, prerequisites = {{1, 0}, {2, 0}, {3, 1}, {3, 2}}
+ *     Output: {0, 1, 2, 3} or {0, 2, 1, 3}
+ *
+ * CONSTRAINTS
+ *   - 1 <= numCourses <= 2000
+ *   - 0 <= prerequisites.length <= numCourses * (numCourses - 1)
+ *   - 0 <= course, prereq < numCourses
+ *   - pairs are unique
  *
  * Target: O(n + e) time
  *

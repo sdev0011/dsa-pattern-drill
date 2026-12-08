@@ -7,11 +7,25 @@ import drill.common.*;
  * Binary Tree Right Side View  (Medium)
  * Pattern: Binary trees  >  Level BFS
  *
+ * PROBLEM
+ * Return the value of the rightmost node on each level, top to bottom.
+ *
+ * NOTE
  * The last node of each level, as seen from the right. Same BFS. A DFS that visits right
  * first and records the first time you reach a depth is the other valid answer.
  *
- * CONTRACT
- * Return the value of the rightmost node on each level, top to bottom.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  root = [1, 2, 3, null, 5, null, 4]
+ *     Output: [1, 3, 4]
+ *
+ *   Example 2
+ *     Input:  root = [1, null, 3]
+ *     Output: [1, 3]
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 100
+ *   - -100 <= node.val <= 100
  *
  * Target: O(n) time
  *

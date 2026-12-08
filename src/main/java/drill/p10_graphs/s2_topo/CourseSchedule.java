@@ -7,13 +7,29 @@ import drill.common.*;
  * Course Schedule  (Medium)
  * Pattern: Graphs  >  Topological order
  *
- * Can you finish every course? Return false when Kahn's order is shorter than n. DFS colors
- * (white/gray/black) are the other correct detector.
- *
- * CONTRACT
+ * PROBLEM
  * Courses 0..n-1. prerequisites[i] = {course, prereq}: prereq must be taken BEFORE course
  * (LeetCode order; the template's {before, after} is the reverse, so build the edge prereq
  * -> course). Return true if every course can be finished.
+ *
+ * NOTE
+ * Can you finish every course? Return false when Kahn's order is shorter than n. DFS colors
+ * (white/gray/black) are the other correct detector.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  numCourses = 2, prerequisites = {{1, 0}}
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  numCourses = 2, prerequisites = {{1, 0}, {0, 1}}
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 1 <= numCourses <= 2000
+ *   - 0 <= prerequisites.length <= 5000
+ *   - 0 <= course, prereq < numCourses
+ *   - pairs are unique
  *
  * Target: O(n + e) time
  *

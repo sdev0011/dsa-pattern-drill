@@ -7,13 +7,29 @@ import drill.common.*;
  * Car Pooling  (Medium)
  * Pattern: Prefix and difference  >  Difference array
  *
- * Trips add passengers on a half-open road [from, to). Capacity must hold at every point.
- * Times are sparse: sort events, do not allocate a cell per mile.
- *
- * CONTRACT
+ * PROBLEM
  * trips[i] = {passengers, from, to}: they ride on the half-open stretch [from, to). Return
  * true if the car never carries more than capacity. Locations can be as large as 1e9 (do
  * not allocate a cell per mile).
+ *
+ * NOTE
+ * Trips add passengers on a half-open road [from, to). Capacity must hold at every point.
+ * Times are sparse: sort events, do not allocate a cell per mile.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  trips = {{2, 1, 5}, {3, 3, 7}}, capacity = 4
+ *     Output: false
+ *
+ *   Example 2
+ *     Input:  trips = {{2, 1, 5}, {3, 3, 7}}, capacity = 5
+ *     Output: true
+ *
+ * CONSTRAINTS
+ *   - 1 <= trips.length <= 1000
+ *   - 1 <= passengers <= 100
+ *   - 0 <= from < to <= 10^9
+ *   - 1 <= capacity <= 10^5
  *
  * Target: O(n log n) time
  *

@@ -7,12 +7,26 @@ import drill.common.*;
  * Maximum Length of Pair Chain  (Medium)
  * Pattern: Intervals  >  Schedule by earliest end
  *
+ * PROBLEM
+ * pairs[i] = {a, b} with a < b. Pair (c, d) can follow (a, b) only if b < c (strict). Pairs
+ * may be used in any order. Return the longest chain length.
+ *
+ * NOTE
  * Pairs (a, b) with a < b. A chain needs b < next a, a strict gap. Sort by b. This is
  * activity selection with a stricter join.
  *
- * CONTRACT
- * pairs[i] = {a, b} with a < b. Pair (c, d) can follow (a, b) only if b < c (strict). Pairs
- * may be used in any order. Return the longest chain length.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  pairs = {{1, 2}, {2, 3}, {3, 4}}
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  pairs = {{1, 2}, {7, 8}, {4, 5}}
+ *     Output: 3
+ *
+ * CONSTRAINTS
+ *   - 1 <= pairs.length <= 1000
+ *   - -1000 <= a < b <= 1000
  *
  * Target: O(n log n) time
  *

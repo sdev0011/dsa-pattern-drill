@@ -7,12 +7,26 @@ import drill.common.*;
  * Missing Number  (Easy)
  * Pattern: Bits  >  XOR cancellation
  *
+ * PROBLEM
+ * nums holds n distinct values from 0..n, one missing. Return the missing value. O(1) extra
+ * memory.
+ *
+ * NOTE
  * Array contains n distinct numbers from 0..n except one. xor the indexes and the values,
  * or use the closed sum. Watch overflow on the sum formula; xor does not overflow.
  *
- * CONTRACT
- * nums holds n distinct values from 0..n, one missing. Return the missing value. O(1) extra
- * memory.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {3, 0, 1}
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  nums = {0, 1}
+ *     Output: 2
+ *
+ * CONSTRAINTS
+ *   - 1 <= n == nums.length <= 10^4
+ *   - 0 <= nums[i] <= n, all distinct
  *
  * Target: O(n) time, O(1) extra
  *

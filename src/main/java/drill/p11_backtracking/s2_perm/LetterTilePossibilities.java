@@ -7,12 +7,26 @@ import drill.common.*;
  * Letter Tile Possibilities  (Medium)
  * Pattern: Backtracking  >  Permutations
  *
+ * PROBLEM
+ * tiles is uppercase letters. Count the distinct non-empty sequences you can build using
+ * each tile at most once.
+ *
+ * NOTE
  * Count distinct sequences you can build from the tiles, of every length, not only full
  * permutations. Record at every depth, and still use the duplicate skip.
  *
- * CONTRACT
- * tiles is uppercase letters. Count the distinct non-empty sequences you can build using
- * each tile at most once.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  tiles = "AAB"
+ *     Output: 8
+ *
+ *   Example 2
+ *     Input:  tiles = "AAABBC"
+ *     Output: 188
+ *
+ * CONSTRAINTS
+ *   - 1 <= tiles.length <= 7
+ *   - uppercase English letters
  *
  * Target: O(n!) time
  *

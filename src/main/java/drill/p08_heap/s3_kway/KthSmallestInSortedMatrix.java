@@ -7,13 +7,28 @@ import drill.common.*;
  * Kth Smallest Element in a Sorted Matrix  (Medium)
  * Pattern: Heaps  >  K-way merge
  *
+ * PROBLEM
+ * n x n matrix; every row and every column is sorted ascending. Return the kth smallest
+ * value (1-based, counting duplicates).
+ *
+ * NOTE
  * Rows and columns are each sorted. The matrix is not fully sorted. K-way merge of the
  * rows, stop at k. Binary search on the value is the other valid answer; know which
  * constraints favor which.
  *
- * CONTRACT
- * n x n matrix; every row and every column is sorted ascending. Return the kth smallest
- * value (1-based, counting duplicates).
+ * EXAMPLES
+ *   Example 1
+ *     Input:  matrix = {{1, 5, 9}, {10, 11, 13}, {12, 13, 15}}, k = 8
+ *     Output: 13
+ *
+ *   Example 2
+ *     Input:  matrix = {{-5}}, k = 1
+ *     Output: -5
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 300
+ *   - -10^9 <= matrix[i][j] <= 10^9
+ *   - 1 <= k <= n^2
  *
  * Target: O(k log n) heap, or O(n log(max-min) * log n) search
  *

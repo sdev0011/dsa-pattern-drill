@@ -7,13 +7,27 @@ import drill.common.*;
  * Sum of Subarray Minimums  (Medium)
  * Pattern: Monotonic stack and deque  >  Next greater or smaller
  *
+ * PROBLEM
+ * Return the sum of min(sub) over every contiguous subarray, modulo 1_000_000_007.
+ * Duplicates must be counted exactly once per subarray.
+ *
+ * NOTE
  * Sum, over every subarray, of its minimum. Mod 1e9+7. Each index contributes a[i] times
  * the number of subarrays in which it is the chosen minimum. Settle the duplicate rule
  * before coding.
  *
- * CONTRACT
- * Return the sum of min(sub) over every contiguous subarray, modulo 1_000_000_007.
- * Duplicates must be counted exactly once per subarray.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  arr = {3, 1, 2, 4}
+ *     Output: 17
+ *
+ *   Example 2
+ *     Input:  arr = {11, 81, 94, 43, 3}
+ *     Output: 444
+ *
+ * CONSTRAINTS
+ *   - 1 <= arr.length <= 3 * 10^4
+ *   - 1 <= arr[i] <= 3 * 10^4
  *
  * Target: O(n) time
  *

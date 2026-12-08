@@ -7,10 +7,24 @@ import drill.common.*;
  * Permutation in String  (Medium)
  * Pattern: Sliding window  >  Fixed length
  *
+ * PROBLEM
+ * Lowercase strings. Return true if some substring of s2 is a permutation of s1.
+ *
+ * NOTE
  * Does any window of s2 of length s1.length() have the same character counts as s1?
  *
- * CONTRACT
- * Lowercase strings. Return true if some substring of s2 is a permutation of s1.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s1 = "ab", s2 = "eidbaooo"
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  s1 = "ab", s2 = "eidboaoo"
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 1 <= s1.length, s2.length <= 10^4
+ *   - lowercase English letters
  *
  * Target: O(n) time, O(1) alphabet
  *

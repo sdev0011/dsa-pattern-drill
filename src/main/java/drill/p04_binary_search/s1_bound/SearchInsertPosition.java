@@ -7,12 +7,27 @@ import drill.common.*;
  * Search Insert Position  (Easy)
  * Pattern: Binary search  >  Boundary on an index
  *
+ * PROBLEM
+ * nums is sorted ascending with distinct values. Return the index of target, or the index
+ * where it would be inserted to keep the order.
+ *
+ * NOTE
  * Sorted array. Return the index of target or the index where it should be inserted. That
  * is the lower bound.
  *
- * CONTRACT
- * nums is sorted ascending with distinct values. Return the index of target, or the index
- * where it would be inserted to keep the order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 3, 5, 6}, target = 5
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  nums = {1, 3, 5, 6}, target = 2
+ *     Output: 1
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 10^4
+ *   - -10^4 <= nums[i], target <= 10^4
+ *   - nums is sorted ascending with distinct values
  *
  * Target: O(log n) time
  *

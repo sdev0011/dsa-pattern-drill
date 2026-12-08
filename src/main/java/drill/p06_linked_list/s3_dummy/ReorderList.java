@@ -7,12 +7,26 @@ import drill.common.*;
  * Reorder List  (Medium)
  * Pattern: Linked list  >  Dummy, merge, split
  *
+ * PROBLEM
+ * Reorder L0, L1, ..., Ln into L0, Ln, L1, Ln-1, L2, ... in place, O(1) extra. Return
+ * nothing.
+ *
+ * NOTE
  * L0, Ln, L1, Ln-1, ... in place. Middle, reverse the right half, then alternate. Do not
  * use an array unless you are explaining the slow way.
  *
- * CONTRACT
- * Reorder L0, L1, ..., Ln into L0, Ln, L1, Ln-1, L2, ... in place, O(1) extra. Return
- * nothing.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  1 -> 2 -> 3 -> 4
+ *     After:  1 -> 4 -> 2 -> 3
+ *
+ *   Example 2
+ *     Input:  1 -> 2 -> 3 -> 4 -> 5
+ *     After:  1 -> 5 -> 2 -> 4 -> 3
+ *
+ * CONSTRAINTS
+ *   - 1 <= number of nodes <= 5 * 10^4
+ *   - 1 <= node.val <= 1000
  *
  * Target: O(n) time, O(1) extra
  *

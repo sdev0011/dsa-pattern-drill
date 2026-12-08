@@ -7,12 +7,28 @@ import drill.common.*;
  * Redundant Connection  (Medium)
  * Pattern: Graphs  >  Union-find
  *
+ * PROBLEM
+ * Nodes 1..n. edges form a tree plus one extra edge. Return the edge that can be removed to
+ * leave a tree; if several could, return the one that appears last in the input.
+ *
+ * NOTE
  * An undirected tree plus one extra edge. Return the edge that closes the cycle, preferring
  * the one that appears last in the input. union returns false on that edge.
  *
- * CONTRACT
- * Nodes 1..n. edges form a tree plus one extra edge. Return the edge that can be removed to
- * leave a tree; if several could, return the one that appears last in the input.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  edges = {{1, 2}, {1, 3}, {2, 3}}
+ *     Output: {2, 3}
+ *
+ *   Example 2
+ *     Input:  edges = {{1, 2}, {2, 3}, {3, 4}, {1, 4}, {1, 5}}
+ *     Output: {1, 4}
+ *
+ * CONSTRAINTS
+ *   - 3 <= n <= 1000
+ *   - edges.length == n
+ *   - 1 <= a, b <= n, a != b
+ *   - no repeated edges; the graph is connected
  *
  * Target: O(n) nearly, with inverse Ackermann
  *

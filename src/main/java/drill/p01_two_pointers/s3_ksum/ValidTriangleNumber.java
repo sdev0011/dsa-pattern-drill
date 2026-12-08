@@ -7,12 +7,26 @@ import drill.common.*;
  * Valid Triangle Number  (Medium)
  * Pattern: Two pointers  >  k-sum after sorting
  *
+ * PROBLEM
+ * Count index triplets i < j < k whose values can be triangle sides: every pair sums to
+ * more than the third. Values are non-negative.
+ *
+ * NOTE
  * Count triplets that can be the sides of a triangle. Fix the largest side, then count
  * pairs in one inner scan.
  *
- * CONTRACT
- * Count index triplets i < j < k whose values can be triangle sides: every pair sums to
- * more than the third. Values are non-negative.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {2, 2, 3, 4}
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  nums = {4, 2, 3, 4}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 1000
+ *   - 0 <= nums[i] <= 1000
  *
  * Target: O(n^2) time
  *

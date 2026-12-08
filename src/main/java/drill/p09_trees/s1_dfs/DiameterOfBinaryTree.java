@@ -7,12 +7,26 @@ import drill.common.*;
  * Diameter of Binary Tree  (Easy)
  * Pattern: Binary trees  >  DFS return plus global
  *
+ * PROBLEM
+ * Return the number of edges on the longest path between any two nodes. The path need not
+ * pass the root.
+ *
+ * NOTE
  * Longest path in edges between any two nodes. The bend is recorded at each node as
  * leftHeight + rightHeight. Return the height upward, not the diameter.
  *
- * CONTRACT
- * Return the number of edges on the longest path between any two nodes. The path need not
- * pass the root.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  root = [1, 2, 3, 4, 5]
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  root = [1, 2]
+ *     Output: 1
+ *
+ * CONSTRAINTS
+ *   - 1 <= number of nodes <= 10^4
+ *   - -100 <= node.val <= 100
  *
  * Target: O(n) time
  *

@@ -7,11 +7,25 @@ import drill.common.*;
  * Fruit Into Baskets  (Medium)
  * Pattern: Sliding window  >  Shrink until valid
  *
- * Longest subarray with at most 2 distinct values.
- *
- * CONTRACT
+ * PROBLEM
  * fruits[i] is the type of tree i. Return the length of the longest subarray with at most 2
  * distinct types.
+ *
+ * NOTE
+ * Longest subarray with at most 2 distinct values.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  fruits = {1, 2, 1}
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  fruits = {0, 1, 2, 2}
+ *     Output: 3
+ *
+ * CONSTRAINTS
+ *   - 1 <= fruits.length <= 10^5
+ *   - 0 <= fruits[i] < fruits.length
  *
  * Target: O(n) time
  *

@@ -7,10 +7,24 @@ import drill.common.*;
  * Binary Tree Level Order Traversal  (Medium)
  * Pattern: Binary trees  >  Level BFS
  *
+ * PROBLEM
+ * Return the node values level by level, left to right.
+ *
+ * NOTE
  * Return a list per level, left to right. Snapshot the queue size.
  *
- * CONTRACT
- * Return the node values level by level, left to right.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  root = [3, 9, 20, null, null, 15, 7]
+ *     Output: [[3], [9, 20], [15, 7]]
+ *
+ *   Example 2
+ *     Input:  root = [1]
+ *     Output: [[1]]
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 2000
+ *   - -1000 <= node.val <= 1000
  *
  * Target: O(n) time
  *

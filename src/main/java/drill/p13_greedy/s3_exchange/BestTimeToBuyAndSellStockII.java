@@ -7,12 +7,26 @@ import drill.common.*;
  * Best Time to Buy and Sell Stock II  (Easy)
  * Pattern: Greedy  >  Exchange argument
  *
+ * PROBLEM
+ * Hold at most one share; buy and sell as often as you like (selling and buying again on
+ * the same day is allowed). Return the maximum profit.
+ *
+ * NOTE
  * As many transactions as you want, hold at most one share. Sum every upward step. If a
  * cooldown or a fee appears, this greedy is over; that is DP.
  *
- * CONTRACT
- * Hold at most one share; buy and sell as often as you like (selling and buying again on
- * the same day is allowed). Return the maximum profit.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  prices = {7, 1, 5, 3, 6, 4}
+ *     Output: 7
+ *
+ *   Example 2
+ *     Input:  prices = {1, 2, 3, 4, 5}
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= prices.length <= 3 * 10^4
+ *   - 0 <= prices[i] <= 10^4
  *
  * Target: O(n) time
  *

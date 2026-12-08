@@ -32,6 +32,21 @@ import drill.common.*;
  * n <= 15, so use a bitmask DP over completed sets (LeetCode 1494 "Parallel Courses II").
  * One test is built to break the greedy.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  n = 3, prereq = PROMPT
+ *     Output: false
+ *
+ *   Example 2
+ *     Input:  n = 2, prereq = {{0, 1}, {1, 0}}
+ *     Output: true
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 10^5 for hasCycle and minTime
+ *   - 1 <= n <= 15 for minTerms
+ *   - 1 <= duration[i] <= 10^4
+ *   - 1 <= w <= n
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

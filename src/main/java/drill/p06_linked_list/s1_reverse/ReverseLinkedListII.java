@@ -7,12 +7,27 @@ import drill.common.*;
  * Reverse Linked List II  (Medium)
  * Pattern: Linked list  >  Reverse a subchain
  *
+ * PROBLEM
+ * Positions are 1-based, 1 <= left <= right <= length. Reverse only the nodes from left to
+ * right and return the head.
+ *
+ * NOTE
  * Reverse only the segment from position left to right. The node just before left is the
  * hinge.
  *
- * CONTRACT
- * Positions are 1-based, 1 <= left <= right <= length. Reverse only the nodes from left to
- * right and return the head.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  1 -> 2 -> 3 -> 4 -> 5, left = 2, right = 4
+ *     Output: 1 -> 4 -> 3 -> 2 -> 5
+ *
+ *   Example 2
+ *     Input:  5, left = 1, right = 1
+ *     Output: 5
+ *
+ * CONSTRAINTS
+ *   - 1 <= number of nodes n <= 500
+ *   - -500 <= node.val <= 500
+ *   - 1 <= left <= right <= n
  *
  * Target: O(n) time, O(1) extra
  *

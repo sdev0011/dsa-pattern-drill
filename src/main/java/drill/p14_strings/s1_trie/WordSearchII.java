@@ -7,14 +7,30 @@ import drill.common.*;
  * Word Search II  (Hard)
  * Pattern: Trie and string match  >  Trie
  *
+ * PROBLEM
+ * Return every word from words that can be traced on the board (adjacent cells, 4
+ * directions, no cell reused within a word). Each found word once, any order. Restore the
+ * board afterwards (the tests check).
+ *
+ * NOTE
  * Many words, one board. A trie of the words, then the word-search backtracking walks the
  * trie instead of the word list. This is the bridge between the trie and the prune
  * template. Unmark cells. Avoid duplicate finds.
  *
- * CONTRACT
- * Return every word from words that can be traced on the board (adjacent cells, 4
- * directions, no cell reused within a word). Each found word once, any order. Restore the
- * board afterwards (the tests check).
+ * EXAMPLES
+ *   Example 1
+ *     Input:  board = grid("ab", "cd"), words = {"abcb"}
+ *     Output: []  (any order)
+ *
+ *   Example 2
+ *     Input:  board = grid("aa"), words = {"a", "aaa"}
+ *     Output: ["a"]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 1 <= rows, cols <= 12
+ *   - 1 <= words.length <= 3 * 10^4
+ *   - 1 <= words[i].length <= 10, words are unique
+ *   - lowercase English letters
  *
  * Target: Board times branching, pruned by the trie
  *

@@ -24,6 +24,19 @@ import drill.common.*;
  * minPackers: every order must be packed; two orders that touch at an endpoint can NOT
  * share a packer.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  orders = TOUCHING
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  orders = TOUCHING
+ *     Output: 2
+ *
+ * CONSTRAINTS
+ *   - 0 <= n <= 10^5
+ *   - 0 <= startMinute <= endMinute <= 10^9
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

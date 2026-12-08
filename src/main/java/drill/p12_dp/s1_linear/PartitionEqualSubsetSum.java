@@ -7,11 +7,25 @@ import drill.common.*;
  * Partition Equal Subset Sum  (Medium)
  * Pattern: Dynamic programming  >  Take or skip
  *
+ * PROBLEM
+ * Positive ints. Return true if the array splits into two subsets with equal sums.
+ *
+ * NOTE
  * Can the array split into two subsets with the same sum? That is a 0/1 knapsack for
  * capacity sum/2, and only when the total is even. Downward loop.
  *
- * CONTRACT
- * Positive ints. Return true if the array splits into two subsets with equal sums.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 5, 11, 5}
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  nums = {1, 2, 3, 5}
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 200
+ *   - 1 <= nums[i] <= 100
  *
  * Target: O(n * sum/2) time
  *

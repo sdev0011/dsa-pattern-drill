@@ -7,12 +7,27 @@ import drill.common.*;
  * Longest Repeating Character Replacement  (Medium)
  * Pattern: Sliding window  >  Shrink until valid
  *
+ * PROBLEM
+ * s is uppercase A-Z. You may change at most k characters. Return the longest substring
+ * that can be made of one repeated letter.
+ *
+ * NOTE
  * You may change at most k characters. Window is valid while (length - maxFreq) <= k.
  * maxFreq need not drop exactly; a stale max only makes the window conservative.
  *
- * CONTRACT
- * s is uppercase A-Z. You may change at most k characters. Return the longest substring
- * that can be made of one repeated letter.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "ABAB", k = 2
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  s = "AABABBA", k = 1
+ *     Output: 4
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length <= 10^5
+ *   - s is uppercase English letters
+ *   - 0 <= k <= s.length
  *
  * Target: O(n) time
  *

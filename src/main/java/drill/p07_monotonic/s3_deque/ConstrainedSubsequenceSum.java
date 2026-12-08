@@ -7,12 +7,26 @@ import drill.common.*;
  * Constrained Subsequence Sum  (Hard)
  * Pattern: Monotonic stack and deque  >  Monotonic deque
  *
+ * PROBLEM
+ * Pick a non-empty subsequence such that every two consecutive picked indexes i < j satisfy
+ * j - i <= k. Return the maximum sum.
+ *
+ * NOTE
  * Like Jump Game VI with a stated k. If your solution sorts each window, stop and use the
  * deque.
  *
- * CONTRACT
- * Pick a non-empty subsequence such that every two consecutive picked indexes i < j satisfy
- * j - i <= k. Return the maximum sum.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {10, 2, -10, 5, 20}, k = 2
+ *     Output: 37
+ *
+ *   Example 2
+ *     Input:  nums = {-1, -2, -3}, k = 1
+ *     Output: -1
+ *
+ * CONSTRAINTS
+ *   - 1 <= k <= nums.length <= 10^5
+ *   - -10^4 <= nums[i] <= 10^4
  *
  * Target: O(n) time
  *

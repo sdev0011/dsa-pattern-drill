@@ -7,12 +7,26 @@ import drill.common.*;
  * Linked List Cycle II  (Medium)
  * Pattern: Linked list  >  Fast and slow
  *
+ * PROBLEM
+ * Return the node where the cycle begins, or null if there is no cycle. O(1) extra memory.
+ * Do not modify the list.
+ *
+ * NOTE
  * Return the node where the cycle begins, or null. Second phase starts at the head, both
  * pointers move one step.
  *
- * CONTRACT
- * Return the node where the cycle begins, or null if there is no cycle. O(1) extra memory.
- * Do not modify the list.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  3 -> 2 -> 0 -> -4, and -4 points back to the node at index 1
+ *     Output: the node at index 1 (val 2)
+ *
+ *   Example 2
+ *     Input:  1 (ends in null)
+ *     Output: null
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 10^4
+ *   - -10^5 <= node.val <= 10^5
  *
  * Target: O(n) time, O(1) extra
  *

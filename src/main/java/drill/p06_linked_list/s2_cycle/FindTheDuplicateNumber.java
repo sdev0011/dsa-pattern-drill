@@ -7,12 +7,28 @@ import drill.common.*;
  * Find the Duplicate Number  (Medium)
  * Pattern: Linked list  >  Fast and slow
  *
+ * PROBLEM
+ * nums has n + 1 values, each in 1..n, and exactly one value repeats (possibly many times).
+ * Return it. O(1) extra memory and do not modify nums (the tests check).
+ *
+ * NOTE
  * Array of n + 1 ints, each in 1..n, one duplicate. O(1) extra memory and do not modify the
  * array. Treat the value as the next index. The duplicate is the cycle entrance.
  *
- * CONTRACT
- * nums has n + 1 values, each in 1..n, and exactly one value repeats (possibly many times).
- * Return it. O(1) extra memory and do not modify nums (the tests check).
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 3, 4, 2, 2}
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  nums = {3, 1, 3, 4, 2}
+ *     Output: 3
+ *
+ * CONSTRAINTS
+ *   - 1 <= n <= 10^5
+ *   - nums.length == n + 1
+ *   - 1 <= nums[i] <= n
+ *   - exactly one value repeats, possibly more than twice
  *
  * Target: O(n) time, O(1) extra
  *

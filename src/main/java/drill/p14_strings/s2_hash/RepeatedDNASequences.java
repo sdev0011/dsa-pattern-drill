@@ -7,13 +7,27 @@ import drill.common.*;
  * Repeated DNA Sequences  (Medium)
  * Pattern: Trie and string match  >  Rolling hash and KMP
  *
+ * PROBLEM
+ * s is made of A, C, G, T. Return every length-10 substring that occurs more than once,
+ * each once, any order.
+ *
+ * NOTE
  * A string of A/C/G/T. Return every substring of length 10 that occurs more than once. A
  * rolling hash or an encoded 20-bit key (2 bits per base) both work. A set of seen hashes
  * and a set of emitted answers.
  *
- * CONTRACT
- * s is made of A, C, G, T. Return every length-10 substring that occurs more than once,
- * each once, any order.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT"
+ *     Output: ["AAAAACCCCC", "CCCCCAAAAA"]  (any order)
+ *
+ *   Example 2
+ *     Input:  s = "AAAAAAAAAAAAA"
+ *     Output: ["AAAAAAAAAA"]  (any order)
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length <= 10^5
+ *   - s[i] is 'A', 'C', 'G' or 'T'
  *
  * Target: O(n) time
  *

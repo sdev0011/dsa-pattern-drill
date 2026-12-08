@@ -7,11 +7,26 @@ import drill.common.*;
  * Binary Subarrays With Sum  (Medium)
  * Pattern: Sliding window  >  Exactly k via atMost
  *
- * 0/1 array. Count subarrays whose sum is exactly goal.
- *
- * CONTRACT
+ * PROBLEM
  * nums holds only 0 and 1. Count contiguous subarrays whose sum is exactly goal (goal >=
  * 0).
+ *
+ * NOTE
+ * 0/1 array. Count subarrays whose sum is exactly goal.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {1, 0, 1, 0, 1}, goal = 2
+ *     Output: 4
+ *
+ *   Example 2
+ *     Input:  nums = {0, 0, 0, 0, 0}, goal = 0
+ *     Output: 15
+ *
+ * CONSTRAINTS
+ *   - 1 <= nums.length <= 3 * 10^4
+ *   - nums[i] is 0 or 1
+ *   - 0 <= goal <= nums.length
  *
  * Target: O(n) time
  *

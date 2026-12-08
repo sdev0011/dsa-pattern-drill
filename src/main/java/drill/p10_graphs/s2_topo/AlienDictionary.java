@@ -7,15 +7,30 @@ import drill.common.*;
  * Alien Dictionary  (Hard)
  * Pattern: Graphs  >  Topological order
  *
- * Sorted dictionary of words. Derive one letter order. Compare adjacent words for the first
- * difference and add that precedence edge. If a word is a proper prefix of the previous
- * word, the input is invalid.
- *
- * CONTRACT
+ * PROBLEM
  * words are sorted in an unknown alphabet (lowercase letters). Return a string of every
  * letter that appears, in an order consistent with the dictionary (any valid order), or ""
  * if no order exists. A word followed by its own proper prefix ("abc" then "ab") is
  * invalid.
+ *
+ * NOTE
+ * Sorted dictionary of words. Derive one letter order. Compare adjacent words for the first
+ * difference and add that precedence edge. If a word is a proper prefix of the previous
+ * word, the input is invalid.
+ *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  words = {"wrt", "wrf", "er", "ett", "rftt"}
+ *     Output: "wertf"
+ *
+ *   Example 2
+ *     Input:  words = {"z", "x"}
+ *     Output: "zx"
+ *
+ * CONSTRAINTS
+ *   - 1 <= words.length <= 100
+ *   - 1 <= words[i].length <= 100
+ *   - lowercase English letters
  *
  * Target: O(total letters) time
  *

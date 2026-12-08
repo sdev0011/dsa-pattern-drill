@@ -7,12 +7,27 @@ import drill.common.*;
  * Maximum Number of Vowels  (Medium)
  * Pattern: Sliding window  >  Fixed length
  *
+ * PROBLEM
+ * s is lowercase. Return the maximum number of vowels (a, e, i, o, u) in any substring of
+ * length k.
+ *
+ * NOTE
  * Fixed window of length k. Maximum vowels inside any window. The left side falls off
  * exactly k steps later; there is no validity predicate.
  *
- * CONTRACT
- * s is lowercase. Return the maximum number of vowels (a, e, i, o, u) in any substring of
- * length k.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "abciiidef", k = 3
+ *     Output: 3
+ *
+ *   Example 2
+ *     Input:  s = "aeiou", k = 2
+ *     Output: 2
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length <= 10^5
+ *   - s is lowercase English letters
+ *   - 1 <= k <= s.length
  *
  * Target: O(n) time
  *

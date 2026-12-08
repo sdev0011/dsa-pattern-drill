@@ -7,14 +7,31 @@ import drill.common.*;
  * Word Ladder  (Hard)
  * Pattern: Graphs  >  BFS and flood fill
  *
+ * PROBLEM
+ * Each step changes one letter and every intermediate word must be in wordList (beginWord
+ * need not be). Return the number of words in the shortest sequence from beginWord to
+ * endWord, or 0 if impossible.
+ *
+ * NOTE
  * One letter change per step, each step must be in the word list. Unweighted shortest path.
  * Mark a word when you enqueue it. Building the graph naively is O(N^2 L); bucket words by
  * a blanked pattern.
  *
- * CONTRACT
- * Each step changes one letter and every intermediate word must be in wordList (beginWord
- * need not be). Return the number of words in the shortest sequence from beginWord to
- * endWord, or 0 if impossible.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  beginWord = "hit", endWord = "cog", wordList = ["hot", "dot", "dog", "lot", "log", "cog"]
+ *     Output: 5
+ *
+ *   Example 2
+ *     Input:  beginWord = "hit", endWord = "cog", wordList = ["hot", "dot", "dog", "lot", "log"]
+ *     Output: 0
+ *
+ * CONSTRAINTS
+ *   - 1 <= beginWord.length <= 10
+ *   - endWord and every word in wordList have the same length as beginWord
+ *   - 1 <= wordList.size() <= 5000, words are unique
+ *   - lowercase English letters
+ *   - beginWord != endWord
  *
  * Target: O(N * L^2) time typical
  *

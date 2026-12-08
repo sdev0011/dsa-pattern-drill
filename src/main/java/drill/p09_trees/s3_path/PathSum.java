@@ -7,11 +7,26 @@ import drill.common.*;
  * Path Sum  (Easy)
  * Pattern: Binary trees  >  Root-to-node paths
  *
+ * PROBLEM
+ * Return true if some root-to-leaf path sums to targetSum. An empty tree has no paths.
+ *
+ * NOTE
  * Does any root-to-leaf path sum to target? A null child is not a failed leaf. Check the
  * leaf, then subtract on the way back if you mutate a remaining sum.
  *
- * CONTRACT
- * Return true if some root-to-leaf path sums to targetSum. An empty tree has no paths.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  root = [5, 4, 8, 11, null, 13, 4, 7, 2, null, null, null, 1], targetSum = 22
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  root = [1, 2, 3], targetSum = 5
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 0 <= number of nodes <= 5000
+ *   - -1000 <= node.val <= 1000
+ *   - -1000 <= targetSum <= 1000
  *
  * Target: O(n) time
  *

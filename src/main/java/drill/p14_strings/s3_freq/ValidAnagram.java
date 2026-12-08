@@ -7,10 +7,24 @@ import drill.common.*;
  * Valid Anagram  (Easy)
  * Pattern: Trie and string match  >  Whole-string frequency
  *
+ * PROBLEM
+ * Lowercase strings. Return true if t is an anagram of s.
+ *
+ * NOTE
  * Are s and t anagrams? Counts, not a sort, unless you are explaining the baseline.
  *
- * CONTRACT
- * Lowercase strings. Return true if t is an anagram of s.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  s = "anagram", t = "nagaram"
+ *     Output: true
+ *
+ *   Example 2
+ *     Input:  s = "rat", t = "car"
+ *     Output: false
+ *
+ * CONSTRAINTS
+ *   - 1 <= s.length, t.length <= 5 * 10^4
+ *   - lowercase English letters
  *
  * Target: O(n) time
  *

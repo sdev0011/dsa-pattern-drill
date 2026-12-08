@@ -27,6 +27,20 @@ import drill.common.*;
  * moving OUT of one in its arrow direction costs 0; every other move costs 1. Return the
  * minimum cost from S to P, or -1.
  *
+ * EXAMPLES
+ *   Example 1
+ *     Input:  grid = {"S.A.P", "a####"}
+ *     Output: 6
+ *
+ *   Example 2
+ *     Input:  grid = {"SAP"}
+ *     Output: -1
+ *
+ * CONSTRAINTS
+ *   - 1 <= rows, cols <= 100
+ *   - exactly one 'S' and one 'P'
+ *   - keys and doors use only 'a'-'j' and 'A'-'J'
+ *
  * BEFORE YOU TYPE
  * Questions this paragraph asks (one line each, mapped to a subpattern):
  *   1.

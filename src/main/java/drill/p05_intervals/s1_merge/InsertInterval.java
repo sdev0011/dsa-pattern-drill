@@ -7,12 +7,27 @@ import drill.common.*;
  * Insert Interval  (Medium)
  * Pattern: Intervals  >  Sort by start and merge
  *
+ * PROBLEM
+ * intervals is sorted by start and disjoint. Insert newInterval, merging anything it
+ * overlaps or touches. Return the sorted disjoint result. Aim for one linear pass, no sort.
+ *
+ * NOTE
  * The list is already sorted and disjoint. Insert one interval and merge only what it
  * touches. Do not sort if you can write the linear scan.
  *
- * CONTRACT
- * intervals is sorted by start and disjoint. Insert newInterval, merging anything it
- * overlaps or touches. Return the sorted disjoint result. Aim for one linear pass, no sort.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  intervals = {{1, 3}, {6, 9}}, newInterval = {2, 5}
+ *     Output: {{1, 5}, {6, 9}}
+ *
+ *   Example 2
+ *     Input:  intervals = {{1, 2}, {3, 5}, {6, 7}, {8, 10}, {12, 16}}, newInterval = {4, 8}
+ *     Output: {{1, 2}, {3, 10}, {12, 16}}
+ *
+ * CONSTRAINTS
+ *   - 0 <= intervals.length <= 10^4
+ *   - 0 <= start <= end <= 10^5
+ *   - intervals is sorted by start and disjoint
  *
  * Target: O(n) time
  *

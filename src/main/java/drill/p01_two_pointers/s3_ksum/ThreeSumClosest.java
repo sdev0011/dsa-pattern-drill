@@ -7,12 +7,27 @@ import drill.common.*;
  * 3Sum Closest  (Medium)
  * Pattern: Two pointers  >  k-sum after sorting
  *
+ * PROBLEM
+ * nums.length >= 3. Return the sum of three values (distinct indexes) whose sum is closest
+ * to target. Exactly one closest sum exists.
+ *
+ * NOTE
  * Return the sum of three values closest to target, not the triplet. Same moves, track the
  * best absolute gap.
  *
- * CONTRACT
- * nums.length >= 3. Return the sum of three values (distinct indexes) whose sum is closest
- * to target. Exactly one closest sum exists.
+ * EXAMPLES
+ *   Example 1
+ *     Input:  nums = {-1, 2, 1, -4}, target = 1
+ *     Output: 2
+ *
+ *   Example 2
+ *     Input:  nums = {0, 0, 0}, target = 1
+ *     Output: 0
+ *
+ * CONSTRAINTS
+ *   - 3 <= nums.length <= 500
+ *   - -1000 <= nums[i] <= 1000
+ *   - -10^4 <= target <= 10^4
  *
  * Target: O(n^2) time
  *
